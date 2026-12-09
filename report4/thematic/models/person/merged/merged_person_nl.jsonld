@@ -6,56 +6,60 @@
   "contributors-column": "Role",
   "contributors-file": "stakeholders.csv",
   "datatypes": [],
-  "diagram": "IMKL-LD",
-  "documentcommit": "d08635cabd7b404aed530096a594269d4bf4faff",
-  "dummy": "001",
-  "eap": "IMKL-LD.eap",
-  "feedbackurl": "https://github.com/Informatievlaanderen/OSLOthema-imkl/issues",
-  "filename": "config/person.json",
+  "diagram": "ICEG-Person-AP",
+  "documentcommit": "a1571d67699dc4378eb754a29b22f810c7d4b712",
+  "dummy": "002",
+  "eap": "ICEG-Person.eap",
+  "feedbackurl": "https://github.com/belgif/thematic/issues",
+  "filename": "config/person-ap.json",
   "hostname": "https://belgif.github.io/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "name": "person",
-  "publication-date": "2025-02-06",
-  "publication-state": "https://data.vlaanderen.be/id/concept/StandaardStatus/ErkendeStandaard",
+  "publication-date": "2026-12-09",
+  "publication-state": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
   "referencedEntities": [],
   "repository": "https://github.com/belgif/ICEGthema-person",
-  "repourl": "https://github.com/belgif/ICEGthema-imkl/tree/main",
-  "site": "site-skeleton/cable-pipe",
-  "standaardregisterurl": "https://data.vlaanderen.be/standaarden/applicatieprofiel-kabels-en-leidingen",
-  "template": "cable-pipe_en.j2",
-  "title": "Cables and Pipes",
-  "toolchaincommit": "929133b5d24342a36f1df36ca6c6c9a2a8f72002",
+  "repourl": "https://github.com/belgif/ICEGthema-person/tree/main",
+  "site": "site-skeleton/person",
+  "standaardregisterurl": "TODO",
+  "template": "person.j2",
+  "title": "Application Profile Person",
+  "toolchaincommit": "ed9f89d85b5a86c3fd0c671fa2e9fa123b7daf72",
   "translation": [
     {
+      "autotranslate": false,
       "language": "en",
-      "mergefile": "cable-pipe_en_merged.json",
-      "template": "cable-pipe_en.j2",
-      "title": "Cables and Pipes",
-      "translationjson": "cable-pipe_en.json"
+      "mergefile": "merge_person_en.jsonld",
+      "template": "person.j2",
+      "title": "Application Profile Person",
+      "translationjson": "person_en.json"
     },
     {
+      "autotranslate": true,
       "language": "nl",
-      "mergefile": "cable-pipe_nl_merged.json",
-      "template": "cable-pipe_nl.j2",
-      "title": "Kabels en Leidingen",
-      "translationjson": "cable-pipe_nl.json"
+      "mergefile": "merge_person_nl.jsonld",
+      "template": "person_nl.j2",
+      "title": "Persoon met het sollicitatieprofiel",
+      "translationjson": "person_nl.json"
     },
     {
+      "autotranslate": true,
       "language": "fr",
-      "mergefile": "cable-pipe_fr_merged.json",
-      "template": "cable-pipe_fr.j2",
-      "title": "Câbles et Conduites",
-      "translationjson": "cable-pipe_fr.json"
+      "mergefile": "merge_person_fr.jsonld",
+      "template": "person_fr.j2",
+      "title": "Personne du profil de la demande",
+      "translationjson": "person_fr.json"
     },
     {
       "autotranslate": true,
       "language": "de",
-      "mergefile": "cable-pipe_de_merged.json",
-      "template": "cable-pipe_de.j2",
-      "title": "Kabel und Rohre",
-      "translationjson": "cable-pipe_de.json"
+      "mergefile": "merge_person_de.jsonld",
+      "template": "person_de.j2",
+      "title": "Person des Bewerbungsprofils",
+      "translationjson": "person_de.json"
     }
   ],
   "type": "ap",
-  "urlref": "/thematic/models/person"
+  "urlref": "/thematic/models/person",
+  "versionurl": "https://belgif.github.io/thematic/models/person"
 }

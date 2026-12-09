@@ -141,7 +141,7 @@
     }
   },
   "@id": "https://belgif.github.io/thematic/models/hydrants",
-  "generatedAtTime": "2026-12-09T12:42:18.067Z",
+  "generatedAtTime": "2026-12-09T16:37:36.245Z",
   "packages": [
     {
       "@id": "urn:oslo-toolchain:c09dfee910aec5d0268c9586b9285b101e4c2d781b80815f430b252246c3ae75",
@@ -4166,6 +4166,6 @@
   "repository": "https://github.com/belgif/ICEGthema-hydrant",
   "urlref": "/thematic/models/hydrants",
   "documentcommit": "0317d215907507955784cfe50d45203057d7f958",
-  "toolchaincommit": "929133b5d24342a36f1df36ca6c6c9a2a8f72002",
+  "toolchaincommit": "ed9f89d85b5a86c3fd0c671fa2e9fa123b7daf72",
   "hostname": "https://belgif.github.io/"
 }

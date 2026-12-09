@@ -16715,7 +16715,7 @@
   ],
   "feedbackurl": "https://github.com/Informatievlaanderen/OSLOthema-imkl/issues",
   "filename": "config/cable-pipe.json",
-  "generatedAtTime": "2026-12-09T12:42:20.038Z",
+  "generatedAtTime": "2026-12-09T16:37:38.537Z",
   "hostname": "https://belgif.github.io/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "name": "cable-pipe",
@@ -17143,7 +17143,7 @@
   "subsettedAttributes": [],
   "template": "cable-pipe_en.j2",
   "title": "Cables and Pipes",
-  "toolchaincommit": "929133b5d24342a36f1df36ca6c6c9a2a8f72002",
+  "toolchaincommit": "ed9f89d85b5a86c3fd0c671fa2e9fa123b7daf72",
   "translation": [
     {
       "language": "en",
