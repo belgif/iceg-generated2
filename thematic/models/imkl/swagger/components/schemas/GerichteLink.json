@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse GerichteLink)",
-      "pattern": "^GerichteLink$"
+      "pattern": "^GerichteLink$",
+      "default": "GerichteLink"
     },
     "link": {
       "oneOf": [

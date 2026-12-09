@@ -10,28 +10,15 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Activiteitencomplex)",
-      "pattern": "^Activiteitencomplex$"
+      "pattern": "^Activiteitencomplex$",
+      "default": "Activiteitencomplex"
     },
     "naam": {
-      "type": "object",
-      "description": "Naam waaronder het complex gekend is.",
-      "properties": {
-        "@value": {
-          "type": "string"
-        },
-        "@language": {
-          "type": "string",
-          "pattern": "^nl$"
-        }
-      },
-      "required": [
-        "@value",
-        "@language"
-      ]
+      "$ref": "#/components/schemas/Activiteitencomplex.naam"
     },
     "functie": {
       "type": "array",
-      "description": "Lijst van Functie items.",
+      "description": "Activiteiten uitgevoerd door het complex. Eventueel aangevuld met informatie over inputs en outputs van de activiteiten. Lijst van Functie items.",
       "items": {
         "$ref": "#/components/schemas/Functie"
       },
@@ -60,7 +47,7 @@
     },
     "identificator": {
       "type": "array",
-      "description": "Lijst van Identificator items.",
+      "description": "Externe Identificator van het complex. Lijst van Identificator items.",
       "items": {
         "$ref": "#/components/schemas/Identificator"
       },
@@ -68,7 +55,7 @@
     },
     "documentatie": {
       "type": "array",
-      "description": "Lijst van Document items.",
+      "description": "Verwijzing naar een Document met extra informatie over het Activiteitencomplex. Lijst van Document items.",
       "items": {
         "oneOf": [
           {
@@ -90,7 +77,7 @@
     },
     "op": {
       "type": "array",
-      "description": "Lijst van Nustvoorzieningnetwerkelement items.",
+      "description": "Nutsvoorzieningnetwerkelement dat behoort tot het complex. Lijst van Nustvoorzieningnetwerkelement items.",
       "items": {
         "oneOf": [
           {
@@ -124,7 +111,7 @@
     },
     "inNetwerk": {
       "type": "array",
-      "description": "Lijst van Nutsvoorzieningnetwerk items.",
+      "description": "Nutsvoorzieningnetwerk waartoe het complex behoort. Lijst van Nutsvoorzieningnetwerk items.",
       "items": {
         "$ref": "#/components/schemas/Nutsvoorzieningnetwerk"
       },

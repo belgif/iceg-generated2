@@ -1,0 +1,52 @@
+{
+  "contributors": [],
+  "authors": [
+    {
+      "firstName": "Jonas",
+      "lastName": "De Meulenaere",
+      "affiliation": {
+        "affiliationName": "Crossroads Bank for Social Security",
+        "homepage": "https://www.ksz-bcss.fgov.be/"
+      },
+      "email": "jonas.demeulenaere@ksz-bcss.fgov.be"
+    },
+    {
+      "firstName": "Vincent",
+      "lastName": "Turine",
+      "affiliation": {
+        "affiliationName": "Crossroads Bank for Social Security",
+        "homepage": "https://www.ksz-bcss.fgov.be/"
+      },
+      "email": "vincent.turine@ksz-bcss.fgov.be"
+    }
+  ],
+  "editors": [
+    {
+      "firstName": "Liesbet",
+      "lastName": "D’Hondt",
+      "affiliation": {
+        "affiliationName": "FOD BOSA",
+        "homepage": "https://bosa.belgium.be/en"
+      },
+      "email": "liesbet.dhondt@bosa.fgov.be"
+    },
+    {
+      "firstName": "Geert",
+      "lastName": "Thijs",
+      "affiliation": {
+        "affiliationName": "Digitaal Vlaanderen",
+        "homepage": "https://data.vlaanderen.be/"
+      },
+      "email": "geert.thijs@vlaanderen.be"
+    },
+    {
+      "firstName": "Mathieu",
+      "lastName": "Tulpinck",
+      "affiliation": {
+        "affiliationName": "Digitaal Vlaanderen",
+        "homepage": "https://data.vlaanderen.be/"
+      },
+      "email": "mathieu.tulpinck@vlaanderen.be"
+    }
+  ]
+}

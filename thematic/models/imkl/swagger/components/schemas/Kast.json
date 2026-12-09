@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Kast)",
-      "pattern": "^Kast$"
+      "pattern": "^Kast$",
+      "default": "Kast"
     },
     "risico": {
       "$ref": "#/components/schemas/RisicoType"
@@ -43,51 +44,21 @@
     },
     "knoop": {
       "type": "array",
-      "description": "Lijst van Nutsvoorzieningknoop items.",
+      "description": "Nutsvoorzieningknoop die de Nutsvoorzieningknoopcontainer omvat. Lijst van Nutsvoorzieningknoop items.",
       "items": {
         "$ref": "#/components/schemas/Toebehoren"
       },
       "minItems": 1
     },
     "geldigVan": {
-      "type": "object",
-      "description": "Tijdstip vanaf wanneer het element in de werkelijkheid bestond.",
-      "properties": {
-        "@value": {
-          "type": "string",
-          "format": "date-time"
-        },
-        "@type": {
-          "type": "string",
-          "pattern": "^DateTime$"
-        }
-      },
-      "required": [
-        "@value",
-        "@type"
-      ]
+      "$ref": "#/components/schemas/Kast.geldigVan"
     },
     "geldigTot": {
-      "type": "object",
-      "description": "Tijdstip tot wanneer het element in de werkelijkheid bestond.",
-      "properties": {
-        "@value": {
-          "type": "string",
-          "format": "date-time"
-        },
-        "@type": {
-          "type": "string",
-          "pattern": "^DateTime$"
-        }
-      },
-      "required": [
-        "@value",
-        "@type"
-      ]
+      "$ref": "#/components/schemas/Kast.geldigTot"
     },
     "verticalePositiedetail": {
       "type": "array",
-      "description": "Lijst van VerticalePositie items.",
+      "description": "Detail van de VerticalePositie van het element. Bv diepte. Lijst van VerticalePositie items.",
       "items": {
         "oneOf": [
           {
@@ -119,7 +90,7 @@
     },
     "documentatie": {
       "type": "array",
-      "description": "Lijst van Document items.",
+      "description": "Verwijzing naar een Document met extra informatie over het element. Lijst van Document items.",
       "items": {
         "oneOf": [
           {
@@ -144,7 +115,7 @@
     },
     "nutsvoorzieningInrichtingReferentie": {
       "type": "array",
-      "description": "Lijst van Activiteitencomplex items.",
+      "description": "Verwijzing naar een Activiteitencomplex waarop het element betrekking heeft. Lijst van Activiteitencomplex items.",
       "items": {
         "$ref": "#/components/schemas/Activiteitencomplex"
       },
@@ -152,7 +123,7 @@
     },
     "inNetwerk": {
       "type": "array",
-      "description": "Lijst van Nutsvoorzieningnetwerk items.",
+      "description": "Nutsvoorzieningnetwerk waartoe het element behoort. Lijst van Nutsvoorzieningnetwerk items.",
       "items": {
         "$ref": "#/components/schemas/Nutsvoorzieningnetwerk"
       },

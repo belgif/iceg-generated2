@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Plan)",
-      "pattern": "^Plan$"
+      "pattern": "^Plan$",
+      "default": "Plan"
     },
     "locatie": {
       "oneOf": [
@@ -34,34 +35,10 @@
       }
     },
     "documentlocatie": {
-      "type": "object",
-      "description": "De plaats waar het Document is opgeslagen of raadpleegbaar is.",
-      "properties": {
-        "@id": {
-          "type": "string",
-          "format": "uri"
-        }
-      },
-      "required": [
-        "@id"
-      ]
+      "$ref": "#/components/schemas/Plan.documentlocatie"
     },
     "beschrijving": {
-      "type": "object",
-      "description": "Beschrijving van het Document.",
-      "properties": {
-        "@value": {
-          "type": "string"
-        },
-        "@language": {
-          "type": "string",
-          "pattern": "^nl$"
-        }
-      },
-      "required": [
-        "@value",
-        "@language"
-      ]
+      "$ref": "#/components/schemas/Plan.beschrijving"
     },
     "documentmediumtype": {
       "$ref": "#/components/schemas/Documentmediumtype"

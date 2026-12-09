@@ -10,27 +10,14 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Annotatie)",
-      "pattern": "^Annotatie$"
+      "pattern": "^Annotatie$",
+      "default": "Annotatie"
     },
     "tekst": {
       "type": "array",
-      "description": "Lijst van LangString items.",
+      "description": "Tekst van de Annotatie. Bvb de maat in het geval van een Maataanduiding. Lijst van LangString items.",
       "items": {
-        "type": "object",
-        "description": "Tekst van de Annotatie. Bvb de maat in het geval van een Maataanduiding.",
-        "properties": {
-          "@value": {
-            "type": "string"
-          },
-          "@language": {
-            "type": "string",
-            "pattern": "^nl$"
-          }
-        },
-        "required": [
-          "@value",
-          "@language"
-        ]
+        "$ref": "#/components/schemas/Annotatie.tekst"
       },
       "minItems": 1
     },
@@ -77,7 +64,7 @@
     },
     "geheel": {
       "type": "array",
-      "description": "Lijst van Annotatie items.",
+      "description": "Annotatie waarvan de Annotatie deel uitmaakt. Bvb de Maataanduiding waartoe de maatvoeringslijn behoort. Lijst van Annotatie items.",
       "items": {
         "oneOf": [
           {
@@ -99,7 +86,7 @@
     },
     "deel": {
       "type": "array",
-      "description": "Lijst van Annotatie items.",
+      "description": "Annotatie die deel uitmaakt van de Annotatie. Bvb de maatvoeringslijn in het geval van een Maataanduiding bestaande uit twee pijlen en een maatvoeringshulplijn. Lijst van Annotatie items.",
       "items": {
         "oneOf": [
           {

@@ -1,0 +1,61 @@
+{
+  "attributes": [],
+  "branchtag": "main",
+  "classes": [],
+  "config": "config/config-ap.json",
+  "contributors-column": "Role",
+  "contributors-file": "stakeholders.csv",
+  "datatypes": [],
+  "diagram": "IMKL-LD",
+  "documentcommit": "d08635cabd7b404aed530096a594269d4bf4faff",
+  "dummy": "001",
+  "eap": "IMKL-LD.eap",
+  "feedbackurl": "https://github.com/Informatievlaanderen/OSLOthema-imkl/issues",
+  "filename": "config/person.json",
+  "hostname": "https://belgif.github.io/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "name": "person",
+  "publication-date": "2025-02-06",
+  "publication-state": "https://data.vlaanderen.be/id/concept/StandaardStatus/ErkendeStandaard",
+  "referencedEntities": [],
+  "repository": "https://github.com/belgif/ICEGthema-person",
+  "repourl": "https://github.com/belgif/ICEGthema-imkl/tree/main",
+  "site": "site-skeleton/cable-pipe",
+  "standaardregisterurl": "https://data.vlaanderen.be/standaarden/applicatieprofiel-kabels-en-leidingen",
+  "template": "cable-pipe_en.j2",
+  "title": "Cables and Pipes",
+  "toolchaincommit": "929133b5d24342a36f1df36ca6c6c9a2a8f72002",
+  "translation": [
+    {
+      "language": "en",
+      "mergefile": "cable-pipe_en_merged.json",
+      "template": "cable-pipe_en.j2",
+      "title": "Cables and Pipes",
+      "translationjson": "cable-pipe_en.json"
+    },
+    {
+      "language": "nl",
+      "mergefile": "cable-pipe_nl_merged.json",
+      "template": "cable-pipe_nl.j2",
+      "title": "Kabels en Leidingen",
+      "translationjson": "cable-pipe_nl.json"
+    },
+    {
+      "language": "fr",
+      "mergefile": "cable-pipe_fr_merged.json",
+      "template": "cable-pipe_fr.j2",
+      "title": "Câbles et Conduites",
+      "translationjson": "cable-pipe_fr.json"
+    },
+    {
+      "autotranslate": true,
+      "language": "de",
+      "mergefile": "cable-pipe_de_merged.json",
+      "template": "cable-pipe_de.j2",
+      "title": "Kabel und Rohre",
+      "translationjson": "cable-pipe_de.json"
+    }
+  ],
+  "type": "ap",
+  "urlref": "/thematic/models/person"
+}

@@ -10,55 +10,28 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Nutsvoorzieningnetwerk)",
-      "pattern": "^Nutsvoorzieningnetwerk$"
+      "pattern": "^Nutsvoorzieningnetwerk$",
+      "default": "Nutsvoorzieningnetwerk"
     },
     "geografischeNaam": {
       "type": "array",
-      "description": "Lijst van LangString items.",
+      "description": "Naam waaronder het netwerk bekend staat. Lijst van LangString items.",
       "items": {
-        "type": "object",
-        "description": "Naam waaronder het netwerk bekend staat.",
-        "properties": {
-          "@value": {
-            "type": "string"
-          },
-          "@language": {
-            "type": "string",
-            "pattern": "^nl$"
-          }
-        },
-        "required": [
-          "@value",
-          "@language"
-        ]
+        "$ref": "#/components/schemas/Nutsvoorzieningnetwerk.geografischeNaam"
       },
       "minItems": 1
     },
     "disclaimer": {
       "type": "array",
-      "description": "Lijst van LangString items.",
+      "description": "Wettelijke tekst waarin vertrouwelijkheidsclausules worden beschreven die van toepassing zijn op de informatie over het nutsnetwerk. Lijst van LangString items.",
       "items": {
-        "type": "object",
-        "description": "Wettelijke tekst waarin vertrouwelijkheidsclausules worden beschreven die van toepassing zijn op de informatie over het nutsnetwerk.",
-        "properties": {
-          "@value": {
-            "type": "string"
-          },
-          "@language": {
-            "type": "string",
-            "pattern": "^nl$"
-          }
-        },
-        "required": [
-          "@value",
-          "@language"
-        ]
+        "$ref": "#/components/schemas/Nutsvoorzieningnetwerk.disclaimer"
       },
       "minItems": 1
     },
     "standaardVerticalePositiedetail": {
       "type": "array",
-      "description": "Lijst van VerticalePositie items.",
+      "description": "Standaard VerticalePositie van elementen in het netwerk. Bv de standaard Diepte waarop de elementen zich bevinden. Lijst van VerticalePositie items.",
       "items": {
         "oneOf": [
           {
@@ -84,7 +57,7 @@
     },
     "beschermdGebied": {
       "type": "array",
-      "description": "Lijst van BeschermdGebied items.",
+      "description": "Gebied waarbinnen bepaalde voorschriften gelden bij het uitvoeren van werken. Lijst van BeschermdGebied items.",
       "items": {
         "$ref": "#/components/schemas/BeschermdGebied"
       },
@@ -95,7 +68,7 @@
     },
     "documentatie": {
       "type": "array",
-      "description": "Lijst van Document items.",
+      "description": "Verwijzing naar een Document met extra informatie over het Netwerk. Lijst van Document items.",
       "items": {
         "oneOf": [
           {
@@ -117,7 +90,7 @@
     },
     "netwerk": {
       "type": "array",
-      "description": "Lijst van Nutsvoorzieningnetwerk items.",
+      "description": "Nutsvoorzieningnetwerk dat met het Nutsvoorzieningnetwerk is geassocieerd. Bvb een deelnetwerk. Lijst van Nutsvoorzieningnetwerk items.",
       "items": {
         "$ref": "#/components/schemas/Nutsvoorzieningnetwerk"
       },
@@ -125,7 +98,7 @@
     },
     "nutsvoorzieningInrichtingReferentie": {
       "type": "array",
-      "description": "Lijst van Activiteitencomplex items.",
+      "description": "Activiteitencomplex dat tot het netwerk behoort. Lijst van Activiteitencomplex items.",
       "items": {
         "$ref": "#/components/schemas/Activiteitencomplex"
       },
@@ -133,7 +106,7 @@
     },
     "element": {
       "type": "array",
-      "description": "Lijst van Nustvoorzieningnetwerkelement items.",
+      "description": "Nutsvoorzieningnetwerkelement dat tot het netwerk behoort. Lijst van Nustvoorzieningnetwerkelement items.",
       "items": {
         "oneOf": [
           {

@@ -10,19 +10,11 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse LengteëEnheid)",
-      "pattern": "^LengteëEnheid$"
+      "pattern": "^LengteëEnheid$",
+      "default": "LengteëEnheid"
     },
     "eenheidsidentificator": {
-      "type": "object",
-      "description": "Identificator van de eenheid. Bvb m voor meter.",
-      "properties": {
-        "@value": {
-          "type": "string"
-        }
-      },
-      "required": [
-        "@value"
-      ]
+      "$ref": "#/components/schemas/LengteëEnheid.eenheidsidentificator"
     }
   },
   "required": [

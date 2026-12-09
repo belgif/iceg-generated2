@@ -1,5 +1,16 @@
 {
   "title": "Geometry.gml",
   "description": "The geometry written in Geography Markup Language. Use \"http://www.opengis.net/ont/geosparql#gmlLiteral\" as type for the literal.",
-  "type": "string"
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@type": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "@value"
+  ]
 }

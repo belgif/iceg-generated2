@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Outlet)",
-      "pattern": "^Outlet$"
+      "pattern": "^Outlet$",
+      "default": "Outlet"
     },
     "typeOutlet": {
       "type": "array",

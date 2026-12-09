@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Diepte)",
-      "pattern": "^Diepte$"
+      "pattern": "^Diepte$",
+      "default": "Diepte"
     },
     "diepte": {
       "oneOf": [

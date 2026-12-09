@@ -10,41 +10,14 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse BeschermdGebied)",
-      "pattern": "^BeschermdGebied$"
+      "pattern": "^BeschermdGebied$",
+      "default": "BeschermdGebied"
     },
     "beschrijving": {
-      "type": "object",
-      "description": "Beschrijving van het BeschermdGebied.",
-      "properties": {
-        "@value": {
-          "type": "string"
-        },
-        "@language": {
-          "type": "string",
-          "pattern": "^nl$"
-        }
-      },
-      "required": [
-        "@value",
-        "@language"
-      ]
+      "$ref": "#/components/schemas/BeschermdGebied.beschrijving"
     },
     "naam": {
-      "type": "object",
-      "description": "Naam van het BeschermdGebied.",
-      "properties": {
-        "@value": {
-          "type": "string"
-        },
-        "@language": {
-          "type": "string",
-          "pattern": "^nl$"
-        }
-      },
-      "required": [
-        "@value",
-        "@language"
-      ]
+      "$ref": "#/components/schemas/BeschermdGebied.naam"
     },
     "geometrie": {
       "oneOf": [

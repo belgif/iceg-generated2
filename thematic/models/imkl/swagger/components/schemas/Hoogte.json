@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Hoogte)",
-      "pattern": "^Hoogte$"
+      "pattern": "^Hoogte$",
+      "default": "Hoogte"
     },
     "hoogte": {
       "oneOf": [

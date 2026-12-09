@@ -1,5 +1,5 @@
 {
-  "title": "Anwendungsprofil-Hydranten",
+  "title": "Anwendungsprofilhydranten",
   "uri": "https://belgif.github.io/thematic/models/hydrants",
   "issued": "2026-06-18",
   "filename": "hydrant",
@@ -13,8 +13,8 @@
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
   "statuslabel": "Ontwerp Standaard",
   "documentroot": "/thematic/models/hydrants",
-  "repositoryurl": "https://github.com/belgif/ICEGthema-hydrant/tree/1ef11b8e6731c253d57b07f2d47238a3ed6f159e",
-  "changelogurl": "https://github.com/belgif/ICEGthema-hydrant/blob/1ef11b8e6731c253d57b07f2d47238a3ed6f159e/CHANGELOG",
+  "repositoryurl": "https://github.com/belgif/ICEGthema-hydrant/tree/0317d215907507955784cfe50d45203057d7f958",
+  "changelogurl": "https://github.com/belgif/ICEGthema-hydrant/blob/0317d215907507955784cfe50d45203057d7f958/CHANGELOG",
   "feedbackurl": "https://github.com/belgif/thematic/issues",
   "standaardregisterurl": "TODO",
   "usesVocs": [],

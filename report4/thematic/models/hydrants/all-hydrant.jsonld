@@ -141,7 +141,7 @@
     }
   },
   "@id": "https://belgif.github.io/thematic/models/hydrants",
-  "generatedAtTime": "2026-10-13T14:05:53.094Z",
+  "generatedAtTime": "2026-12-09T12:42:18.067Z",
   "packages": [
     {
       "@id": "urn:oslo-toolchain:c09dfee910aec5d0268c9586b9285b101e4c2d781b80815f430b252246c3ae75",
@@ -4145,7 +4145,7 @@
     {
       "language": "fr",
       "template": "hydrant_fr.j2",
-      "title": "Profil d’application Bornes d’incendie",
+      "title": "Profil d’application Bornes d’alimentation",
       "translationjson": "hydrant_fr.json",
       "mergefile": "merge_hydrant_fr.jsonld",
       "autotranslate": true
@@ -4153,7 +4153,7 @@
     {
       "language": "de",
       "template": "hydrant_de.j2",
-      "title": "Anwendungsprofil-Hydranten",
+      "title": "Anwendungsprofilhydranten",
       "translationjson": "hydrant_de.json",
       "mergefile": "merge_hydrant_de.jsonld",
       "autotranslate": true
@@ -4165,7 +4165,7 @@
   "filename": "config/hydrants-ap.json",
   "repository": "https://github.com/belgif/ICEGthema-hydrant",
   "urlref": "/thematic/models/hydrants",
-  "documentcommit": "1ef11b8e6731c253d57b07f2d47238a3ed6f159e",
-  "toolchaincommit": "9d09a965efdb86f9446a9b66a8d613658a3ad7f3",
+  "documentcommit": "0317d215907507955784cfe50d45203057d7f958",
+  "toolchaincommit": "929133b5d24342a36f1df36ca6c6c9a2a8f72002",
   "hostname": "https://belgif.github.io/"
 }

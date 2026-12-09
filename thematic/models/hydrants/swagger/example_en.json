@@ -4286,7 +4286,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Concept)",
-            "pattern": "^Concept$"
+            "pattern": "^Concept$",
+            "default": "Concept"
           }
         },
         "required": [
@@ -4311,7 +4312,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Maintenance)",
-            "pattern": "^Maintenance$"
+            "pattern": "^Maintenance$",
+            "default": "Maintenance"
           },
           "date": {
             "$ref": "#/components/schemas/Maintenance.date"
@@ -4353,7 +4355,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Usage)",
-            "pattern": "^Usage$"
+            "pattern": "^Usage$",
+            "default": "Usage"
           },
           "date": {
             "$ref": "#/components/schemas/Usage.date"
@@ -4395,7 +4398,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Inspection)",
-            "pattern": "^Inspection$"
+            "pattern": "^Inspection$",
+            "default": "Inspection"
           },
           "date": {
             "$ref": "#/components/schemas/Inspection.date"
@@ -4428,7 +4432,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Unit)",
-            "pattern": "^Unit$"
+            "pattern": "^Unit$",
+            "default": "Unit"
           }
         },
         "required": [
@@ -4453,7 +4458,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse FireHydrant)",
-            "pattern": "^FireHydrant$"
+            "pattern": "^FireHydrant$",
+            "default": "FireHydrant"
           },
           "startDate": {
             "$ref": "#/components/schemas/FireHydrant.startDate"
@@ -4557,7 +4563,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Pipe)",
-            "pattern": "^Pipe$"
+            "pattern": "^Pipe$",
+            "default": "Pipe"
           },
           "flowRate": {
             "type": "array",
@@ -4655,7 +4662,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Organization)",
-            "pattern": "^Organization$"
+            "pattern": "^Organization$",
+            "default": "Organization"
           },
           "name": {
             "$ref": "#/components/schemas/LangString"
@@ -4695,12 +4703,34 @@
       "ContactPoint.hasEmail": {
         "title": "ContactPoint.hasEmail",
         "description": "Email address of the ContactPoint.",
-        "type": "string"
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@type": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "@value"
+        ]
       },
       "ContactPoint.hasTelephone": {
         "title": "ContactPoint.hasTelephone",
         "description": "A telephone number through which the ContactPoint can be contacted.",
-        "type": "string"
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@type": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "@value"
+        ]
       },
       "ContactPoint": {
         "title": "ContactPoint",
@@ -4714,7 +4744,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse ContactPoint)",
-            "pattern": "^ContactPoint$"
+            "pattern": "^ContactPoint$",
+            "default": "ContactPoint"
           },
           "hasEmail": {
             "$ref": "#/components/schemas/ContactPoint.hasEmail"
@@ -4740,7 +4771,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Valve)",
-            "pattern": "^Valve$"
+            "pattern": "^Valve$",
+            "default": "Valve"
           },
           "openingKey": {
             "$ref": "#/components/schemas/OpeningKeyType"
@@ -4774,7 +4806,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Outlet)",
-            "pattern": "^Outlet$"
+            "pattern": "^Outlet$",
+            "default": "Outlet"
           },
           "typeOutlet": {
             "type": "array",
@@ -4800,12 +4833,34 @@
       "Geometry.gml": {
         "title": "Geometry.gml",
         "description": "The geometry written in Geography Markup Language. Use \"http://www.opengis.net/ont/geosparql#gmlLiteral\" as type for the literal.",
-        "type": "string"
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@type": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "@value"
+        ]
       },
       "Geometry.wkt": {
         "title": "Geometry.wkt",
         "description": "The well-known text representation string describing the point, line or polygon. Use \"http://www.opengis.net/ont/geosparql#wktLiteral\" as type for the literal.",
-        "type": "string"
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@type": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "@value"
+        ]
       },
       "Geometry": {
         "title": "Geometry",
@@ -4819,7 +4874,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Geometry)",
-            "pattern": "^Geometry$"
+            "pattern": "^Geometry$",
+            "default": "Geometry"
           },
           "gml": {
             "$ref": "#/components/schemas/Geometry.gml"
@@ -4835,7 +4891,18 @@
       "QuantityValue.value": {
         "title": "QuantityValue.value",
         "description": "A property to relate an observable thing with a value expressed as a decimal.",
-        "type": "string"
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@type": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "@value"
+        ]
       },
       "QuantityValue": {
         "title": "QuantityValue",
@@ -4849,7 +4916,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse QuantityValue)",
-            "pattern": "^QuantityValue$"
+            "pattern": "^QuantityValue$",
+            "default": "QuantityValue"
           },
           "value": {
             "$ref": "#/components/schemas/QuantityValue.value"
@@ -4886,7 +4954,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse AddressRepresentation)",
-            "pattern": "^AddressRepresentation$"
+            "pattern": "^AddressRepresentation$",
+            "default": "AddressRepresentation"
           },
           "houseNumber": {
             "$ref": "#/components/schemas/AddressRepresentation.houseNumber"
@@ -4936,7 +5005,18 @@
       "Identifier.identifier": {
         "title": "Identifier.identifier",
         "description": "The value of this property is the Identifier itself.",
-        "type": "string"
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@type": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "@value"
+        ]
       },
       "Identifier": {
         "title": "Identifier",
@@ -4950,7 +5030,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Identifier)",
-            "pattern": "^Identifier$"
+            "pattern": "^Identifier$",
+            "default": "Identifier"
           },
           "dateOfIssue": {
             "$ref": "#/components/schemas/Identifier.dateOfIssue"
@@ -4983,12 +5064,38 @@
       "GeographicalName.sourceOfName": {
         "title": "GeographicalName.sourceOfName",
         "description": "Original data source from which the geographical name is taken from and integrated in the data set providing/publishing it. For some named spatial objects it might refer again to the publishing data set if no other information is available.",
-        "type": "string"
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@language": {
+            "type": "string",
+            "pattern": "^nl$"
+          }
+        },
+        "required": [
+          "@value",
+          "@language"
+        ]
       },
       "GeographicalName.spelling": {
         "title": "GeographicalName.spelling",
         "description": "A proper way of writing the geographical name.",
-        "type": "string"
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@language": {
+            "type": "string",
+            "pattern": "^nl$"
+          }
+        },
+        "required": [
+          "@value",
+          "@language"
+        ]
       },
       "GeographicalName": {
         "title": "GeographicalName",
@@ -5002,7 +5109,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse GeographicalName)",
-            "pattern": "^GeographicalName$"
+            "pattern": "^GeographicalName$",
+            "default": "GeographicalName"
           },
           "sourceOfName": {
             "$ref": "#/components/schemas/GeographicalName.sourceOfName"

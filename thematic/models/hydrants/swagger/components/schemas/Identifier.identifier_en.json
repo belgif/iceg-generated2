@@ -1,5 +1,16 @@
 {
   "title": "Identifier.identifier",
   "description": "The value of this property is the Identifier itself.",
-  "type": "string"
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@type": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "@value"
+  ]
 }

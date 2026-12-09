@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Maintenance)",
-      "pattern": "^Maintenance$"
+      "pattern": "^Maintenance$",
+      "default": "Maintenance"
     },
     "date": {
       "$ref": "#/components/schemas/Maintenance.date"

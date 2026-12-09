@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse AddressRepresentation)",
-      "pattern": "^AddressRepresentation$"
+      "pattern": "^AddressRepresentation$",
+      "default": "AddressRepresentation"
     },
     "houseNumber": {
       "$ref": "#/components/schemas/AddressRepresentation.houseNumber"

@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse EnterYourTranslationHere)",
-      "pattern": "^EnterYourTranslationHere$"
+      "pattern": "^EnterYourTranslationHere$",
+      "default": "EnterYourTranslationHere"
     },
     "enterYourTranslationHere": {
       "$ref": "#/components/schemas/EnterYourTranslationHere"

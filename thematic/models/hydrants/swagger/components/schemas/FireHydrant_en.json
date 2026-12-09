@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse FireHydrant)",
-      "pattern": "^FireHydrant$"
+      "pattern": "^FireHydrant$",
+      "default": "FireHydrant"
     },
     "startDate": {
       "$ref": "#/components/schemas/FireHydrant.startDate"

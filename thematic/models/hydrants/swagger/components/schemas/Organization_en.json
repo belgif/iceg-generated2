@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Organization)",
-      "pattern": "^Organization$"
+      "pattern": "^Organization$",
+      "default": "Organization"
     },
     "name": {
       "$ref": "#/components/schemas/LangString"

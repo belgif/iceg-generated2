@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Getal)",
-      "pattern": "^Getal$"
+      "pattern": "^Getal$",
+      "default": "Getal"
     }
   },
   "required": [

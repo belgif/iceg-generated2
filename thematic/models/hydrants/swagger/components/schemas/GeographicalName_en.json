@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse GeographicalName)",
-      "pattern": "^GeographicalName$"
+      "pattern": "^GeographicalName$",
+      "default": "GeographicalName"
     },
     "sourceOfName": {
       "$ref": "#/components/schemas/GeographicalName.sourceOfName"

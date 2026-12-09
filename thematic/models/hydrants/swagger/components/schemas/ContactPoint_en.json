@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse ContactPoint)",
-      "pattern": "^ContactPoint$"
+      "pattern": "^ContactPoint$",
+      "default": "ContactPoint"
     },
     "hasEmail": {
       "$ref": "#/components/schemas/ContactPoint.hasEmail"

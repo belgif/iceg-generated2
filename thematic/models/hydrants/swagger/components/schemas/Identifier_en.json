@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Identifier)",
-      "pattern": "^Identifier$"
+      "pattern": "^Identifier$",
+      "default": "Identifier"
     },
     "dateOfIssue": {
       "$ref": "#/components/schemas/Identifier.dateOfIssue"

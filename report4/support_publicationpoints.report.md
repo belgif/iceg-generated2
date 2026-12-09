@@ -4,4 +4,6 @@
 #||#  
 #||#   + adding supporting /home/circleci/project/config/test/imkl.publication.json
 #||#  
+#||#   + adding supporting /home/circleci/project/config/test/person.publication.json
+#||#  
 #||#  All directories are supported

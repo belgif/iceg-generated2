@@ -10,19 +10,11 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Meeteenheid)",
-      "pattern": "^Meeteenheid$"
+      "pattern": "^Meeteenheid$",
+      "default": "Meeteenheid"
     },
     "eenheidsidentificator": {
-      "type": "object",
-      "description": "Identificator van de eenheid. Bvb m voor meter.",
-      "properties": {
-        "@value": {
-          "type": "string"
-        }
-      },
-      "required": [
-        "@value"
-      ]
+      "$ref": "#/components/schemas/Meeteenheid.eenheidsidentificator"
     }
   },
   "required": [

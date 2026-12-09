@@ -1,0 +1,26 @@
+{
+  "title": "Cables and Pipes",
+  "issued": "2025-02-06",
+  "filename": "person",
+  "navigation": {
+    "self": "https://belgif.github.io//thematic/models/person"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "branchtag": "main",
+  "documenttype": "ap",
+  "documentconfig": {},
+  "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ErkendeStandaard",
+  "statuslabel": "Erkende Standaard",
+  "documentroot": "/thematic/models/person",
+  "repositoryurl": "https://github.com/belgif/ICEGthema-person/tree/d08635cabd7b404aed530096a594269d4bf4faff",
+  "changelogurl": "https://github.com/belgif/ICEGthema-person/blob/d08635cabd7b404aed530096a594269d4bf4faff/CHANGELOG",
+  "feedbackurl": "https://github.com/Informatievlaanderen/OSLOthema-imkl/issues",
+  "standaardregisterurl": "https://data.vlaanderen.be/standaarden/applicatieprofiel-kabels-en-leidingen",
+  "usesVocs": [],
+  "usesAPs": [],
+  "namespaces": [],
+  "inDomainNamespaces": [],
+  "primaryLanguage": "English",
+  "hostname": "https://belgif.github.io/",
+  "uridomain": "vocab.belgif.be"
+}

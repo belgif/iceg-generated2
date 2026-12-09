@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Knoop)",
-      "pattern": "^Knoop$"
+      "pattern": "^Knoop$",
+      "default": "Knoop"
     }
   },
   "required": [

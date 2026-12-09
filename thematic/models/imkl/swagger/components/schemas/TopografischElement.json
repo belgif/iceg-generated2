@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse TopografischElement)",
-      "pattern": "^TopografischElement$"
+      "pattern": "^TopografischElement$",
+      "default": "TopografischElement"
     },
     "topografischElementtype": {
       "$ref": "#/components/schemas/TopografischElementtype"

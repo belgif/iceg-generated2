@@ -10,28 +10,15 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Functie)",
-      "pattern": "^Functie$"
+      "pattern": "^Functie$",
+      "default": "Functie"
     },
     "beschrijving": {
-      "type": "object",
-      "description": "Een meer gedtailleerde beschrijving van de functie.",
-      "properties": {
-        "@value": {
-          "type": "string"
-        },
-        "@language": {
-          "type": "string",
-          "pattern": "^nl$"
-        }
-      },
-      "required": [
-        "@value",
-        "@language"
-      ]
+      "$ref": "#/components/schemas/Functie.beschrijving"
     },
     "activiteit": {
       "type": "array",
-      "description": "Lijst van EconomischeActiviteittype items.",
+      "description": "Classificatie van de activiteit. Gebruik bij voorkeur de NACE codes. Lijst van EconomischeActiviteittype items.",
       "items": {
         "$ref": "#/components/schemas/EconomischeActiviteittype"
       },
@@ -39,7 +26,7 @@
     },
     "input": {
       "type": "array",
-      "description": "Lijst van Inputoutputtype items.",
+      "description": "Invoer voor de activiteit in de functie. Lijst van Inputoutputtype items.",
       "items": {
         "$ref": "#/components/schemas/Inputoutputtype"
       },
@@ -47,7 +34,7 @@
     },
     "output": {
       "type": "array",
-      "description": "Lijst van Inputoutputtype items.",
+      "description": "Uitvoer van het resultaat van de activiteit in de functie. Lijst van Inputoutputtype items.",
       "items": {
         "$ref": "#/components/schemas/Inputoutputtype"
       },

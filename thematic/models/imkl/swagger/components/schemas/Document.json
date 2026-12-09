@@ -10,37 +10,14 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Document)",
-      "pattern": "^Document$"
+      "pattern": "^Document$",
+      "default": "Document"
     },
     "documentlocatie": {
-      "type": "object",
-      "description": "De plaats waar het Document is opgeslagen of raadpleegbaar is.",
-      "properties": {
-        "@id": {
-          "type": "string",
-          "format": "uri"
-        }
-      },
-      "required": [
-        "@id"
-      ]
+      "$ref": "#/components/schemas/Document.documentlocatie"
     },
     "beschrijving": {
-      "type": "object",
-      "description": "Beschrijving van het Document.",
-      "properties": {
-        "@value": {
-          "type": "string"
-        },
-        "@language": {
-          "type": "string",
-          "pattern": "^nl$"
-        }
-      },
-      "required": [
-        "@value",
-        "@language"
-      ]
+      "$ref": "#/components/schemas/Document.beschrijving"
     },
     "documentmediumtype": {
       "$ref": "#/components/schemas/Documentmediumtype"

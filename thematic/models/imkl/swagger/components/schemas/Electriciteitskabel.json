@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Electriciteitskabel)",
-      "pattern": "^Electriciteitskabel$"
+      "pattern": "^Electriciteitskabel$",
+      "default": "Electriciteitskabel"
     },
     "nominaleSpanning": {
       "oneOf": [
@@ -68,23 +69,9 @@
     },
     "technischeSpecificatie": {
       "type": "array",
-      "description": "Lijst van LangString items.",
+      "description": "Nadere bepaling van de linkset. Bijvoorbeeld 4g10 om 4-aderige kabel van 10mm doorsnee te specifiëren. Lijst van LangString items.",
       "items": {
-        "type": "object",
-        "description": "Nadere bepaling van de linkset. Bijvoorbeeld 4g10 om 4-aderige kabel van 10mm doorsnee te specifiëren.",
-        "properties": {
-          "@value": {
-            "type": "string"
-          },
-          "@language": {
-            "type": "string",
-            "pattern": "^nl$"
-          }
-        },
-        "required": [
-          "@value",
-          "@language"
-        ]
+        "$ref": "#/components/schemas/Electriciteitskabel.technischeSpecificatie"
       },
       "minItems": 1
     },
@@ -93,7 +80,7 @@
     },
     "risico": {
       "type": "array",
-      "description": "Lijst van RisicoType items.",
+      "description": "Geeft aan of de linkset als gevaarlijk kan beschouwd worden. Lijst van RisicoType items.",
       "items": {
         "$ref": "#/components/schemas/RisicoType"
       },
@@ -107,7 +94,7 @@
     },
     "inNetwerk": {
       "type": "array",
-      "description": "Lijst van Nutsvoorzieningnetwerk items.",
+      "description": "Nutsvoorzieningnetwerk waartoe het element behoort. Lijst van Nutsvoorzieningnetwerk items.",
       "items": {
         "$ref": "#/components/schemas/Nutsvoorzieningnetwerk"
       },
@@ -115,7 +102,7 @@
     },
     "link": {
       "type": "array",
-      "description": "Lijst van GeneriekeLink items.",
+      "description": "Nutsvoorzieninglinksequentie of Nutsvoorzieninglink die deel uitmaakt van de Linkset. Lijst van GeneriekeLink items.",
       "items": {
         "$ref": "#/components/schemas/GeneriekeLink"
       },
@@ -128,44 +115,14 @@
       "$ref": "#/components/schemas/Waarschuwingstype"
     },
     "geldigVan": {
-      "type": "object",
-      "description": "Tijdstip vanaf wanneer het element in de werkelijkheid bestond.",
-      "properties": {
-        "@value": {
-          "type": "string",
-          "format": "date-time"
-        },
-        "@type": {
-          "type": "string",
-          "pattern": "^DateTime$"
-        }
-      },
-      "required": [
-        "@value",
-        "@type"
-      ]
+      "$ref": "#/components/schemas/Electriciteitskabel.geldigVan"
     },
     "geldigTot": {
-      "type": "object",
-      "description": "Tijdstip tot wanneer het element in de werkelijkheid bestond.",
-      "properties": {
-        "@value": {
-          "type": "string",
-          "format": "date-time"
-        },
-        "@type": {
-          "type": "string",
-          "pattern": "^DateTime$"
-        }
-      },
-      "required": [
-        "@value",
-        "@type"
-      ]
+      "$ref": "#/components/schemas/Electriciteitskabel.geldigTot"
     },
     "verticalePositiedetail": {
       "type": "array",
-      "description": "Lijst van VerticalePositie items.",
+      "description": "Detail van de VerticalePositie van het element. Bv diepte. Lijst van VerticalePositie items.",
       "items": {
         "oneOf": [
           {
@@ -197,7 +154,7 @@
     },
     "documentatie": {
       "type": "array",
-      "description": "Lijst van Document items.",
+      "description": "Verwijzing naar een Document met extra informatie over het element. Lijst van Document items.",
       "items": {
         "oneOf": [
           {
@@ -222,7 +179,7 @@
     },
     "nutsvoorzieningInrichtingReferentie": {
       "type": "array",
-      "description": "Lijst van Activiteitencomplex items.",
+      "description": "Verwijzing naar een Activiteitencomplex waarop het element betrekking heeft. Lijst van Activiteitencomplex items.",
       "items": {
         "$ref": "#/components/schemas/Activiteitencomplex"
       },

@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Valve)",
-      "pattern": "^Valve$"
+      "pattern": "^Valve$",
+      "default": "Valve"
     },
     "openingKey": {
       "$ref": "#/components/schemas/OpeningKeyType"

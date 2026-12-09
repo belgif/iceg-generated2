@@ -1,0 +1,20 @@
+{
+  "title": "Link",
+  "type": "object",
+  "description": "Curvilinear network element that connects two positions and represents a homogeneous path in the Network. The connected positions are represented by Nodes.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Link)",
+      "pattern": "^Link$",
+      "default": "Link"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

@@ -1,5 +1,16 @@
 {
   "title": "ContactPoint.hasTelephone",
   "description": "A telephone number through which the ContactPoint can be contacted.",
-  "type": "string"
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@type": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "@value"
+  ]
 }

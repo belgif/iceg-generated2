@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse QuantityValue)",
-      "pattern": "^QuantityValue$"
+      "pattern": "^QuantityValue$",
+      "default": "QuantityValue"
     },
     "value": {
       "$ref": "#/components/schemas/QuantityValue.value"

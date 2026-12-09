@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Maat)",
-      "pattern": "^Maat$"
+      "pattern": "^Maat$",
+      "default": "Maat"
     },
     "waarde": {
       "$ref": "#/components/schemas/Getal"

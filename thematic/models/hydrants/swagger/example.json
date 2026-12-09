@@ -462,7 +462,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse EnterYourTranslationHere)",
-            "pattern": "^EnterYourTranslationHere$"
+            "pattern": "^EnterYourTranslationHere$",
+            "default": "EnterYourTranslationHere"
           },
           "enterYourTranslationHere": {
             "$ref": "#/components/schemas/EnterYourTranslationHere"
@@ -489,7 +490,20 @@
       "EnterYourTranslationHere.enterYourTranslationHere": {
         "title": "EnterYourTranslationHere.enterYourTranslationHere",
         "description": "Enter your translation here",
-        "type": "string"
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@language": {
+            "type": "string",
+            "pattern": "^nl$"
+          }
+        },
+        "required": [
+          "@value",
+          "@language"
+        ]
       }
     }
   }

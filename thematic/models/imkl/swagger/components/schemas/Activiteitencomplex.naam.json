@@ -1,0 +1,18 @@
+{
+  "title": "Activiteitencomplex.naam",
+  "description": "Naam waaronder het complex gekend is.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@language": {
+      "type": "string",
+      "pattern": "^nl$"
+    }
+  },
+  "required": [
+    "@value",
+    "@language"
+  ]
+}

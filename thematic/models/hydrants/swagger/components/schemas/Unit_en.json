@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Unit)",
-      "pattern": "^Unit$"
+      "pattern": "^Unit$",
+      "default": "Unit"
     }
   },
   "required": [

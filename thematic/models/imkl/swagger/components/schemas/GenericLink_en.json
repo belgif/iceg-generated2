@@ -1,0 +1,20 @@
+{
+  "title": "GenericLink",
+  "type": "object",
+  "description": "Linear Network Element.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse GenericLink)",
+      "pattern": "^GenericLink$",
+      "default": "GenericLink"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

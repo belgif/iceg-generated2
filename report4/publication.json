@@ -14,5 +14,13 @@
     "name": "cable-pipe",
     "filename": "config/cable-pipe.json",
     "dummy": "003"
+  },
+  {
+    "urlref": "/thematic/models/person",
+    "repository": "https://github.com/belgif/ICEGthema-person",
+    "branchtag": "main",
+    "name": "person",
+    "filename": "config/person.json",
+    "dummy": "001"
   }
 ]

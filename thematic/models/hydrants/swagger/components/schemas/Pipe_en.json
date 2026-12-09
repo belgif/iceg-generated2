@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Pipe)",
-      "pattern": "^Pipe$"
+      "pattern": "^Pipe$",
+      "default": "Pipe"
     },
     "flowRate": {
       "type": "array",

@@ -1,5 +1,16 @@
 {
   "title": "Geometry.wkt",
   "description": "The well-known text representation string describing the point, line or polygon. Use \"http://www.opengis.net/ont/geosparql#wktLiteral\" as type for the literal.",
-  "type": "string"
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@type": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "@value"
+  ]
 }
