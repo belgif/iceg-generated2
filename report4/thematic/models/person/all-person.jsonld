@@ -1,11 +1,11 @@
 {
   "name": "person",
   "type": "ap",
-  "eap": "ICEG-Person.eap",
-  "diagram": "ICEG-Person-AP",
+  "eap": "person-ap.eap",
+  "diagram": "person",
   "template": "person.j2",
-  "title": "Application Profile Person",
-  "publication-state": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+  "title": "Person",
+  "publication-state": "Working Draft",
   "publication-date": "2026-12-09",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "contributors-file": "stakeholders.csv",
@@ -14,12 +14,11 @@
   "repourl": "https://github.com/belgif/ICEGthema-person/tree/main",
   "versionurl": "https://belgif.github.io/thematic/models/person",
   "feedbackurl": "https://github.com/belgif/thematic/issues",
-  "standaardregisterurl": "TODO",
   "translation": [
     {
       "language": "en",
       "template": "person.j2",
-      "title": "Application Profile Person",
+      "title": "Person",
       "translationjson": "person_en.json",
       "mergefile": "merge_person_en.jsonld",
       "autotranslate": false
@@ -27,7 +26,7 @@
     {
       "language": "nl",
       "template": "person_nl.j2",
-      "title": "Persoon met het sollicitatieprofiel",
+      "title": "Persoon",
       "translationjson": "person_nl.json",
       "mergefile": "merge_person_nl.jsonld",
       "autotranslate": true
@@ -35,7 +34,7 @@
     {
       "language": "fr",
       "template": "person_fr.j2",
-      "title": "Personne du profil de la demande",
+      "title": "Personne",
       "translationjson": "person_fr.json",
       "mergefile": "merge_person_fr.jsonld",
       "autotranslate": true
@@ -43,7 +42,7 @@
     {
       "language": "de",
       "template": "person_de.j2",
-      "title": "Person des Bewerbungsprofils",
+      "title": "Person",
       "translationjson": "person_de.json",
       "mergefile": "merge_person_de.jsonld",
       "autotranslate": true
@@ -51,11 +50,11 @@
   ],
   "config": "config/config-ap.json",
   "branchtag": "main",
-  "dummy": "002",
+  "dummy": "006",
   "filename": "config/person-ap.json",
   "repository": "https://github.com/belgif/ICEGthema-person",
   "urlref": "/thematic/models/person",
-  "documentcommit": "a1571d67699dc4378eb754a29b22f810c7d4b712",
-  "toolchaincommit": "ed9f89d85b5a86c3fd0c671fa2e9fa123b7daf72",
+  "documentcommit": "97c5d8232d32c00673954cd379fba5daa4e69898",
+  "toolchaincommit": "5a3d0b8f2f22f670dcc1e08655ea7097e773c642",
   "hostname": "https://belgif.github.io/"
 }

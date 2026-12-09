@@ -6,32 +6,31 @@
   "contributors-column": "Role",
   "contributors-file": "stakeholders.csv",
   "datatypes": [],
-  "diagram": "ICEG-Person-AP",
-  "documentcommit": "a1571d67699dc4378eb754a29b22f810c7d4b712",
-  "dummy": "002",
-  "eap": "ICEG-Person.eap",
+  "diagram": "person",
+  "documentcommit": "97c5d8232d32c00673954cd379fba5daa4e69898",
+  "dummy": "006",
+  "eap": "person-ap.eap",
   "feedbackurl": "https://github.com/belgif/thematic/issues",
   "filename": "config/person-ap.json",
   "hostname": "https://belgif.github.io/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "name": "person",
   "publication-date": "2026-12-09",
-  "publication-state": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+  "publication-state": "Working Draft",
   "referencedEntities": [],
   "repository": "https://github.com/belgif/ICEGthema-person",
   "repourl": "https://github.com/belgif/ICEGthema-person/tree/main",
   "site": "site-skeleton/person",
-  "standaardregisterurl": "TODO",
   "template": "person.j2",
-  "title": "Application Profile Person",
-  "toolchaincommit": "ed9f89d85b5a86c3fd0c671fa2e9fa123b7daf72",
+  "title": "Person",
+  "toolchaincommit": "5a3d0b8f2f22f670dcc1e08655ea7097e773c642",
   "translation": [
     {
       "autotranslate": false,
       "language": "en",
       "mergefile": "merge_person_en.jsonld",
       "template": "person.j2",
-      "title": "Application Profile Person",
+      "title": "Person",
       "translationjson": "person_en.json"
     },
     {
@@ -39,7 +38,7 @@
       "language": "nl",
       "mergefile": "merge_person_nl.jsonld",
       "template": "person_nl.j2",
-      "title": "Persoon met het sollicitatieprofiel",
+      "title": "Persoon",
       "translationjson": "person_nl.json"
     },
     {
@@ -47,7 +46,7 @@
       "language": "fr",
       "mergefile": "merge_person_fr.jsonld",
       "template": "person_fr.j2",
-      "title": "Personne du profil de la demande",
+      "title": "Personne",
       "translationjson": "person_fr.json"
     },
     {
@@ -55,7 +54,7 @@
       "language": "de",
       "mergefile": "merge_person_de.jsonld",
       "template": "person_de.j2",
-      "title": "Person des Bewerbungsprofils",
+      "title": "Person",
       "translationjson": "person_de.json"
     }
   ],
