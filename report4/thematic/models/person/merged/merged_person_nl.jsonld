@@ -6,9 +6,9 @@
   "contributors-column": "Role",
   "contributors-file": "stakeholders.csv",
   "datatypes": [],
-  "diagram": "person",
-  "documentcommit": "97c5d8232d32c00673954cd379fba5daa4e69898",
-  "dummy": "006",
+  "diagram": "ICEG-Person-IM-withEnumerations",
+  "documentcommit": "620ae715a20720a850802fe31c10496d0163de8b",
+  "dummy": "007",
   "eap": "person-ap.eap",
   "feedbackurl": "https://github.com/belgif/thematic/issues",
   "filename": "config/person-ap.json",
@@ -16,19 +16,18 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "name": "person",
   "publication-date": "2026-12-09",
-  "publication-state": "Working Draft",
+  "publication-state": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
   "referencedEntities": [],
   "repository": "https://github.com/belgif/ICEGthema-person",
   "repourl": "https://github.com/belgif/ICEGthema-person/tree/main",
   "site": "site-skeleton/person",
   "template": "person.j2",
   "title": "Person",
-  "toolchaincommit": "5a3d0b8f2f22f670dcc1e08655ea7097e773c642",
+  "toolchaincommit": "ffebdf5a8e87c833dc4ab600bdbf7e707f0f57c8",
   "translation": [
     {
-      "autotranslate": false,
       "language": "en",
-      "mergefile": "merge_person_en.jsonld",
+      "mergefile": "person_en_merged.jsonld",
       "template": "person.j2",
       "title": "Person",
       "translationjson": "person_en.json"
@@ -36,7 +35,7 @@
     {
       "autotranslate": true,
       "language": "nl",
-      "mergefile": "merge_person_nl.jsonld",
+      "mergefile": "person_nl_merged.jsonld",
       "template": "person_nl.j2",
       "title": "Persoon",
       "translationjson": "person_nl.json"
@@ -44,7 +43,7 @@
     {
       "autotranslate": true,
       "language": "fr",
-      "mergefile": "merge_person_fr.jsonld",
+      "mergefile": "person_fr_merged.jsonld",
       "template": "person_fr.j2",
       "title": "Personne",
       "translationjson": "person_fr.json"
@@ -52,7 +51,7 @@
     {
       "autotranslate": true,
       "language": "de",
-      "mergefile": "merge_person_de.jsonld",
+      "mergefile": "person_de_merged.jsonld",
       "template": "person_de.j2",
       "title": "Person",
       "translationjson": "person_de.json"

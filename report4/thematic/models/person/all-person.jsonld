@@ -2,10 +2,10 @@
   "name": "person",
   "type": "ap",
   "eap": "person-ap.eap",
-  "diagram": "person",
+  "diagram": "ICEG-Person-IM-withEnumerations",
   "template": "person.j2",
   "title": "Person",
-  "publication-state": "Working Draft",
+  "publication-state": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
   "publication-date": "2026-12-09",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "contributors-file": "stakeholders.csv",
@@ -20,15 +20,14 @@
       "template": "person.j2",
       "title": "Person",
       "translationjson": "person_en.json",
-      "mergefile": "merge_person_en.jsonld",
-      "autotranslate": false
+      "mergefile": "person_en_merged.jsonld"
     },
     {
       "language": "nl",
       "template": "person_nl.j2",
       "title": "Persoon",
       "translationjson": "person_nl.json",
-      "mergefile": "merge_person_nl.jsonld",
+      "mergefile": "person_nl_merged.jsonld",
       "autotranslate": true
     },
     {
@@ -36,7 +35,7 @@
       "template": "person_fr.j2",
       "title": "Personne",
       "translationjson": "person_fr.json",
-      "mergefile": "merge_person_fr.jsonld",
+      "mergefile": "person_fr_merged.jsonld",
       "autotranslate": true
     },
     {
@@ -44,17 +43,17 @@
       "template": "person_de.j2",
       "title": "Person",
       "translationjson": "person_de.json",
-      "mergefile": "merge_person_de.jsonld",
+      "mergefile": "person_de_merged.jsonld",
       "autotranslate": true
     }
   ],
   "config": "config/config-ap.json",
   "branchtag": "main",
-  "dummy": "006",
+  "dummy": "007",
   "filename": "config/person-ap.json",
   "repository": "https://github.com/belgif/ICEGthema-person",
   "urlref": "/thematic/models/person",
-  "documentcommit": "97c5d8232d32c00673954cd379fba5daa4e69898",
-  "toolchaincommit": "5a3d0b8f2f22f670dcc1e08655ea7097e773c642",
+  "documentcommit": "620ae715a20720a850802fe31c10496d0163de8b",
+  "toolchaincommit": "ffebdf5a8e87c833dc4ab600bdbf7e707f0f57c8",
   "hostname": "https://belgif.github.io/"
 }
