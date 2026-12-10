@@ -1,0 +1,18 @@
+{
+  "title": "GezinVestiging.voorkeursnaam",
+  "description": "Naam waarmee de Vestiging bij voorkeur wordt aangeduid.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@language": {
+      "type": "string",
+      "pattern": "^nl$"
+    }
+  },
+  "required": [
+    "@value",
+    "@language"
+  ]
+}

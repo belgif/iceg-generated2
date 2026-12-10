@@ -1,0 +1,6 @@
+{
+  "title": "ContactPoint.website",
+  "description": "Website that one can visit.",
+  "type": "string",
+  "format": "uri"
+}

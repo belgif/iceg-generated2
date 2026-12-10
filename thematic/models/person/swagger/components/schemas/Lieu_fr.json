@@ -1,0 +1,20 @@
+{
+  "title": "Lieu",
+  "type": "object",
+  "description": "Un emplacement peut correspondre à une localisation géographique identifiable (ISO 19112), mais il peut également s’agir d’un emplacement non géographique, tel qu’un répertoire, une ligne ou une colonne. Par conséquent, il existe de nombreuses manières d’",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Lieu)",
+      "pattern": "^Lieu$",
+      "default": "Lieu"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

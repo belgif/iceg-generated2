@@ -1,0 +1,14 @@
+{
+  "title": "HouseholdRelationType",
+  "type": "object",
+  "description": "Enumeratie van HouseholdRelationType",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    }
+  },
+  "required": [
+    "@id"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "title": "MéNageEmplacement",
+  "type": "object",
+  "description": "Lieu où séjourne la famille.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse MéNageEmplacement)",
+      "pattern": "^MéNageEmplacement$",
+      "default": "MéNageEmplacement"
+    },
+    "nomPriviléGié": {
+      "$ref": "#/components/schemas/MéNageEmplacement.nomPriviléGié"
+    },
+    "identificateur": {
+      "$ref": "#/components/schemas/Identificateur"
+    },
+    "siteDe": {
+      "type": "array",
+      "description": "Indique un site sur lequel l'Organisation possède une présence, même indirecte (domiciliation, boite postale). Lijst van Organisation items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Organisation"
+          },
+          {
+            "$ref": "#/components/schemas/MéNage"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Organisation": "#/components/schemas/Organisation",
+            "MéNage": "#/components/schemas/MéNage"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type",
+    "siteDe"
+  ]
+}

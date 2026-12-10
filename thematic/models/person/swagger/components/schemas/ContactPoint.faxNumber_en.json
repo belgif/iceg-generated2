@@ -1,0 +1,5 @@
+{
+  "title": "ContactPoint.faxNumber",
+  "description": "Fax number to which one can send a fax.",
+  "type": "string"
+}

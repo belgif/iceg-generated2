@@ -1,0 +1,23 @@
+{
+  "title": "Mariage",
+  "type": "object",
+  "description": "Une forme de cohabitation organisée par la loi civile ou religieuse de deux personnes.\r\nPeut, comme vivre ensemble, former la base d'une famille.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Mariage)",
+      "pattern": "^Mariage$",
+      "default": "Mariage"
+    },
+    "lieu": {
+      "$ref": "#/components/schemas/Lieu"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

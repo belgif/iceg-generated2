@@ -1,0 +1,7 @@
+{
+  "operationId": "ContratD’ObsèQuesGET",
+  "parameters": {
+    "id": "$response.body#/ContratD’ObsèQues.enterprise/@id"
+  },
+  "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Organisation` op te halen."
+}

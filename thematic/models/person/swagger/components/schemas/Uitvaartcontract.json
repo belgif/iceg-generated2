@@ -1,0 +1,43 @@
+{
+  "title": "Uitvaartcontract",
+  "type": "object",
+  "description": "Contract dat voor de uitvaart van een Persoon is afgesloten met een uitvaartonderneming.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Uitvaartcontract)",
+      "pattern": "^Uitvaartcontract$",
+      "default": "Uitvaartcontract"
+    },
+    "onderneming": {
+      "oneOf": [
+        {
+          "$ref": "#/components/schemas/Organisatie"
+        },
+        {
+          "$ref": "#/components/schemas/Gezin"
+        }
+      ],
+      "discriminator": {
+        "propertyName": "@type",
+        "mapping": {
+          "Organisatie": "#/components/schemas/Organisatie",
+          "Gezin": "#/components/schemas/Gezin"
+        }
+      }
+    },
+    "datum": {
+      "$ref": "#/components/schemas/Uitvaartcontract.datum"
+    },
+    "plaats": {
+      "$ref": "#/components/schemas/Plaats"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

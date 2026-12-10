@@ -1,0 +1,14 @@
+{
+  "title": "AdministrativeStatus",
+  "type": "object",
+  "description": "Enumeratie van AdministrativeStatus",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    }
+  },
+  "required": [
+    "@id"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Adresvoorstelling.postnaam",
+  "description": "De belangrijkste postafdeling van het adres, meestal de stad.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@language": {
+      "type": "string",
+      "pattern": "^nl$"
+    }
+  },
+  "required": [
+    "@value",
+    "@language"
+  ]
+}

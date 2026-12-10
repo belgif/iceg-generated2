@@ -1,0 +1,24 @@
+{
+  "title": "Title",
+  "type": "object",
+  "description": "An official, hereditary, or acquired designation added to a person's name, indicating their social status, nobility, office, profession, or academic degrees.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Title)",
+      "pattern": "^Title$",
+      "default": "Title"
+    },
+    "type": {
+      "$ref": "#/components/schemas/TitleType"
+    }
+  },
+  "required": [
+    "@type",
+    "type"
+  ]
+}

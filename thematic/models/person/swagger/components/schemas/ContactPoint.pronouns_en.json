@@ -1,0 +1,18 @@
+{
+  "title": "ContactPoint.pronouns",
+  "description": "Een korte reeks die voornaamwoorden voor een persoon opsomt of beschrijft.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@language": {
+      "type": "string",
+      "pattern": "^nl$"
+    }
+  },
+  "required": [
+    "@value",
+    "@language"
+  ]
+}

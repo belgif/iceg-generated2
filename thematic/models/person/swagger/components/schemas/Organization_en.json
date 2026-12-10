@@ -1,0 +1,49 @@
+{
+  "title": "Organization",
+  "type": "object",
+  "description": "Represents a collection of people organized together into a community or other social, commercial or political structure. The group has some common purpose or reason for existence which goes beyond the set of people belonging to it and can act as an Agent. Organizations are often decomposable into hierarchical structures.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Organization)",
+      "pattern": "^Organization$",
+      "default": "Organization"
+    },
+    "preferredName": {
+      "$ref": "#/components/schemas/Organization.preferredName"
+    },
+    "identifier": {
+      "$ref": "#/components/schemas/Identifier"
+    },
+    "hasSite": {
+      "type": "array",
+      "description": "Indicates a site at which the Organization has some presence even if only indirect (e.g. virtual office or a professional service which is acting as the registered address for a company). Lijst van Site items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Site"
+          },
+          {
+            "$ref": "#/components/schemas/HouseholdSite"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Site": "#/components/schemas/Site",
+            "HouseholdSite": "#/components/schemas/HouseholdSite"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type",
+    "hasSite"
+  ]
+}

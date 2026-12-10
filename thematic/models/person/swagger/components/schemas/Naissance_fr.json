@@ -1,0 +1,29 @@
+{
+  "title": "Naissance",
+  "type": "object",
+  "description": "La venue au monde d’une personne.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Naissance)",
+      "pattern": "^Naissance$",
+      "default": "Naissance"
+    },
+    "bron": {
+      "$ref": "#/components/schemas/SourceType"
+    },
+    "date": {
+      "$ref": "#/components/schemas/Instant"
+    },
+    "lieu": {
+      "$ref": "#/components/schemas/Lieu"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

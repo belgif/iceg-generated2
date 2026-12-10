@@ -6,6 +6,309 @@
     "version": "1.0.0"
   },
   "components": {
-    "schemas": {}
+    "schemas": {
+      "AlternativeNameType": {
+        "title": "AlternativeNameType",
+        "type": "object",
+        "description": "Enumeratie van AlternativeNameType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "ResidencyStatus": {
+        "title": "ResidencyStatus",
+        "type": "object",
+        "description": "Enumeratie van ResidencyStatus",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "TitleType": {
+        "title": "TitleType",
+        "type": "object",
+        "description": "Enumeratie van TitleType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "Nationality": {
+        "title": "Nationality",
+        "type": "object",
+        "description": "Enumeratie van Nationality",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "HistoryReason": {
+        "title": "HistoryReason",
+        "type": "object",
+        "description": "Enumeratie van HistoryReason",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "TemporaryAbscenceReason": {
+        "title": "TemporaryAbscenceReason",
+        "type": "object",
+        "description": "Enumeratie van TemporaryAbscenceReason",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "EnterYourTranslationHere": {
+        "title": "EnterYourTranslationHere",
+        "type": "object",
+        "description": "Enter your translation here",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse EnterYourTranslationHere)",
+            "pattern": "^EnterYourTranslationHere$",
+            "default": "EnterYourTranslationHere"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "SourceType": {
+        "title": "SourceType",
+        "type": "object",
+        "description": "Enumeratie van SourceType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "RegisterType": {
+        "title": "RegisterType",
+        "type": "object",
+        "description": "Enumeratie van RegisterType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "IdentityProveType": {
+        "title": "IdentityProveType",
+        "type": "object",
+        "description": "Enumeratie van IdentityProveType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "PassportStatus": {
+        "title": "PassportStatus",
+        "type": "object",
+        "description": "Enumeratie van PassportStatus",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "BurialType": {
+        "title": "BurialType",
+        "type": "object",
+        "description": "Enumeratie van BurialType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "FuneralRitualType": {
+        "title": "FuneralRitualType",
+        "type": "object",
+        "description": "Enumeratie van FuneralRitualType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "CredentialType": {
+        "title": "CredentialType",
+        "type": "object",
+        "description": "Enumeratie van CredentialType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "CertificateType": {
+        "title": "CertificateType",
+        "type": "object",
+        "description": "Enumeratie van CertificateType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "PassportType": {
+        "title": "PassportType",
+        "type": "object",
+        "description": "Enumeratie van PassportType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "AdministrativeStatus": {
+        "title": "AdministrativeStatus",
+        "type": "object",
+        "description": "Enumeratie van AdministrativeStatus",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "EnterYourTranslationHere.enterYourTranslationHere": {
+        "title": "EnterYourTranslationHere.enterYourTranslationHere",
+        "description": "Enter your translation here",
+        "type": "string"
+      },
+      "Sex": {
+        "title": "Sex",
+        "type": "object",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Sex)",
+            "pattern": "^Sex$",
+            "default": "Sex"
+          },
+          "enterYourTranslationHere": {
+            "$ref": "#/components/schemas/EnterYourTranslationHere"
+          }
+        },
+        "required": [
+          "@type",
+          "enterYourTranslationHere"
+        ]
+      }
+    },
+    "links": {
+      "EnterYourTranslationHere.enterYourTranslationHere": {
+        "operationId": "EnterYourTranslationHereGET",
+        "parameters": {
+          "id": "$response.body#/EnterYourTranslationHere.enterYourTranslationHere/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `EnterYourTranslationHere` op te halen."
+      },
+      "EnterYourTranslationHere.bron": {
+        "operationId": "EnterYourTranslationHereGET",
+        "parameters": {
+          "id": "$response.body#/EnterYourTranslationHere.bron/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `SourceType` op te halen."
+      },
+      "Sex.enterYourTranslationHere": {
+        "operationId": "SexGET",
+        "parameters": {
+          "id": "$response.body#/Sex.enterYourTranslationHere/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `EnterYourTranslationHere` op te halen."
+      },
+      "EnterYourTranslationHere.identity": {
+        "operationId": "EnterYourTranslationHereGET",
+        "parameters": {
+          "id": "$response.body#/EnterYourTranslationHere.identity/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `EnterYourTranslationHere` op te halen."
+      }
+    }
   }
 }

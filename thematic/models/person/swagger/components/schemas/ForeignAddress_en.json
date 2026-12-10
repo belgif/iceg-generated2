@@ -1,0 +1,20 @@
+{
+  "title": "ForeignAddress",
+  "type": "object",
+  "description": "Place of residence abroad.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse ForeignAddress)",
+      "pattern": "^ForeignAddress$",
+      "default": "ForeignAddress"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Passport",
+  "type": "object",
+  "description": "An identity document issued by a competent authority that allows a person to prove their identity and nationality, particularly for the purpose of international travel.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Passport)",
+      "pattern": "^Passport$",
+      "default": "Passport"
+    },
+    "passportNumber": {
+      "$ref": "#/components/schemas/Identifier"
+    },
+    "status": {
+      "$ref": "#/components/schemas/PassportStatus"
+    },
+    "type": {
+      "$ref": "#/components/schemas/CredentialType"
+    },
+    "issuanceDate": {
+      "$ref": "#/components/schemas/Passport.issuanceDate"
+    },
+    "validFrom": {
+      "$ref": "#/components/schemas/Passport.validFrom"
+    },
+    "validUntil": {
+      "$ref": "#/components/schemas/Passport.validUntil"
+    },
+    "identifier": {
+      "type": "array",
+      "description": "Identifier of the Credential. Lijst van Identifier items.",
+      "items": {
+        "$ref": "#/components/schemas/Identifier"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

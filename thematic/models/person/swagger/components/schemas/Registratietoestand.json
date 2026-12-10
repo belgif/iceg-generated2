@@ -1,0 +1,23 @@
+{
+  "title": "Registratietoestand",
+  "type": "object",
+  "description": "Status van de Persoon in het register.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Registratietoestand)",
+      "pattern": "^Registratietoestand$",
+      "default": "Registratietoestand"
+    },
+    "register": {
+      "$ref": "#/components/schemas/RegisterType"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

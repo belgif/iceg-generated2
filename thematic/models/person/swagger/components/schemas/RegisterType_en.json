@@ -1,0 +1,14 @@
+{
+  "title": "RegisterType",
+  "type": "object",
+  "description": "Enumeratie van RegisterType",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    }
+  },
+  "required": [
+    "@id"
+  ]
+}

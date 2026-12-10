@@ -1,0 +1,24 @@
+{
+  "title": "ReferenceAddress",
+  "type": "object",
+  "description": "Address of another person or legal entity for individuals with no fixed place of residence.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse ReferenceAddress)",
+      "pattern": "^ReferenceAddress$",
+      "default": "ReferenceAddress"
+    },
+    "endDate": {
+      "$ref": "#/components/schemas/ReferenceAddress.endDate"
+    }
+  },
+  "required": [
+    "@type",
+    "endDate"
+  ]
+}

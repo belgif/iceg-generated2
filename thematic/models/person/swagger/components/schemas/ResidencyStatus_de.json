@@ -1,0 +1,14 @@
+{
+  "title": "ResidencyStatus",
+  "type": "object",
+  "description": "Enumeratie van ResidencyStatus",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    }
+  },
+  "required": [
+    "@id"
+  ]
+}

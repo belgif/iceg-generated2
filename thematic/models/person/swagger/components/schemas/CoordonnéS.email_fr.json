@@ -1,0 +1,5 @@
+{
+  "title": "CoordonnéS.email",
+  "description": "Adresse électronique à laquelle on peut envoyer des e-mails.",
+  "type": "string"
+}

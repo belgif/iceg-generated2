@@ -1,0 +1,23 @@
+{
+  "title": "Plaats",
+  "type": "object",
+  "description": "Een identificeerbare geografische plaats.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Plaats)",
+      "pattern": "^Plaats$",
+      "default": "Plaats"
+    },
+    "plaatsnaam": {
+      "$ref": "#/components/schemas/Plaats.plaatsnaam"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

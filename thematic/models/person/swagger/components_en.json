@@ -6,6 +6,2836 @@
     "version": "1.0.0"
   },
   "components": {
-    "schemas": {}
+    "schemas": {
+      "HumanSex": {
+        "title": "HumanSex",
+        "type": "object",
+        "description": "Enumeratie van HumanSex",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "Nationality": {
+        "title": "Nationality",
+        "type": "object",
+        "description": "The relationship between an individual and a state, culture, or loyalty.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Nationality)",
+            "pattern": "^Nationality$",
+            "default": "Nationality"
+          },
+          "nationality": {
+            "$ref": "#/components/schemas/Nationality"
+          }
+        },
+        "required": [
+          "@type",
+          "nationality"
+        ]
+      },
+      "TitleType": {
+        "title": "TitleType",
+        "type": "object",
+        "description": "Enumeratie van TitleType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "AlternativeNameType": {
+        "title": "AlternativeNameType",
+        "type": "object",
+        "description": "Enumeratie van AlternativeNameType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "ResidencyStatus": {
+        "title": "ResidencyStatus",
+        "type": "object",
+        "description": "Enumeratie van ResidencyStatus",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "HistoryReason": {
+        "title": "HistoryReason",
+        "type": "object",
+        "description": "Enumeratie van HistoryReason",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "SourceType": {
+        "title": "SourceType",
+        "type": "object",
+        "description": "Enumeratie van SourceType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "AdministrativeStatus": {
+        "title": "AdministrativeStatus",
+        "type": "object",
+        "description": "Enumeratie van AdministrativeStatus",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "TemporaryAbscenceReason": {
+        "title": "TemporaryAbscenceReason",
+        "type": "object",
+        "description": "Enumeratie van TemporaryAbscenceReason",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "RegisterType": {
+        "title": "RegisterType",
+        "type": "object",
+        "description": "Enumeratie van RegisterType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "IdentityProveType": {
+        "title": "IdentityProveType",
+        "type": "object",
+        "description": "Enumeratie van IdentityProveType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "FuneralRitualType": {
+        "title": "FuneralRitualType",
+        "type": "object",
+        "description": "Enumeratie van FuneralRitualType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "CertificateType": {
+        "title": "CertificateType",
+        "type": "object",
+        "description": "Enumeratie van CertificateType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "PassportStatus": {
+        "title": "PassportStatus",
+        "type": "object",
+        "description": "Enumeratie van PassportStatus",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "PassportType": {
+        "title": "PassportType",
+        "type": "object",
+        "description": "Enumeratie van PassportType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "BurialType": {
+        "title": "BurialType",
+        "type": "object",
+        "description": "Enumeratie van BurialType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "Filiationtype": {
+        "title": "Filiationtype",
+        "type": "object",
+        "description": "Enumeratie van Filiationtype",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "CredentialType": {
+        "title": "CredentialType",
+        "type": "object",
+        "description": "Enumeratie van CredentialType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "CivilStateType": {
+        "title": "CivilStateType",
+        "type": "object",
+        "description": "Enumeratie van CivilStateType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "HouseholdRelationType": {
+        "title": "HouseholdRelationType",
+        "type": "object",
+        "description": "Enumeratie van HouseholdRelationType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "Person.givenNames": {
+        "title": "Person.givenNames",
+        "description": "Given names of the person (given names also known as firstnames).",
+        "type": "string"
+      },
+      "Person.title": {
+        "title": "Person.title",
+        "description": "Officiële, erfelijke of verkregen aanduiding die aan de naam van een Persoon is toegevoegd en die zijn sociale positie, adeldom, ambt, beroep of behaalde onderwijsgraden aangeeft.",
+        "type": "string"
+      },
+      "Person.alternativeName": {
+        "title": "Person.alternativeName",
+        "description": "Name which also reference to the same Person as official name, but deviates in usage, spelling, identity, etc.",
+        "type": "string"
+      },
+      "Person.fullName": {
+        "title": "Person.fullName",
+        "description": "The full name of the person, usually the combination of given names and family name.",
+        "type": "string"
+      },
+      "Person": {
+        "title": "Person",
+        "type": "object",
+        "description": "An individual person who may be dead or alive, but not imaginary. It is that restriction that makes <person:Person> a sub class of both <foaf:Person> and <schema:Person> which both cover imaginary characters as well as real people.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Person)",
+            "pattern": "^Person$",
+            "default": "Person"
+          },
+          "givenNames": {
+            "type": "array",
+            "description": "Given names of the person (given names also known as firstnames). Lijst van String items.",
+            "items": {
+              "$ref": "#/components/schemas/Person.givenNames"
+            },
+            "minItems": 1
+          },
+          "title": {
+            "type": "array",
+            "description": "Reference to a Person's Title. Lijst van Title items.",
+            "items": {
+              "$ref": "#/components/schemas/Title"
+            },
+            "minItems": 1
+          },
+          "alternativeName": {
+            "type": "array",
+            "description": "Name which also reference to the same Person as official name, but deviates in usage, spelling, identity, etc. Lijst van AlternativeName items.",
+            "items": {
+              "$ref": "#/components/schemas/AlternativeName"
+            },
+            "minItems": 1
+          },
+          "fullName": {
+            "$ref": "#/components/schemas/Person.fullName"
+          },
+          "identifier": {
+            "type": "array",
+            "description": "Identifier of the Person. Lijst van Identifier items.",
+            "items": {
+              "$ref": "#/components/schemas/Identifier"
+            },
+            "minItems": 1
+          },
+          "contactPoint": {
+            "$ref": "#/components/schemas/ContactPoint"
+          },
+          "gender": {
+            "type": "array",
+            "description": "Reference to the person's gender. Lijst van Sex items.",
+            "items": {
+              "$ref": "#/components/schemas/Sex"
+            },
+            "minItems": 1
+          },
+          "hasDeath": {
+            "$ref": "#/components/schemas/Death"
+          },
+          "hasBirth": {
+            "$ref": "#/components/schemas/Birth"
+          },
+          "isReferencePersonOf": {
+            "$ref": "#/components/schemas/Household"
+          },
+          "hasCivilStatus": {
+            "$ref": "#/components/schemas/CivilStatus"
+          },
+          "name": {
+            "type": "array",
+            "description": "Reference to the person's name. Lijst van Name items.",
+            "items": {
+              "$ref": "#/components/schemas/Name"
+            },
+            "minItems": 1
+          },
+          "hasNationality": {
+            "type": "array",
+            "description": "Nationalities of the person. Lijst van Nationality items.",
+            "items": {
+              "$ref": "#/components/schemas/Nationality"
+            },
+            "minItems": 1
+          },
+          "memberOf": {
+            "type": "array",
+            "description": "Indicates that a person is a member of the Organization with no indication of the nature of that membership or the role played. Lijst van Household items.",
+            "items": {
+              "$ref": "#/components/schemas/Household"
+            },
+            "minItems": 1
+          },
+          "parents": {
+            "type": "array",
+            "description": "Reference to the person who is their parent. Lijst van Parents items.",
+            "items": {
+              "$ref": "#/components/schemas/Parents"
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Birth": {
+        "title": "Birth",
+        "type": "object",
+        "description": "The coming into the world of a Person.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Birth)",
+            "pattern": "^Birth$",
+            "default": "Birth"
+          },
+          "bron": {
+            "$ref": "#/components/schemas/SourceType"
+          },
+          "date": {
+            "$ref": "#/components/schemas/Instant"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "LifeEvent": {
+        "title": "LifeEvent",
+        "type": "object",
+        "description": "Important event in a Person’s life.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse LifeEvent)",
+            "pattern": "^LifeEvent$",
+            "default": "LifeEvent"
+          },
+          "date": {
+            "$ref": "#/components/schemas/Instant"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Death": {
+        "title": "Death",
+        "type": "object",
+        "description": "The decease of a Person.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Death)",
+            "pattern": "^Death$",
+            "default": "Death"
+          },
+          "date": {
+            "$ref": "#/components/schemas/Instant"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Location.placeName": {
+        "title": "Location.placeName",
+        "description": "Name of the place or area.",
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@language": {
+            "type": "string",
+            "pattern": "^nl$"
+          }
+        },
+        "required": [
+          "@value",
+          "@language"
+        ]
+      },
+      "Location": {
+        "title": "Location",
+        "type": "object",
+        "description": "A location can be an identifiable geographic location (ISO 19112), but it can also be a non-geographic location, such as a directory, row, or column. As such, there are numerous ways in which location can be expressed.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Location)",
+            "pattern": "^Location$",
+            "default": "Location"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "HouseholdRelation": {
+        "title": "HouseholdRelation",
+        "type": "object",
+        "description": "Relationship between members of the same family.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse HouseholdRelation)",
+            "pattern": "^HouseholdRelation$",
+            "default": "HouseholdRelation"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Title": {
+        "title": "Title",
+        "type": "object",
+        "description": "An official, hereditary, or acquired designation added to a person's name, indicating their social status, nobility, office, profession, or academic degrees.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Title)",
+            "pattern": "^Title$",
+            "default": "Title"
+          },
+          "type": {
+            "$ref": "#/components/schemas/TitleType"
+          }
+        },
+        "required": [
+          "@type",
+          "type"
+        ]
+      },
+      "AlternativeName.fullName": {
+        "title": "AlternativeName.fullName",
+        "description": "The full name of the person, usually the combination of given names and family name.",
+        "type": "string"
+      },
+      "AlternativeName": {
+        "title": "AlternativeName",
+        "type": "object",
+        "description": "Name which also reference to the same Person as official name, but deviates in usage, spelling, identity, etc.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse AlternativeName)",
+            "pattern": "^AlternativeName$",
+            "default": "AlternativeName"
+          },
+          "fullName": {
+            "type": "array",
+            "description": "The full name of the person, usually the combination of given names and family name. Lijst van String items.",
+            "items": {
+              "$ref": "#/components/schemas/AlternativeName.fullName"
+            },
+            "minItems": 1
+          },
+          "type": {
+            "$ref": "#/components/schemas/AlternativeNameType"
+          },
+          "nationality": {
+            "$ref": "#/components/schemas/Nationality"
+          }
+        },
+        "required": [
+          "@type",
+          "fullName",
+          "type"
+        ]
+      },
+      "Name.givenNames": {
+        "title": "Name.givenNames",
+        "description": "Given names of the person (given names also known as firstnames).",
+        "type": "string"
+      },
+      "Name": {
+        "title": "Name",
+        "type": "object",
+        "description": "Names or a combination of names assigned to a person.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Name)",
+            "pattern": "^Name$",
+            "default": "Name"
+          },
+          "givenNames": {
+            "type": "array",
+            "description": "Given names of the person (given names also known as firstnames). Lijst van String items.",
+            "items": {
+              "$ref": "#/components/schemas/Name.givenNames"
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Sex": {
+        "title": "Sex",
+        "type": "object",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Sex)",
+            "pattern": "^Sex$",
+            "default": "Sex"
+          },
+          "type": {
+            "$ref": "#/components/schemas/HumanSex"
+          }
+        },
+        "required": [
+          "@type",
+          "type"
+        ]
+      },
+      "Version": {
+        "title": "Version",
+        "type": "object",
+        "description": "An entity during a specific period in reality.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Version)",
+            "pattern": "^Version$",
+            "default": "Version"
+          },
+          "reason": {
+            "$ref": "#/components/schemas/HistoryReason"
+          },
+          "endDate": {
+            "$ref": "#/components/schemas/Instant"
+          },
+          "startDate": {
+            "$ref": "#/components/schemas/Instant"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "MainResidenceAddress": {
+        "title": "MainResidenceAddress",
+        "type": "object",
+        "description": "Main residence of a Person.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse MainResidenceAddress)",
+            "pattern": "^MainResidenceAddress$",
+            "default": "MainResidenceAddress"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Domiciliation": {
+        "title": "Domiciliation",
+        "type": "object",
+        "description": "Main residence of a Person.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Domiciliation)",
+            "pattern": "^Domiciliation$",
+            "default": "Domiciliation"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "ForeignAddress": {
+        "title": "ForeignAddress",
+        "type": "object",
+        "description": "Place of residence abroad.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse ForeignAddress)",
+            "pattern": "^ForeignAddress$",
+            "default": "ForeignAddress"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "ReferenceAddress.endDate": {
+        "title": "ReferenceAddress.endDate",
+        "description": "The date on which the reference address expires.",
+        "type": "string",
+        "format": "date-time"
+      },
+      "ReferenceAddress": {
+        "title": "ReferenceAddress",
+        "type": "object",
+        "description": "Address of another person or legal entity for individuals with no fixed place of residence.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse ReferenceAddress)",
+            "pattern": "^ReferenceAddress$",
+            "default": "ReferenceAddress"
+          },
+          "endDate": {
+            "$ref": "#/components/schemas/ReferenceAddress.endDate"
+          }
+        },
+        "required": [
+          "@type",
+          "endDate"
+        ]
+      },
+      "TemporaryAbscenceAddress": {
+        "title": "TemporaryAbscenceAddress",
+        "type": "object",
+        "description": "Place of residence of a person who is temporarily absent.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse TemporaryAbscenceAddress)",
+            "pattern": "^TemporaryAbscenceAddress$",
+            "default": "TemporaryAbscenceAddress"
+          },
+          "reason": {
+            "$ref": "#/components/schemas/TemporaryAbscenceReason"
+          }
+        },
+        "required": [
+          "@type",
+          "reason"
+        ]
+      },
+      "Registration": {
+        "title": "Registration",
+        "type": "object",
+        "description": "Status of the registration of a Person in a registry.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Registration)",
+            "pattern": "^Registration$",
+            "default": "Registration"
+          },
+          "register": {
+            "$ref": "#/components/schemas/RegisterType"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "HouseholdSite.preferredName": {
+        "title": "HouseholdSite.preferredName",
+        "description": "Name by which the Site is preferably referred to.",
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@language": {
+            "type": "string",
+            "pattern": "^nl$"
+          }
+        },
+        "required": [
+          "@value",
+          "@language"
+        ]
+      },
+      "HouseholdSite": {
+        "title": "HouseholdSite",
+        "type": "object",
+        "description": "Location where the family is staying.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse HouseholdSite)",
+            "pattern": "^HouseholdSite$",
+            "default": "HouseholdSite"
+          },
+          "preferredName": {
+            "$ref": "#/components/schemas/HouseholdSite.preferredName"
+          },
+          "identifier": {
+            "$ref": "#/components/schemas/Identifier"
+          },
+          "siteOf": {
+            "type": "array",
+            "description": "Indicates an Organization which has some presence at the given site. Lijst van Organization items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/Organization"
+                },
+                {
+                  "$ref": "#/components/schemas/Household"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "Organization": "#/components/schemas/Organization",
+                  "Household": "#/components/schemas/Household"
+                }
+              }
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "@type",
+          "siteOf"
+        ]
+      },
+      "Site.preferredName": {
+        "title": "Site.preferredName",
+        "description": "Name by which the Site is preferably referred to.",
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@language": {
+            "type": "string",
+            "pattern": "^nl$"
+          }
+        },
+        "required": [
+          "@value",
+          "@language"
+        ]
+      },
+      "Site": {
+        "title": "Site",
+        "type": "object",
+        "description": "An office or other premise at which the organization is located. Many organizations are spread across multiple sites and many sites will host multiple locations. In most cases a Site will be a physical location. However, we don't exclude the possibility of non-physical sites such as a virtual office with an associated post box and phone reception service. Extensions may provide subclasses to denote particular types of site.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Site)",
+            "pattern": "^Site$",
+            "default": "Site"
+          },
+          "preferredName": {
+            "$ref": "#/components/schemas/Site.preferredName"
+          },
+          "identifier": {
+            "$ref": "#/components/schemas/Identifier"
+          },
+          "siteOf": {
+            "type": "array",
+            "description": "Indicates an Organization which has some presence at the given site. Lijst van Organization items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/Organization"
+                },
+                {
+                  "$ref": "#/components/schemas/Household"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "Organization": "#/components/schemas/Organization",
+                  "Household": "#/components/schemas/Household"
+                }
+              }
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "@type",
+          "siteOf"
+        ]
+      },
+      "CredentialSubject": {
+        "title": "CredentialSubject",
+        "type": "object",
+        "description": "The subject about whom one or more claims are made in the Credential.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse CredentialSubject)",
+            "pattern": "^CredentialSubject$",
+            "default": "CredentialSubject"
+          },
+          "hasClaim": {
+            "type": "array",
+            "description": "undefined By a \"claim,\" we refer to a specific statement about a subject—for example, the assertion that the subject has obtained a particular degree in a specific discipline. These claims are described using a weakly typed structure consisting of a named value; for instance, the claim might be named \"degree\" with a value of \"master,\" or \"discipline\" with a value of \"computer scientist.\" Lijst van StructuredValue items.",
+            "items": {
+              "$ref": "#/components/schemas/StructuredValue"
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Marriage": {
+        "title": "Marriage",
+        "type": "object",
+        "description": "A form of cohabitation organized by civil or religious law of two persons.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Marriage)",
+            "pattern": "^Marriage$",
+            "default": "Marriage"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "IdentityProve.issuanceDate": {
+        "title": "IdentityProve.issuanceDate",
+        "description": "Moment at which the credential was issued.",
+        "type": "string",
+        "format": "date-time"
+      },
+      "IdentityProve.validFrom": {
+        "title": "IdentityProve.validFrom",
+        "description": "The point in time from which the credential is valid.",
+        "type": "string",
+        "format": "date-time"
+      },
+      "IdentityProve.validUntil": {
+        "title": "IdentityProve.validUntil",
+        "description": "undefined",
+        "type": "string",
+        "format": "date-time"
+      },
+      "IdentityProve": {
+        "title": "IdentityProve",
+        "type": "object",
+        "description": "A document, issued by a competent authority, that can be used to prove a person's identity.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse IdentityProve)",
+            "pattern": "^IdentityProve$",
+            "default": "IdentityProve"
+          },
+          "type": {
+            "$ref": "#/components/schemas/CredentialType"
+          },
+          "cardNumber": {
+            "$ref": "#/components/schemas/Identifier"
+          },
+          "issuanceDate": {
+            "$ref": "#/components/schemas/IdentityProve.issuanceDate"
+          },
+          "validFrom": {
+            "$ref": "#/components/schemas/IdentityProve.validFrom"
+          },
+          "validUntil": {
+            "$ref": "#/components/schemas/IdentityProve.validUntil"
+          },
+          "identifier": {
+            "type": "array",
+            "description": "Identifier of the Credential. Lijst van Identifier items.",
+            "items": {
+              "$ref": "#/components/schemas/Identifier"
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Certificate.issuanceDate": {
+        "title": "Certificate.issuanceDate",
+        "description": "Moment at which the credential was issued.",
+        "type": "string",
+        "format": "date-time"
+      },
+      "Certificate.validFrom": {
+        "title": "Certificate.validFrom",
+        "description": "The point in time from which the credential is valid.",
+        "type": "string",
+        "format": "date-time"
+      },
+      "Certificate.validUntil": {
+        "title": "Certificate.validUntil",
+        "description": "undefined",
+        "type": "string",
+        "format": "date-time"
+      },
+      "Certificate": {
+        "title": "Certificate",
+        "type": "object",
+        "description": "A document in which a competent authority formally confirms that certain conditions, characteristics, or requirements have been met.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Certificate)",
+            "pattern": "^Certificate$",
+            "default": "Certificate"
+          },
+          "certificateNumber": {
+            "$ref": "#/components/schemas/Identifier"
+          },
+          "type": {
+            "$ref": "#/components/schemas/CredentialType"
+          },
+          "identity": {
+            "type": "array",
+            "description": "undefined Lijst van IdentityProve items.",
+            "items": {
+              "$ref": "#/components/schemas/IdentityProve"
+            },
+            "minItems": 1
+          },
+          "issuanceDate": {
+            "$ref": "#/components/schemas/Certificate.issuanceDate"
+          },
+          "validFrom": {
+            "$ref": "#/components/schemas/Certificate.validFrom"
+          },
+          "validUntil": {
+            "$ref": "#/components/schemas/Certificate.validUntil"
+          },
+          "identifier": {
+            "type": "array",
+            "description": "Identifier of the Credential. Lijst van Identifier items.",
+            "items": {
+              "$ref": "#/components/schemas/Identifier"
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Passport.issuanceDate": {
+        "title": "Passport.issuanceDate",
+        "description": "Moment at which the credential was issued.",
+        "type": "string",
+        "format": "date-time"
+      },
+      "Passport.validFrom": {
+        "title": "Passport.validFrom",
+        "description": "The point in time from which the credential is valid.",
+        "type": "string",
+        "format": "date-time"
+      },
+      "Passport.validUntil": {
+        "title": "Passport.validUntil",
+        "description": "undefined",
+        "type": "string",
+        "format": "date-time"
+      },
+      "Passport": {
+        "title": "Passport",
+        "type": "object",
+        "description": "An identity document issued by a competent authority that allows a person to prove their identity and nationality, particularly for the purpose of international travel.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Passport)",
+            "pattern": "^Passport$",
+            "default": "Passport"
+          },
+          "passportNumber": {
+            "$ref": "#/components/schemas/Identifier"
+          },
+          "status": {
+            "$ref": "#/components/schemas/PassportStatus"
+          },
+          "type": {
+            "$ref": "#/components/schemas/CredentialType"
+          },
+          "issuanceDate": {
+            "$ref": "#/components/schemas/Passport.issuanceDate"
+          },
+          "validFrom": {
+            "$ref": "#/components/schemas/Passport.validFrom"
+          },
+          "validUntil": {
+            "$ref": "#/components/schemas/Passport.validUntil"
+          },
+          "identifier": {
+            "type": "array",
+            "description": "Identifier of the Credential. Lijst van Identifier items.",
+            "items": {
+              "$ref": "#/components/schemas/Identifier"
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Willpower": {
+        "title": "Willpower",
+        "type": "object",
+        "description": "The expression by an individual of a choice, preference, or decision regarding a matter that concerns them personally.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Willpower)",
+            "pattern": "^Willpower$",
+            "default": "Willpower"
+          },
+          "statement": {
+            "$ref": "#/components/schemas/Statement"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "FuneralPreferences": {
+        "title": "FuneralPreferences",
+        "type": "object",
+        "description": "Expression of wishes regarding the individual's funeral.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse FuneralPreferences)",
+            "pattern": "^FuneralPreferences$",
+            "default": "FuneralPreferences"
+          },
+          "place": {
+            "$ref": "#/components/schemas/Location"
+          },
+          "contract": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Contract"
+              },
+              {
+                "$ref": "#/components/schemas/FuneralContract"
+              }
+            ],
+            "discriminator": {
+              "propertyName": "@type",
+              "mapping": {
+                "Contract": "#/components/schemas/Contract",
+                "FuneralContract": "#/components/schemas/FuneralContract"
+              }
+            }
+          },
+          "burial": {
+            "$ref": "#/components/schemas/BurialType"
+          },
+          "ritual": {
+            "$ref": "#/components/schemas/FuneralRitualType"
+          },
+          "representative": {
+            "$ref": "#/components/schemas/RegisteredPerson"
+          },
+          "statement": {
+            "$ref": "#/components/schemas/Statement"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "LegalStayAddress": {
+        "title": "LegalStayAddress",
+        "type": "object",
+        "description": "Legally established place of residence.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse LegalStayAddress)",
+            "pattern": "^LegalStayAddress$",
+            "default": "LegalStayAddress"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Statement.date": {
+        "title": "Statement.date",
+        "description": "Date on which the Statement was registered.",
+        "type": "string",
+        "format": "date"
+      },
+      "Statement": {
+        "title": "Statement",
+        "type": "object",
+        "description": "A document that records an expression of intent, an acknowledgement, or a confirmation by one or more persons.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Statement)",
+            "pattern": "^Statement$",
+            "default": "Statement"
+          },
+          "date": {
+            "$ref": "#/components/schemas/Statement.date"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Contract.date": {
+        "title": "Contract.date",
+        "description": "Date on which the Contract was registered.",
+        "type": "string",
+        "format": "date"
+      },
+      "Contract": {
+        "title": "Contract",
+        "type": "object",
+        "description": "A voluntary, deliberate agreement between parties with the legal capacity to act, whereby the parties bind themselves legally and provide consideration of value.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Contract)",
+            "pattern": "^Contract$",
+            "default": "Contract"
+          },
+          "date": {
+            "$ref": "#/components/schemas/Contract.date"
+          },
+          "place": {
+            "$ref": "#/components/schemas/Location"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "FuneralContract.date": {
+        "title": "FuneralContract.date",
+        "description": "Date on which the Contract was registered.",
+        "type": "string",
+        "format": "date"
+      },
+      "FuneralContract": {
+        "title": "FuneralContract",
+        "type": "object",
+        "description": "A contract entered into with a funeral home for an individual's funeral.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse FuneralContract)",
+            "pattern": "^FuneralContract$",
+            "default": "FuneralContract"
+          },
+          "company": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Organization"
+              },
+              {
+                "$ref": "#/components/schemas/Household"
+              }
+            ],
+            "discriminator": {
+              "propertyName": "@type",
+              "mapping": {
+                "Organization": "#/components/schemas/Organization",
+                "Household": "#/components/schemas/Household"
+              }
+            }
+          },
+          "date": {
+            "$ref": "#/components/schemas/FuneralContract.date"
+          },
+          "place": {
+            "$ref": "#/components/schemas/Location"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Parents": {
+        "title": "Parents",
+        "type": "object",
+        "description": "Persons to whom the individual is legally related as a child by virtue of descent or adoption.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Parents)",
+            "pattern": "^Parents$",
+            "default": "Parents"
+          },
+          "dateOfDescent": {
+            "$ref": "#/components/schemas/Instant"
+          },
+          "parent": {
+            "type": "array",
+            "description": "Reference to the person who is their parent. Lijst van Person items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/Person"
+                },
+                {
+                  "$ref": "#/components/schemas/RegisteredPerson"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "Person": "#/components/schemas/Person",
+                  "RegisteredPerson": "#/components/schemas/RegisteredPerson"
+                }
+              }
+            },
+            "minItems": 1,
+            "maxItems": 2
+          },
+          "descentType": {
+            "$ref": "#/components/schemas/Filiationtype"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Cohabitation": {
+        "title": "Cohabitation",
+        "type": "object",
+        "description": "Arrangement whereby two people who are not married live together.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Cohabitation)",
+            "pattern": "^Cohabitation$",
+            "default": "Cohabitation"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "RegisteredPerson.givenNames": {
+        "title": "RegisteredPerson.givenNames",
+        "description": "Given names of the person (given names also known as firstnames).",
+        "type": "string"
+      },
+      "RegisteredPerson.title": {
+        "title": "RegisteredPerson.title",
+        "description": "Officiële, erfelijke of verkregen aanduiding die aan de naam van een Persoon is toegevoegd en die zijn sociale positie, adeldom, ambt, beroep of behaalde onderwijsgraden aangeeft.",
+        "type": "string"
+      },
+      "RegisteredPerson.alternativeName": {
+        "title": "RegisteredPerson.alternativeName",
+        "description": "Name which also reference to the same Person as official name, but deviates in usage, spelling, identity, etc.",
+        "type": "string"
+      },
+      "RegisteredPerson.fullName": {
+        "title": "RegisteredPerson.fullName",
+        "description": "The full name of the person, usually the combination of given names and family name.",
+        "type": "string"
+      },
+      "RegisteredPerson": {
+        "title": "RegisteredPerson",
+        "type": "object",
+        "description": "A Person whose data is recorded in a register.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse RegisteredPerson)",
+            "pattern": "^RegisteredPerson$",
+            "default": "RegisteredPerson"
+          },
+          "registration": {
+            "type": "array",
+            "description": "Identification code of the Person in the register. Lijst van Identifier items.",
+            "items": {
+              "$ref": "#/components/schemas/Identifier"
+            },
+            "minItems": 1
+          },
+          "givenNames": {
+            "type": "array",
+            "description": "Given names of the person (given names also known as firstnames). Lijst van String items.",
+            "items": {
+              "$ref": "#/components/schemas/RegisteredPerson.givenNames"
+            },
+            "minItems": 1
+          },
+          "title": {
+            "type": "array",
+            "description": "Reference to a Person's Title. Lijst van Title items.",
+            "items": {
+              "$ref": "#/components/schemas/Title"
+            },
+            "minItems": 1
+          },
+          "alternativeName": {
+            "type": "array",
+            "description": "Name which also reference to the same Person as official name, but deviates in usage, spelling, identity, etc. Lijst van AlternativeName items.",
+            "items": {
+              "$ref": "#/components/schemas/AlternativeName"
+            },
+            "minItems": 1
+          },
+          "fullName": {
+            "$ref": "#/components/schemas/RegisteredPerson.fullName"
+          },
+          "identifier": {
+            "type": "array",
+            "description": "Identifier of the Person. Lijst van Identifier items.",
+            "items": {
+              "$ref": "#/components/schemas/Identifier"
+            },
+            "minItems": 1
+          },
+          "contactPoint": {
+            "$ref": "#/components/schemas/ContactPoint"
+          },
+          "gender": {
+            "type": "array",
+            "description": "Reference to the person's gender. Lijst van Sex items.",
+            "items": {
+              "$ref": "#/components/schemas/Sex"
+            },
+            "minItems": 1
+          },
+          "hasDeath": {
+            "$ref": "#/components/schemas/Death"
+          },
+          "hasBirth": {
+            "$ref": "#/components/schemas/Birth"
+          },
+          "isReferencePersonOf": {
+            "$ref": "#/components/schemas/Household"
+          },
+          "hasCivilStatus": {
+            "$ref": "#/components/schemas/CivilStatus"
+          },
+          "name": {
+            "type": "array",
+            "description": "Reference to the person's name. Lijst van Name items.",
+            "items": {
+              "$ref": "#/components/schemas/Name"
+            },
+            "minItems": 1
+          },
+          "hasNationality": {
+            "type": "array",
+            "description": "Nationalities of the person. Lijst van Nationality items.",
+            "items": {
+              "$ref": "#/components/schemas/Nationality"
+            },
+            "minItems": 1
+          },
+          "memberOf": {
+            "type": "array",
+            "description": "Indicates that a person is a member of the Organization with no indication of the nature of that membership or the role played. Lijst van Household items.",
+            "items": {
+              "$ref": "#/components/schemas/Household"
+            },
+            "minItems": 1
+          },
+          "parents": {
+            "type": "array",
+            "description": "Reference to the person who is their parent. Lijst van Parents items.",
+            "items": {
+              "$ref": "#/components/schemas/Parents"
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "@type",
+          "registration"
+        ]
+      },
+      "Descent": {
+        "title": "Descent",
+        "type": "object",
+        "description": "Descent is the descending line between different generations.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Descent)",
+            "pattern": "^Descent$",
+            "default": "Descent"
+          },
+          "descentType": {
+            "$ref": "#/components/schemas/Filiationtype"
+          },
+          "dateOfDescent": {
+            "$ref": "#/components/schemas/Instant"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "BelgianAddress": {
+        "title": "BelgianAddress",
+        "type": "object",
+        "description": "An \"address representation\" as conceptually defined by the INSPIRE Address Representation data type.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse BelgianAddress)",
+            "pattern": "^BelgianAddress$",
+            "default": "BelgianAddress"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Jurisdiction": {
+        "title": "Jurisdiction",
+        "type": "object",
+        "description": "The extent or range of judicial, law enforcement, or other authority.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Jurisdiction)",
+            "pattern": "^Jurisdiction$",
+            "default": "Jurisdiction"
+          },
+          "place": {
+            "$ref": "#/components/schemas/Location"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Household.preferredName": {
+        "title": "Household.preferredName",
+        "description": "Name by which the Organization is preferably referred to.",
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@language": {
+            "type": "string",
+            "pattern": "^nl$"
+          }
+        },
+        "required": [
+          "@value",
+          "@language"
+        ]
+      },
+      "Household": {
+        "title": "Household",
+        "type": "object",
+        "description": "Form of cooperation that forms a recognizable social unit (eg through marriage), with persons who are related or not, who have lasting ties and provide mutual support and care.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Household)",
+            "pattern": "^Household$",
+            "default": "Household"
+          },
+          "contactPoint": {
+            "$ref": "#/components/schemas/ContactPoint"
+          },
+          "referencePerson": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Person"
+              },
+              {
+                "$ref": "#/components/schemas/RegisteredPerson"
+              }
+            ],
+            "discriminator": {
+              "propertyName": "@type",
+              "mapping": {
+                "Person": "#/components/schemas/Person",
+                "RegisteredPerson": "#/components/schemas/RegisteredPerson"
+              }
+            }
+          },
+          "hasMember": {
+            "type": "array",
+            "description": "Indicates a person who is a member of the subject Organization. Lijst van Person items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/Person"
+                },
+                {
+                  "$ref": "#/components/schemas/RegisteredPerson"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "Person": "#/components/schemas/Person",
+                  "RegisteredPerson": "#/components/schemas/RegisteredPerson"
+                }
+              }
+            },
+            "minItems": 1
+          },
+          "preferredName": {
+            "$ref": "#/components/schemas/Household.preferredName"
+          },
+          "identifier": {
+            "$ref": "#/components/schemas/Identifier"
+          },
+          "hasSite": {
+            "type": "array",
+            "description": "Indicates a site at which the Organization has some presence even if only indirect (e.g. virtual office or a professional service which is acting as the registered address for a company). Lijst van Site items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/Site"
+                },
+                {
+                  "$ref": "#/components/schemas/HouseholdSite"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "Site": "#/components/schemas/Site",
+                  "HouseholdSite": "#/components/schemas/HouseholdSite"
+                }
+              }
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "@type",
+          "hasSite"
+        ]
+      },
+      "Organization.preferredName": {
+        "title": "Organization.preferredName",
+        "description": "Name by which the Organization is preferably referred to.",
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@language": {
+            "type": "string",
+            "pattern": "^nl$"
+          }
+        },
+        "required": [
+          "@value",
+          "@language"
+        ]
+      },
+      "Organization": {
+        "title": "Organization",
+        "type": "object",
+        "description": "Represents a collection of people organized together into a community or other social, commercial or political structure. The group has some common purpose or reason for existence which goes beyond the set of people belonging to it and can act as an Agent. Organizations are often decomposable into hierarchical structures.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Organization)",
+            "pattern": "^Organization$",
+            "default": "Organization"
+          },
+          "preferredName": {
+            "$ref": "#/components/schemas/Organization.preferredName"
+          },
+          "identifier": {
+            "$ref": "#/components/schemas/Identifier"
+          },
+          "hasSite": {
+            "type": "array",
+            "description": "Indicates a site at which the Organization has some presence even if only indirect (e.g. virtual office or a professional service which is acting as the registered address for a company). Lijst van Site items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/Site"
+                },
+                {
+                  "$ref": "#/components/schemas/HouseholdSite"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "Site": "#/components/schemas/Site",
+                  "HouseholdSite": "#/components/schemas/HouseholdSite"
+                }
+              }
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "@type",
+          "hasSite"
+        ]
+      },
+      "CivilStatus": {
+        "title": "CivilStatus",
+        "type": "object",
+        "description": "Civil status of a Person.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse CivilStatus)",
+            "pattern": "^CivilStatus$",
+            "default": "CivilStatus"
+          },
+          "type": {
+            "$ref": "#/components/schemas/CivilStateType"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "ContactPoint.email": {
+        "title": "ContactPoint.email",
+        "description": "Email address to which one can send emails.",
+        "type": "string"
+      },
+      "ContactPoint.faxNumber": {
+        "title": "ContactPoint.faxNumber",
+        "description": "Fax number to which one can send a fax.",
+        "type": "string"
+      },
+      "ContactPoint.pronouns": {
+        "title": "ContactPoint.pronouns",
+        "description": "Een korte reeks die voornaamwoorden voor een persoon opsomt of beschrijft.",
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@language": {
+            "type": "string",
+            "pattern": "^nl$"
+          }
+        },
+        "required": [
+          "@value",
+          "@language"
+        ]
+      },
+      "ContactPoint.telephone": {
+        "title": "ContactPoint.telephone",
+        "description": "Telephone number that can be called.",
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@type": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "@value"
+        ]
+      },
+      "ContactPoint.website": {
+        "title": "ContactPoint.website",
+        "description": "Website that one can visit.",
+        "type": "string",
+        "format": "uri"
+      },
+      "ContactPoint": {
+        "title": "ContactPoint",
+        "type": "object",
+        "description": "Information such as email, telephone number, or address that allows one to contact a person or entity.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse ContactPoint)",
+            "pattern": "^ContactPoint$",
+            "default": "ContactPoint"
+          },
+          "email": {
+            "type": "array",
+            "description": "Email address to which one can send emails. Lijst van String items.",
+            "items": {
+              "$ref": "#/components/schemas/ContactPoint.email"
+            },
+            "minItems": 1
+          },
+          "faxNumber": {
+            "type": "array",
+            "description": "Fax number to which one can send a fax. Lijst van String items.",
+            "items": {
+              "$ref": "#/components/schemas/ContactPoint.faxNumber"
+            },
+            "minItems": 1
+          },
+          "pronouns": {
+            "type": "array",
+            "description": "Een korte reeks die voornaamwoorden voor een persoon opsomt of beschrijft. Lijst van LangString items.",
+            "items": {
+              "$ref": "#/components/schemas/ContactPoint.pronouns"
+            },
+            "minItems": 1
+          },
+          "telephone": {
+            "type": "array",
+            "description": "Telephone number that can be called. Lijst van Literal items.",
+            "items": {
+              "$ref": "#/components/schemas/ContactPoint.telephone"
+            },
+            "minItems": 1
+          },
+          "website": {
+            "type": "array",
+            "description": "Website that one can visit. Lijst van URI items.",
+            "items": {
+              "$ref": "#/components/schemas/ContactPoint.website"
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Identifier.identifier": {
+        "title": "Identifier.identifier",
+        "description": "undefined The type of the string refers to the identification system (including its version), while the string itself refers to the actual identifier.",
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@type": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "@value"
+        ]
+      },
+      "Identifier": {
+        "title": "Identifier",
+        "type": "object",
+        "description": "Information used to uniquely identify an object.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Identifier)",
+            "pattern": "^Identifier$",
+            "default": "Identifier"
+          },
+          "identifier": {
+            "$ref": "#/components/schemas/Identifier.identifier"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "StructuredValue.name": {
+        "title": "StructuredValue.name",
+        "description": "Name of the value's type.",
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@type": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "@value"
+        ]
+      },
+      "StructuredValue": {
+        "title": "StructuredValue",
+        "type": "object",
+        "description": "Generic, weakly typed value.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse StructuredValue)",
+            "pattern": "^StructuredValue$",
+            "default": "StructuredValue"
+          },
+          "name": {
+            "$ref": "#/components/schemas/StructuredValue.name"
+          }
+        },
+        "required": [
+          "@type",
+          "name"
+        ]
+      },
+      "Instant.inXSDDate": {
+        "title": "Instant.inXSDDate",
+        "description": "Position in time expressed using xsd:date.",
+        "type": "string",
+        "format": "date"
+      },
+      "Instant": {
+        "title": "Instant",
+        "type": "object",
+        "description": "A moment with zero magnitude and zero duration.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Instant)",
+            "pattern": "^Instant$",
+            "default": "Instant"
+          },
+          "inXSDDate": {
+            "$ref": "#/components/schemas/Instant.inXSDDate"
+          },
+          "inDateTime": {
+            "$ref": "#/components/schemas/GeneralDateTimeDescription"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "GeneralDateTimeDescription.year": {
+        "title": "GeneralDateTimeDescription.year",
+        "description": "Year position within a calendar system.",
+        "type": "string"
+      },
+      "GeneralDateTimeDescription.month": {
+        "title": "GeneralDateTimeDescription.month",
+        "description": "Month position within a calendar system.",
+        "type": "string"
+      },
+      "GeneralDateTimeDescription.day": {
+        "title": "GeneralDateTimeDescription.day",
+        "description": "Day position within a calendar system.",
+        "type": "string"
+      },
+      "GeneralDateTimeDescription": {
+        "title": "GeneralDateTimeDescription",
+        "type": "object",
+        "description": "General description of date and time.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse GeneralDateTimeDescription)",
+            "pattern": "^GeneralDateTimeDescription$",
+            "default": "GeneralDateTimeDescription"
+          },
+          "year": {
+            "$ref": "#/components/schemas/GeneralDateTimeDescription.year"
+          },
+          "month": {
+            "$ref": "#/components/schemas/GeneralDateTimeDescription.month"
+          },
+          "day": {
+            "$ref": "#/components/schemas/GeneralDateTimeDescription.day"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "ProperInterval": {
+        "title": "ProperInterval",
+        "type": "object",
+        "description": "Temporal entity with a non-zero extent and duration—that is, one for which the start time and end time are distinct.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse ProperInterval)",
+            "pattern": "^ProperInterval$",
+            "default": "ProperInterval"
+          },
+          "hasEnd": {
+            "$ref": "#/components/schemas/Instant"
+          },
+          "hasBeginning": {
+            "$ref": "#/components/schemas/Instant"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "TemporalEntity": {
+        "title": "TemporalEntity",
+        "type": "object",
+        "description": "Abstract class for temporal objects.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse TemporalEntity)",
+            "pattern": "^TemporalEntity$",
+            "default": "TemporalEntity"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "TemporalPosition": {
+        "title": "TemporalPosition",
+        "type": "object",
+        "description": "Abstract class for temporal positions.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse TemporalPosition)",
+            "pattern": "^TemporalPosition$",
+            "default": "TemporalPosition"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      }
+    },
+    "links": {
+      "Person.identifier": {
+        "operationId": "PersonGET",
+        "parameters": {
+          "id": "$response.body#/Person.identifier/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identifier` op te halen."
+      },
+      "Person.contactPoint": {
+        "operationId": "PersonGET",
+        "parameters": {
+          "id": "$response.body#/Person.contactPoint/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `ContactPoint` op te halen."
+      },
+      "Person.gender": {
+        "operationId": "PersonGET",
+        "parameters": {
+          "id": "$response.body#/Person.gender/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Sex` op te halen."
+      },
+      "Person.hasDeath": {
+        "operationId": "PersonGET",
+        "parameters": {
+          "id": "$response.body#/Person.hasDeath/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Death` op te halen."
+      },
+      "Person.hasBirth": {
+        "operationId": "PersonGET",
+        "parameters": {
+          "id": "$response.body#/Person.hasBirth/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Birth` op te halen."
+      },
+      "Person.alternativeName": {
+        "operationId": "PersonGET",
+        "parameters": {
+          "id": "$response.body#/Person.alternativeName/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `AlternativeName` op te halen."
+      },
+      "Person.isReferencePersonOf": {
+        "operationId": "PersonGET",
+        "parameters": {
+          "id": "$response.body#/Person.isReferencePersonOf/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Household` op te halen."
+      },
+      "Person.hasCivilStatus": {
+        "operationId": "PersonGET",
+        "parameters": {
+          "id": "$response.body#/Person.hasCivilStatus/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `CivilStatus` op te halen."
+      },
+      "Person.name": {
+        "operationId": "PersonGET",
+        "parameters": {
+          "id": "$response.body#/Person.name/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Name` op te halen."
+      },
+      "Person.hasNationality": {
+        "operationId": "PersonGET",
+        "parameters": {
+          "id": "$response.body#/Person.hasNationality/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Nationality` op te halen."
+      },
+      "Person.title": {
+        "operationId": "PersonGET",
+        "parameters": {
+          "id": "$response.body#/Person.title/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Title` op te halen."
+      },
+      "Person.memberOf": {
+        "operationId": "PersonGET",
+        "parameters": {
+          "id": "$response.body#/Person.memberOf/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Household` op te halen."
+      },
+      "Person.parents": {
+        "operationId": "PersonGET",
+        "parameters": {
+          "id": "$response.body#/Person.parents/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Parents` op te halen."
+      },
+      "Birth.bron": {
+        "operationId": "BirthGET",
+        "parameters": {
+          "id": "$response.body#/Birth.bron/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `SourceType` op te halen."
+      },
+      "Birth.date": {
+        "operationId": "BirthGET",
+        "parameters": {
+          "id": "$response.body#/Birth.date/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Instant` op te halen."
+      },
+      "LifeEvent.date": {
+        "operationId": "LifeEventGET",
+        "parameters": {
+          "id": "$response.body#/LifeEvent.date/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Instant` op te halen."
+      },
+      "Death.date": {
+        "operationId": "DeathGET",
+        "parameters": {
+          "id": "$response.body#/Death.date/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Instant` op te halen."
+      },
+      "Title.type": {
+        "operationId": "TitleGET",
+        "parameters": {
+          "id": "$response.body#/Title.type/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `TitleType` op te halen."
+      },
+      "Nationality.nationality": {
+        "operationId": "NationalityGET",
+        "parameters": {
+          "id": "$response.body#/Nationality.nationality/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Nationality` op te halen."
+      },
+      "AlternativeName.type": {
+        "operationId": "AlternativeNameGET",
+        "parameters": {
+          "id": "$response.body#/AlternativeName.type/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `AlternativeNameType` op te halen."
+      },
+      "AlternativeName.nationality": {
+        "operationId": "AlternativeNameGET",
+        "parameters": {
+          "id": "$response.body#/AlternativeName.nationality/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Nationality` op te halen."
+      },
+      "Sex.type": {
+        "operationId": "SexGET",
+        "parameters": {
+          "id": "$response.body#/Sex.type/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HumanSex` op te halen."
+      },
+      "Version.reason": {
+        "operationId": "VersionGET",
+        "parameters": {
+          "id": "$response.body#/Version.reason/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+      },
+      "Version.endDate": {
+        "operationId": "VersionGET",
+        "parameters": {
+          "id": "$response.body#/Version.endDate/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Instant` op te halen."
+      },
+      "Version.startDate": {
+        "operationId": "VersionGET",
+        "parameters": {
+          "id": "$response.body#/Version.startDate/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Instant` op te halen."
+      },
+      "TemporaryAbscenceAddress.reason": {
+        "operationId": "TemporaryAbscenceAddressGET",
+        "parameters": {
+          "id": "$response.body#/TemporaryAbscenceAddress.reason/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `TemporaryAbscenceReason` op te halen."
+      },
+      "Registration.register": {
+        "operationId": "RegistrationGET",
+        "parameters": {
+          "id": "$response.body#/Registration.register/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `RegisterType` op te halen."
+      },
+      "HouseholdSite.identifier": {
+        "operationId": "HouseholdSiteGET",
+        "parameters": {
+          "id": "$response.body#/HouseholdSite.identifier/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identifier` op te halen."
+      },
+      "HouseholdSite.siteOf": {
+        "operationId": "HouseholdSiteGET",
+        "parameters": {
+          "id": "$response.body#/HouseholdSite.siteOf/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Organization` op te halen."
+      },
+      "Site.identifier": {
+        "operationId": "SiteGET",
+        "parameters": {
+          "id": "$response.body#/Site.identifier/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identifier` op te halen."
+      },
+      "Site.siteOf": {
+        "operationId": "SiteGET",
+        "parameters": {
+          "id": "$response.body#/Site.siteOf/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Organization` op te halen."
+      },
+      "CredentialSubject.hasClaim": {
+        "operationId": "CredentialSubjectGET",
+        "parameters": {
+          "id": "$response.body#/CredentialSubject.hasClaim/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `StructuredValue` op te halen."
+      },
+      "IdentityProve.type": {
+        "operationId": "IdentityProveGET",
+        "parameters": {
+          "id": "$response.body#/IdentityProve.type/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `CredentialType` op te halen."
+      },
+      "IdentityProve.cardNumber": {
+        "operationId": "IdentityProveGET",
+        "parameters": {
+          "id": "$response.body#/IdentityProve.cardNumber/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identifier` op te halen."
+      },
+      "IdentityProve.identifier": {
+        "operationId": "IdentityProveGET",
+        "parameters": {
+          "id": "$response.body#/IdentityProve.identifier/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identifier` op te halen."
+      },
+      "IdentityProve.credentialSubject": {
+        "operationId": "IdentityProveGET",
+        "parameters": {
+          "id": "$response.body#/IdentityProve.credentialSubject/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `CredentialSubject` op te halen."
+      },
+      "Certificate.certificateNumber": {
+        "operationId": "CertificateGET",
+        "parameters": {
+          "id": "$response.body#/Certificate.certificateNumber/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identifier` op te halen."
+      },
+      "Certificate.type": {
+        "operationId": "CertificateGET",
+        "parameters": {
+          "id": "$response.body#/Certificate.type/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `CredentialType` op te halen."
+      },
+      "Certificate.identity": {
+        "operationId": "CertificateGET",
+        "parameters": {
+          "id": "$response.body#/Certificate.identity/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `IdentityProve` op te halen."
+      },
+      "Certificate.identifier": {
+        "operationId": "CertificateGET",
+        "parameters": {
+          "id": "$response.body#/Certificate.identifier/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identifier` op te halen."
+      },
+      "Certificate.credentialSubject": {
+        "operationId": "CertificateGET",
+        "parameters": {
+          "id": "$response.body#/Certificate.credentialSubject/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `CredentialSubject` op te halen."
+      },
+      "Passport.passportNumber": {
+        "operationId": "PassportGET",
+        "parameters": {
+          "id": "$response.body#/Passport.passportNumber/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identifier` op te halen."
+      },
+      "Passport.status": {
+        "operationId": "PassportGET",
+        "parameters": {
+          "id": "$response.body#/Passport.status/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `PassportStatus` op te halen."
+      },
+      "Passport.type": {
+        "operationId": "PassportGET",
+        "parameters": {
+          "id": "$response.body#/Passport.type/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `CredentialType` op te halen."
+      },
+      "Passport.identifier": {
+        "operationId": "PassportGET",
+        "parameters": {
+          "id": "$response.body#/Passport.identifier/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identifier` op te halen."
+      },
+      "Passport.credentialSubject": {
+        "operationId": "PassportGET",
+        "parameters": {
+          "id": "$response.body#/Passport.credentialSubject/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `CredentialSubject` op te halen."
+      },
+      "Willpower.statement": {
+        "operationId": "WillpowerGET",
+        "parameters": {
+          "id": "$response.body#/Willpower.statement/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Statement` op te halen."
+      },
+      "FuneralPreferences.place": {
+        "operationId": "FuneralPreferencesGET",
+        "parameters": {
+          "id": "$response.body#/FuneralPreferences.place/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Location` op te halen."
+      },
+      "FuneralPreferences.contract": {
+        "operationId": "FuneralPreferencesGET",
+        "parameters": {
+          "id": "$response.body#/FuneralPreferences.contract/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Contract` op te halen."
+      },
+      "FuneralPreferences.burial": {
+        "operationId": "FuneralPreferencesGET",
+        "parameters": {
+          "id": "$response.body#/FuneralPreferences.burial/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `BurialType` op te halen."
+      },
+      "FuneralPreferences.ritual": {
+        "operationId": "FuneralPreferencesGET",
+        "parameters": {
+          "id": "$response.body#/FuneralPreferences.ritual/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `FuneralRitualType` op te halen."
+      },
+      "FuneralPreferences.representative": {
+        "operationId": "FuneralPreferencesGET",
+        "parameters": {
+          "id": "$response.body#/FuneralPreferences.representative/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `RegisteredPerson` op te halen."
+      },
+      "FuneralPreferences.statement": {
+        "operationId": "FuneralPreferencesGET",
+        "parameters": {
+          "id": "$response.body#/FuneralPreferences.statement/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Statement` op te halen."
+      },
+      "Statement.subject": {
+        "operationId": "StatementGET",
+        "parameters": {
+          "id": "$response.body#/Statement.subject/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Resource` op te halen."
+      },
+      "Contract.place": {
+        "operationId": "ContractGET",
+        "parameters": {
+          "id": "$response.body#/Contract.place/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Location` op te halen."
+      },
+      "FuneralContract.company": {
+        "operationId": "FuneralContractGET",
+        "parameters": {
+          "id": "$response.body#/FuneralContract.company/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Organization` op te halen."
+      },
+      "FuneralContract.place": {
+        "operationId": "FuneralContractGET",
+        "parameters": {
+          "id": "$response.body#/FuneralContract.place/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Location` op te halen."
+      },
+      "Parents.dateOfDescent": {
+        "operationId": "ParentsGET",
+        "parameters": {
+          "id": "$response.body#/Parents.dateOfDescent/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Instant` op te halen."
+      },
+      "Parents.parent": {
+        "operationId": "ParentsGET",
+        "parameters": {
+          "id": "$response.body#/Parents.parent/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Person` op te halen."
+      },
+      "Parents.descentType": {
+        "operationId": "ParentsGET",
+        "parameters": {
+          "id": "$response.body#/Parents.descentType/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Filiationtype` op te halen."
+      },
+      "RegisteredPerson.registration": {
+        "operationId": "RegisteredPersonGET",
+        "parameters": {
+          "id": "$response.body#/RegisteredPerson.registration/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identifier` op te halen."
+      },
+      "RegisteredPerson.registrationdetail": {
+        "operationId": "RegisteredPersonGET",
+        "parameters": {
+          "id": "$response.body#/RegisteredPerson.registrationdetail/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Registration` op te halen."
+      },
+      "RegisteredPerson.identifier": {
+        "operationId": "RegisteredPersonGET",
+        "parameters": {
+          "id": "$response.body#/RegisteredPerson.identifier/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identifier` op te halen."
+      },
+      "RegisteredPerson.contactPoint": {
+        "operationId": "RegisteredPersonGET",
+        "parameters": {
+          "id": "$response.body#/RegisteredPerson.contactPoint/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `ContactPoint` op te halen."
+      },
+      "RegisteredPerson.gender": {
+        "operationId": "RegisteredPersonGET",
+        "parameters": {
+          "id": "$response.body#/RegisteredPerson.gender/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Sex` op te halen."
+      },
+      "RegisteredPerson.hasDeath": {
+        "operationId": "RegisteredPersonGET",
+        "parameters": {
+          "id": "$response.body#/RegisteredPerson.hasDeath/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Death` op te halen."
+      },
+      "RegisteredPerson.hasBirth": {
+        "operationId": "RegisteredPersonGET",
+        "parameters": {
+          "id": "$response.body#/RegisteredPerson.hasBirth/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Birth` op te halen."
+      },
+      "RegisteredPerson.alternativeName": {
+        "operationId": "RegisteredPersonGET",
+        "parameters": {
+          "id": "$response.body#/RegisteredPerson.alternativeName/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `AlternativeName` op te halen."
+      },
+      "RegisteredPerson.isReferencePersonOf": {
+        "operationId": "RegisteredPersonGET",
+        "parameters": {
+          "id": "$response.body#/RegisteredPerson.isReferencePersonOf/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Household` op te halen."
+      },
+      "RegisteredPerson.hasCivilStatus": {
+        "operationId": "RegisteredPersonGET",
+        "parameters": {
+          "id": "$response.body#/RegisteredPerson.hasCivilStatus/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `CivilStatus` op te halen."
+      },
+      "RegisteredPerson.name": {
+        "operationId": "RegisteredPersonGET",
+        "parameters": {
+          "id": "$response.body#/RegisteredPerson.name/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Name` op te halen."
+      },
+      "RegisteredPerson.hasNationality": {
+        "operationId": "RegisteredPersonGET",
+        "parameters": {
+          "id": "$response.body#/RegisteredPerson.hasNationality/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Nationality` op te halen."
+      },
+      "RegisteredPerson.title": {
+        "operationId": "RegisteredPersonGET",
+        "parameters": {
+          "id": "$response.body#/RegisteredPerson.title/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Title` op te halen."
+      },
+      "RegisteredPerson.memberOf": {
+        "operationId": "RegisteredPersonGET",
+        "parameters": {
+          "id": "$response.body#/RegisteredPerson.memberOf/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Household` op te halen."
+      },
+      "RegisteredPerson.parents": {
+        "operationId": "RegisteredPersonGET",
+        "parameters": {
+          "id": "$response.body#/RegisteredPerson.parents/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Parents` op te halen."
+      },
+      "Descent.descentType": {
+        "operationId": "DescentGET",
+        "parameters": {
+          "id": "$response.body#/Descent.descentType/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Filiationtype` op te halen."
+      },
+      "Descent.dateOfDescent": {
+        "operationId": "DescentGET",
+        "parameters": {
+          "id": "$response.body#/Descent.dateOfDescent/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Instant` op te halen."
+      },
+      "Jurisdiction.place": {
+        "operationId": "JurisdictionGET",
+        "parameters": {
+          "id": "$response.body#/Jurisdiction.place/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Location` op te halen."
+      },
+      "Household.contactPoint": {
+        "operationId": "HouseholdGET",
+        "parameters": {
+          "id": "$response.body#/Household.contactPoint/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `ContactPoint` op te halen."
+      },
+      "Household.referencePerson": {
+        "operationId": "HouseholdGET",
+        "parameters": {
+          "id": "$response.body#/Household.referencePerson/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Person` op te halen."
+      },
+      "Household.hasMember": {
+        "operationId": "HouseholdGET",
+        "parameters": {
+          "id": "$response.body#/Household.hasMember/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Person` op te halen."
+      },
+      "Household.identifier": {
+        "operationId": "HouseholdGET",
+        "parameters": {
+          "id": "$response.body#/Household.identifier/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identifier` op te halen."
+      },
+      "Household.hasSite": {
+        "operationId": "HouseholdGET",
+        "parameters": {
+          "id": "$response.body#/Household.hasSite/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Site` op te halen."
+      },
+      "Organization.identifier": {
+        "operationId": "OrganizationGET",
+        "parameters": {
+          "id": "$response.body#/Organization.identifier/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identifier` op te halen."
+      },
+      "Organization.hasSite": {
+        "operationId": "OrganizationGET",
+        "parameters": {
+          "id": "$response.body#/Organization.hasSite/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Site` op te halen."
+      },
+      "CivilStatus.type": {
+        "operationId": "CivilStatusGET",
+        "parameters": {
+          "id": "$response.body#/CivilStatus.type/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `CivilStateType` op te halen."
+      }
+    }
   }
 }

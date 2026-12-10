@@ -1,0 +1,46 @@
+{
+  "title": "Paspoort",
+  "type": "object",
+  "description": "Een door een bevoegde overheid uitgegeven Identiteitsbewijs waarmee een persoon zijn identiteit en nationaliteit kan aantonen,in het bijzonder bij internationaal reizen.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Paspoort)",
+      "pattern": "^Paspoort$",
+      "default": "Paspoort"
+    },
+    "paspoortnummer": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "status": {
+      "$ref": "#/components/schemas/PassportStatus"
+    },
+    "type": {
+      "$ref": "#/components/schemas/CredentialType"
+    },
+    "uitgereiktOp": {
+      "$ref": "#/components/schemas/Paspoort.uitgereiktOp"
+    },
+    "geldigVan": {
+      "$ref": "#/components/schemas/Paspoort.geldigVan"
+    },
+    "geldigTot": {
+      "$ref": "#/components/schemas/Paspoort.geldigTot"
+    },
+    "identificator": {
+      "type": "array",
+      "description": "Identificator van de Credential. Lijst van Identificator items.",
+      "items": {
+        "$ref": "#/components/schemas/Identificator"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

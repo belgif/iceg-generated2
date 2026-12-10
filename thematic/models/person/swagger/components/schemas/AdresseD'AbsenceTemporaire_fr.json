@@ -1,0 +1,24 @@
+{
+  "title": "AdresseD'AbsenceTemporaire",
+  "type": "object",
+  "description": "Lieu de résidence d’une personne temporairement absente.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse AdresseD'AbsenceTemporaire)",
+      "pattern": "^AdresseD'AbsenceTemporaire$",
+      "default": "AdresseD'AbsenceTemporaire"
+    },
+    "raison": {
+      "$ref": "#/components/schemas/TemporaryAbscenceReason"
+    }
+  },
+  "required": [
+    "@type",
+    "raison"
+  ]
+}

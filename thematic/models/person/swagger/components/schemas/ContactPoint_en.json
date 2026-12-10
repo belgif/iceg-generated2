@@ -1,0 +1,60 @@
+{
+  "title": "ContactPoint",
+  "type": "object",
+  "description": "Information such as email, telephone number, or address that allows one to contact a person or entity.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse ContactPoint)",
+      "pattern": "^ContactPoint$",
+      "default": "ContactPoint"
+    },
+    "email": {
+      "type": "array",
+      "description": "Email address to which one can send emails. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/ContactPoint.email"
+      },
+      "minItems": 1
+    },
+    "faxNumber": {
+      "type": "array",
+      "description": "Fax number to which one can send a fax. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/ContactPoint.faxNumber"
+      },
+      "minItems": 1
+    },
+    "pronouns": {
+      "type": "array",
+      "description": "Een korte reeks die voornaamwoorden voor een persoon opsomt of beschrijft. Lijst van LangString items.",
+      "items": {
+        "$ref": "#/components/schemas/ContactPoint.pronouns"
+      },
+      "minItems": 1
+    },
+    "telephone": {
+      "type": "array",
+      "description": "Telephone number that can be called. Lijst van Literal items.",
+      "items": {
+        "$ref": "#/components/schemas/ContactPoint.telephone"
+      },
+      "minItems": 1
+    },
+    "website": {
+      "type": "array",
+      "description": "Website that one can visit. Lijst van URI items.",
+      "items": {
+        "$ref": "#/components/schemas/ContactPoint.website"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

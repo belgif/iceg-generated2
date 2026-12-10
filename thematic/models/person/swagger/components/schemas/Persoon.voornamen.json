@@ -1,0 +1,5 @@
+{
+  "title": "Persoon.voornamen",
+  "description": "Eerste voornaam en andere voornamen.",
+  "type": "string"
+}

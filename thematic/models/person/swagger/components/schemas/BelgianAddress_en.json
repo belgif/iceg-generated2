@@ -1,0 +1,20 @@
+{
+  "title": "BelgianAddress",
+  "type": "object",
+  "description": "An \"address representation\" as conceptually defined by the INSPIRE Address Representation data type.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse BelgianAddress)",
+      "pattern": "^BelgianAddress$",
+      "default": "BelgianAddress"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

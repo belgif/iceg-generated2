@@ -1,0 +1,23 @@
+{
+  "title": "Sex",
+  "type": "object",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Sex)",
+      "pattern": "^Sex$",
+      "default": "Sex"
+    },
+    "type": {
+      "$ref": "#/components/schemas/Geslacht"
+    }
+  },
+  "required": [
+    "@type",
+    "type"
+  ]
+}

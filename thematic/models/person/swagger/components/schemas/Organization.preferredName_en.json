@@ -1,0 +1,18 @@
+{
+  "title": "Organization.preferredName",
+  "description": "Name by which the Organization is preferably referred to.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@language": {
+      "type": "string",
+      "pattern": "^nl$"
+    }
+  },
+  "required": [
+    "@value",
+    "@language"
+  ]
+}

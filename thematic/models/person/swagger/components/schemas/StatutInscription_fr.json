@@ -1,0 +1,23 @@
+{
+  "title": "StatutInscription",
+  "type": "object",
+  "description": "Statut de la personne dans le registre.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse StatutInscription)",
+      "pattern": "^StatutInscription$",
+      "default": "StatutInscription"
+    },
+    "registre": {
+      "$ref": "#/components/schemas/RegisterType"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

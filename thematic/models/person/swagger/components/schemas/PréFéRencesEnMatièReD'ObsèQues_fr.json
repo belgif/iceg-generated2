@@ -1,0 +1,52 @@
+{
+  "title": "PréFéRencesEnMatièReD'ObsèQues",
+  "type": "object",
+  "description": "Expression des volontés concernant les obsèques de la personne.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse PréFéRencesEnMatièReD'ObsèQues)",
+      "pattern": "^PréFéRencesEnMatièReD'ObsèQues$",
+      "default": "PréFéRencesEnMatièReD'ObsèQues"
+    },
+    "lieu": {
+      "$ref": "#/components/schemas/Lieu"
+    },
+    "contract": {
+      "oneOf": [
+        {
+          "$ref": "#/components/schemas/Contrat"
+        },
+        {
+          "$ref": "#/components/schemas/ContratD’ObsèQues"
+        }
+      ],
+      "discriminator": {
+        "propertyName": "@type",
+        "mapping": {
+          "Contrat": "#/components/schemas/Contrat",
+          "ContratD’ObsèQues": "#/components/schemas/ContratD’ObsèQues"
+        }
+      }
+    },
+    "enterrement": {
+      "$ref": "#/components/schemas/BurialType"
+    },
+    "rituel": {
+      "$ref": "#/components/schemas/FuneralRitualType"
+    },
+    "repréSentant": {
+      "$ref": "#/components/schemas/PersonneInscrite"
+    },
+    "déClaration": {
+      "$ref": "#/components/schemas/DéClaration"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

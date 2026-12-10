@@ -1,0 +1,14 @@
+{
+  "title": "IdentityProveType",
+  "type": "object",
+  "description": "Enumeratie van IdentityProveType",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    }
+  },
+  "required": [
+    "@id"
+  ]
+}

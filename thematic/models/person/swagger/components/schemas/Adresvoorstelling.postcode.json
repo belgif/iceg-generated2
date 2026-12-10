@@ -1,0 +1,5 @@
+{
+  "title": "Adresvoorstelling.postcode",
+  "description": "Postcodes zijn algemene elementen in de postadressystemen van veel landen. Door de aanbieder van de universele postdienst verleende code voor de identificatie van een groep adressen in een geografisch gebied voor postdoeleinden.",
+  "type": "string"
+}

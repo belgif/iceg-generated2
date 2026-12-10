@@ -1,0 +1,49 @@
+{
+  "title": "Organisatie",
+  "type": "object",
+  "description": "Vertegenwoordigt een verzameling mensen die samen zijn georganiseerd in een gemeenschap of een andere sociale, commerciële of politieke structuur. De groep heeft een gemeenschappelijk doel of reden van bestaan die verder gaat dan de groep mensen die erbij horen en kan optreden als een agent. Organisaties zijn vaak te ontleden in hiërarchische structuren.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Organisatie)",
+      "pattern": "^Organisatie$",
+      "default": "Organisatie"
+    },
+    "voorkeursnaam": {
+      "$ref": "#/components/schemas/Organisatie.voorkeursnaam"
+    },
+    "identificator": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "heeftVestiging": {
+      "type": "array",
+      "description": "Organisatie waartoe de Vestiging behoort. Lijst van Vestiging items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Vestiging"
+          },
+          {
+            "$ref": "#/components/schemas/GezinVestiging"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Vestiging": "#/components/schemas/Vestiging",
+            "GezinVestiging": "#/components/schemas/GezinVestiging"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type",
+    "heeftVestiging"
+  ]
+}

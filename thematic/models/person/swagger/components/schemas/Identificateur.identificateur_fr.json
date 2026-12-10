@@ -1,0 +1,16 @@
+{
+  "title": "Identificateur.identificateur",
+  "description": "undefined Le type de la chaîne fait référence au système d’identification (y compris sa version), tandis que la chaîne elle-même désigne l’identifiant proprement dit.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@type": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "@value"
+  ]
+}

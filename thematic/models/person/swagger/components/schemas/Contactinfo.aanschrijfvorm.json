@@ -1,0 +1,18 @@
+{
+  "title": "Contactinfo.aanschrijfvorm",
+  "description": "De aanspreking van een Persoon.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@language": {
+      "type": "string",
+      "pattern": "^nl$"
+    }
+  },
+  "required": [
+    "@value",
+    "@language"
+  ]
+}

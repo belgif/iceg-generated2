@@ -1,0 +1,5 @@
+{
+  "title": "Personne.titre",
+  "description": "Désignation officielle, héréditaire ou acquise ajoutée au nom d'une personne indiquant son statut social, sa noblesse, sa fonction, sa profession ou ses qualifications éducatives obtenues.",
+  "type": "string"
+}

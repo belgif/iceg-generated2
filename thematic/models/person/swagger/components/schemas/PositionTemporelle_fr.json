@@ -1,0 +1,20 @@
+{
+  "title": "PositionTemporelle",
+  "type": "object",
+  "description": "Classe abstraite pour les positions temporelles.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse PositionTemporelle)",
+      "pattern": "^PositionTemporelle$",
+      "default": "PositionTemporelle"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

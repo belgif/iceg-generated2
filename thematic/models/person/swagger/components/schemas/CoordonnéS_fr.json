@@ -1,0 +1,60 @@
+{
+  "title": "CoordonnéS",
+  "type": "object",
+  "description": "Informations telles qu’une adresse électronique, un numéro de téléphone ou une adresse postale, permettant de contacter une personne ou une entité.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse CoordonnéS)",
+      "pattern": "^CoordonnéS$",
+      "default": "CoordonnéS"
+    },
+    "email": {
+      "type": "array",
+      "description": "Adresse électronique à laquelle on peut envoyer des e-mails. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/CoordonnéS.email"
+      },
+      "minItems": 1
+    },
+    "numéRoDeFax": {
+      "type": "array",
+      "description": "Numéro de fax auquel on peut envoyer un fax. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/CoordonnéS.numéRoDeFax"
+      },
+      "minItems": 1
+    },
+    "pronoms": {
+      "type": "array",
+      "description": "Une courte chaîne de caractères énumérant ou décrivant les pronoms désignant une personne. Lijst van LangString items.",
+      "items": {
+        "$ref": "#/components/schemas/CoordonnéS.pronoms"
+      },
+      "minItems": 1
+    },
+    "téLéPhone": {
+      "type": "array",
+      "description": "Numéro de téléphone que l’on peut appeler. Lijst van Literal items.",
+      "items": {
+        "$ref": "#/components/schemas/CoordonnéS.téLéPhone"
+      },
+      "minItems": 1
+    },
+    "siteWeb": {
+      "type": "array",
+      "description": "Site web que l'on peut visiter. Lijst van URI items.",
+      "items": {
+        "$ref": "#/components/schemas/CoordonnéS.siteWeb"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

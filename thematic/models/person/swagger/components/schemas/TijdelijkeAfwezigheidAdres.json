@@ -1,0 +1,27 @@
+{
+  "title": "TijdelijkeAfwezigheidAdres",
+  "type": "object",
+  "description": "Verblijfplaats van een Persoon die tijdelijk afwezig is.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse TijdelijkeAfwezigheidAdres)",
+      "pattern": "^TijdelijkeAfwezigheidAdres$",
+      "default": "TijdelijkeAfwezigheidAdres"
+    },
+    "reden": {
+      "$ref": "#/components/schemas/TemporaryAbscenceReason"
+    },
+    "verblijfsadres": {
+      "$ref": "#/components/schemas/Adresvoorstelling"
+    }
+  },
+  "required": [
+    "@type",
+    "reden"
+  ]
+}

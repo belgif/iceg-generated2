@@ -1,0 +1,23 @@
+{
+  "title": "EtatCivil",
+  "type": "object",
+  "description": "État civil d’une personne.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse EtatCivil)",
+      "pattern": "^EtatCivil$",
+      "default": "EtatCivil"
+    },
+    "type": {
+      "$ref": "#/components/schemas/EnterYourTranslationHere"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

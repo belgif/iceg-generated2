@@ -1,0 +1,7 @@
+{
+  "operationId": "VolontéGET",
+  "parameters": {
+    "id": "$response.body#/Volonté.déClaration/@id"
+  },
+  "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `DéClaration` op te halen."
+}

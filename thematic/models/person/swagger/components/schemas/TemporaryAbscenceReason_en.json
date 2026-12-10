@@ -1,0 +1,14 @@
+{
+  "title": "TemporaryAbscenceReason",
+  "type": "object",
+  "description": "Enumeratie van TemporaryAbscenceReason",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    }
+  },
+  "required": [
+    "@id"
+  ]
+}

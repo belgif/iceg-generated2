@@ -1,0 +1,26 @@
+{
+  "title": "PéRiode",
+  "type": "object",
+  "description": "Entité temporelle dotée d’une étendue et d’une durée non nulles — c’est-à-dire une entité pour laquelle l’instant de début et l’instant de fin sont distincts.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse PéRiode)",
+      "pattern": "^PéRiode$",
+      "default": "PéRiode"
+    },
+    "fin": {
+      "$ref": "#/components/schemas/Instant"
+    },
+    "par": {
+      "$ref": "#/components/schemas/Instant"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

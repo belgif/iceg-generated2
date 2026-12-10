@@ -1,0 +1,43 @@
+{
+  "title": "FuneralContract",
+  "type": "object",
+  "description": "A contract entered into with a funeral home for an individual's funeral.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse FuneralContract)",
+      "pattern": "^FuneralContract$",
+      "default": "FuneralContract"
+    },
+    "company": {
+      "oneOf": [
+        {
+          "$ref": "#/components/schemas/Organization"
+        },
+        {
+          "$ref": "#/components/schemas/Household"
+        }
+      ],
+      "discriminator": {
+        "propertyName": "@type",
+        "mapping": {
+          "Organization": "#/components/schemas/Organization",
+          "Household": "#/components/schemas/Household"
+        }
+      }
+    },
+    "date": {
+      "$ref": "#/components/schemas/FuneralContract.date"
+    },
+    "place": {
+      "$ref": "#/components/schemas/Location"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

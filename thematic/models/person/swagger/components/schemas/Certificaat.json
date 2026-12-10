@@ -1,0 +1,51 @@
+{
+  "title": "Certificaat",
+  "type": "object",
+  "description": "Document waarin een bevoegde instantie formeel bevestigt dat aan bepaalde voorwaarden,eigenschappen of vereisten is voldaan.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Certificaat)",
+      "pattern": "^Certificaat$",
+      "default": "Certificaat"
+    },
+    "certificaatnummer": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "type": {
+      "$ref": "#/components/schemas/CredentialType"
+    },
+    "identity": {
+      "type": "array",
+      "description": "undefined Lijst van Identiteitsbewijs items.",
+      "items": {
+        "$ref": "#/components/schemas/Identiteitsbewijs"
+      },
+      "minItems": 1
+    },
+    "uitgereiktOp": {
+      "$ref": "#/components/schemas/Certificaat.uitgereiktOp"
+    },
+    "geldigVan": {
+      "$ref": "#/components/schemas/Certificaat.geldigVan"
+    },
+    "geldigTot": {
+      "$ref": "#/components/schemas/Certificaat.geldigTot"
+    },
+    "identificator": {
+      "type": "array",
+      "description": "Identificator van de Credential. Lijst van Identificator items.",
+      "items": {
+        "$ref": "#/components/schemas/Identificator"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

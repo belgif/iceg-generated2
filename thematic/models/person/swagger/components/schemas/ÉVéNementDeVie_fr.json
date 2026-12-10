@@ -1,0 +1,26 @@
+{
+  "title": "ÉVéNementDeVie",
+  "type": "object",
+  "description": "Un événement important dans la vie d'une personne.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse ÉVéNementDeVie)",
+      "pattern": "^ÉVéNementDeVie$",
+      "default": "ÉVéNementDeVie"
+    },
+    "date": {
+      "$ref": "#/components/schemas/Instant"
+    },
+    "lieu": {
+      "$ref": "#/components/schemas/Lieu"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

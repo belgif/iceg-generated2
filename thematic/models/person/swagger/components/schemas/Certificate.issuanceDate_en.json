@@ -1,0 +1,6 @@
+{
+  "title": "Certificate.issuanceDate",
+  "description": "Moment at which the credential was issued.",
+  "type": "string",
+  "format": "date-time"
+}

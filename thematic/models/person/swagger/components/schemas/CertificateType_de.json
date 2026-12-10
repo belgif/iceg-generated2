@@ -1,0 +1,14 @@
+{
+  "title": "CertificateType",
+  "type": "object",
+  "description": "Enumeratie van CertificateType",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    }
+  },
+  "required": [
+    "@id"
+  ]
+}

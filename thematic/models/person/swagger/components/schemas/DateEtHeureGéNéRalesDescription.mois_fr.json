@@ -1,0 +1,5 @@
+{
+  "title": "DateEtHeureGéNéRalesDescription.mois",
+  "description": "Position d’un mois au sein d’un système calendaire.",
+  "type": "string"
+}

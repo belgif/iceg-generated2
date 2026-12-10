@@ -1,0 +1,91 @@
+{
+  "title": "Gezin",
+  "type": "object",
+  "description": "Samenwerkingsvorm die een herkenbare sociale eenheid vormt (bijvoorbeeld ten gevolge van een huwelijk), met al dan niet verwante personen die duurzame banden hebben en elkaar onderling steun en verzorging verlenen.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Gezin)",
+      "pattern": "^Gezin$",
+      "default": "Gezin"
+    },
+    "contactinfo": {
+      "$ref": "#/components/schemas/Contactinfo"
+    },
+    "referentiePersoon": {
+      "oneOf": [
+        {
+          "$ref": "#/components/schemas/Persoon"
+        },
+        {
+          "$ref": "#/components/schemas/GeregistreerdPersoon"
+        }
+      ],
+      "discriminator": {
+        "propertyName": "@type",
+        "mapping": {
+          "Persoon": "#/components/schemas/Persoon",
+          "GeregistreerdPersoon": "#/components/schemas/GeregistreerdPersoon"
+        }
+      }
+    },
+    "gezinslid": {
+      "type": "array",
+      "description": "Personen waaruit het gezin bestaat. Lijst van Persoon items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Persoon"
+          },
+          {
+            "$ref": "#/components/schemas/GeregistreerdPersoon"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Persoon": "#/components/schemas/Persoon",
+            "GeregistreerdPersoon": "#/components/schemas/GeregistreerdPersoon"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "voorkeursnaam": {
+      "$ref": "#/components/schemas/Gezin.voorkeursnaam"
+    },
+    "identificator": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "heeftVestiging": {
+      "type": "array",
+      "description": "Organisatie waartoe de Vestiging behoort. Lijst van Vestiging items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Vestiging"
+          },
+          {
+            "$ref": "#/components/schemas/GezinVestiging"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Vestiging": "#/components/schemas/Vestiging",
+            "GezinVestiging": "#/components/schemas/GezinVestiging"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type",
+    "heeftVestiging"
+  ]
+}

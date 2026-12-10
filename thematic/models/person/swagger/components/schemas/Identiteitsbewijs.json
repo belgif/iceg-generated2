@@ -1,0 +1,43 @@
+{
+  "title": "Identiteitsbewijs",
+  "type": "object",
+  "description": "Bewijsstuk, uitgegeven door een bevoegde instantie,waarmee de identiteit van een Persoon kan worden aangetoond.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Identiteitsbewijs)",
+      "pattern": "^Identiteitsbewijs$",
+      "default": "Identiteitsbewijs"
+    },
+    "type": {
+      "$ref": "#/components/schemas/CredentialType"
+    },
+    "kaartnummer": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "uitgereiktOp": {
+      "$ref": "#/components/schemas/Identiteitsbewijs.uitgereiktOp"
+    },
+    "geldigVan": {
+      "$ref": "#/components/schemas/Identiteitsbewijs.geldigVan"
+    },
+    "geldigTot": {
+      "$ref": "#/components/schemas/Identiteitsbewijs.geldigTot"
+    },
+    "identificator": {
+      "type": "array",
+      "description": "Identificator van de Credential. Lijst van Identificator items.",
+      "items": {
+        "$ref": "#/components/schemas/Identificator"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

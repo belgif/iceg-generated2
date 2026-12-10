@@ -1,0 +1,6 @@
+{
+  "title": "Uitvaartcontract.datum",
+  "description": "Datum waarop het Contract is geregistreerd.",
+  "type": "string",
+  "format": "date"
+}

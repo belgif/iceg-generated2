@@ -1,0 +1,5 @@
+{
+  "title": "Person.fullName",
+  "description": "The full name of the person, usually the combination of given names and family name.",
+  "type": "string"
+}

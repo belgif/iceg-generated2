@@ -1,0 +1,130 @@
+{
+  "title": "PersonneInscrite",
+  "type": "object",
+  "description": "Une personne dont les données sont inscrites dans un registre.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse PersonneInscrite)",
+      "pattern": "^PersonneInscrite$",
+      "default": "PersonneInscrite"
+    },
+    "inscription": {
+      "type": "array",
+      "description": "Code d’identification de la personne dans le registre. Lijst van Identificateur items.",
+      "items": {
+        "$ref": "#/components/schemas/Identificateur"
+      },
+      "minItems": 1
+    },
+    "préNoms": {
+      "type": "array",
+      "description": "Premier prénom et autres prénom. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/PersonneInscrite.préNoms"
+      },
+      "minItems": 1
+    },
+    "titre": {
+      "type": "array",
+      "description": "Référence au titre d'une personne. Lijst van Titre items.",
+      "items": {
+        "$ref": "#/components/schemas/Titre"
+      },
+      "minItems": 1
+    },
+    "nomAlternatif": {
+      "type": "array",
+      "description": "Un nom qui désigne la même personne que le nom officiel, mais qui en diffère par son usage, son orthographe, son identité, etc. Lijst van NomAlternatif items.",
+      "items": {
+        "$ref": "#/components/schemas/NomAlternatif"
+      },
+      "minItems": 1
+    },
+    "nomComplet": {
+      "$ref": "#/components/schemas/PersonneInscrite.nomComplet"
+    },
+    "nomDeFamille": {
+      "type": "array",
+      "description": "Enter your translation here Un nom de famille est généralement partagé par les membres d'une famille. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/PersonneInscrite.nomDeFamille"
+      },
+      "minItems": 1
+    },
+    "identificateur": {
+      "type": "array",
+      "description": "Identificateur de la Personne. Lijst van Identificateur items.",
+      "items": {
+        "$ref": "#/components/schemas/Identificateur"
+      },
+      "minItems": 1
+    },
+    "coordonnéEs": {
+      "$ref": "#/components/schemas/CoordonnéS"
+    },
+    "sexe": {
+      "$ref": "#/components/schemas/Sexe"
+    },
+    "aUnDéCèS": {
+      "$ref": "#/components/schemas/LeDéCèSD’UnePersonne."
+    },
+    "enterYourTranslationHere": {
+      "$ref": "#/components/schemas/Naissance"
+    },
+    "estPersonneDeRéFéRenceDe": {
+      "$ref": "#/components/schemas/MéNage"
+    },
+    "aStatutMatrimonial": {
+      "$ref": "#/components/schemas/EtatCivil"
+    },
+    "nom": {
+      "type": "array",
+      "description": "Référence au nom de la personne. Lijst van Nom items.",
+      "items": {
+        "$ref": "#/components/schemas/Nom"
+      },
+      "minItems": 1
+    },
+    "aPourNationalité": {
+      "type": "array",
+      "description": "Nationalités de la personne. Lijst van Nationalité items.",
+      "items": {
+        "$ref": "#/components/schemas/Nationalité"
+      },
+      "minItems": 1
+    },
+    "gender": {
+      "type": "array",
+      "description": "Référence au genre de la personne. Lijst van Sex items.",
+      "items": {
+        "$ref": "#/components/schemas/Sex"
+      },
+      "minItems": 1
+    },
+    "membreDe": {
+      "type": "array",
+      "description": "Indique qu'une personne est membre de l'Organisation sans précision sur la nature de cet engagement ou du rôle joué. Lijst van MéNage items.",
+      "items": {
+        "$ref": "#/components/schemas/MéNage"
+      },
+      "minItems": 1
+    },
+    "parents": {
+      "type": "array",
+      "description": "Référence à la personne qui est leur parent. Lijst van Parents items.",
+      "items": {
+        "$ref": "#/components/schemas/Parents"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type",
+    "inscription"
+  ]
+}

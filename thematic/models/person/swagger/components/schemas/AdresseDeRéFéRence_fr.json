@@ -1,0 +1,24 @@
+{
+  "title": "AdresseDeRéFéRence",
+  "type": "object",
+  "description": "Adresse d’une autre personne ou entité juridique, pour les personnes sans domicile fixe.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse AdresseDeRéFéRence)",
+      "pattern": "^AdresseDeRéFéRence$",
+      "default": "AdresseDeRéFéRence"
+    },
+    "dateDeFin": {
+      "$ref": "#/components/schemas/AdresseDeRéFéRence.dateDeFin"
+    }
+  },
+  "required": [
+    "@type",
+    "dateDeFin"
+  ]
+}

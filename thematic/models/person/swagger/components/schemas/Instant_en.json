@@ -1,0 +1,26 @@
+{
+  "title": "Instant",
+  "type": "object",
+  "description": "A moment with zero magnitude and zero duration.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Instant)",
+      "pattern": "^Instant$",
+      "default": "Instant"
+    },
+    "inXSDDate": {
+      "$ref": "#/components/schemas/Instant.inXSDDate"
+    },
+    "inDateTime": {
+      "$ref": "#/components/schemas/GeneralDateTimeDescription"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

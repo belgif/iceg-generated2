@@ -1,0 +1,24 @@
+{
+  "title": "Nationaliteit",
+  "type": "object",
+  "description": "De relatie tussen een Persoon en een staat, cultuur, of loyaliteit.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Nationaliteit)",
+      "pattern": "^Nationaliteit$",
+      "default": "Nationaliteit"
+    },
+    "nationaliteit": {
+      "$ref": "#/components/schemas/Nationality"
+    }
+  },
+  "required": [
+    "@type",
+    "nationaliteit"
+  ]
+}

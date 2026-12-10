@@ -1,0 +1,18 @@
+{
+  "title": "Emplacement.nomPriviléGié",
+  "description": "Nom sous lequel l’emplacement est de préférence désignée.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@language": {
+      "type": "string",
+      "pattern": "^nl$"
+    }
+  },
+  "required": [
+    "@value",
+    "@language"
+  ]
+}

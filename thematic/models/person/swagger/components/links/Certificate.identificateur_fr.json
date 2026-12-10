@@ -1,0 +1,7 @@
+{
+  "operationId": "CertificateGET",
+  "parameters": {
+    "id": "$response.body#/Certificate.identificateur/@id"
+  },
+  "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificateur` op te halen."
+}

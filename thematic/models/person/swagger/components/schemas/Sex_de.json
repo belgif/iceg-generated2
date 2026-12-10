@@ -1,0 +1,23 @@
+{
+  "title": "Sex",
+  "type": "object",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Sex)",
+      "pattern": "^Sex$",
+      "default": "Sex"
+    },
+    "enterYourTranslationHere": {
+      "$ref": "#/components/schemas/EnterYourTranslationHere"
+    }
+  },
+  "required": [
+    "@type",
+    "enterYourTranslationHere"
+  ]
+}

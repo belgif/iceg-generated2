@@ -1,0 +1,6 @@
+{
+  "title": "PreuveD’Identité.valideJusqu’Au",
+  "description": "Le moment jusqu’auquel l’identifiant est valide.",
+  "type": "string",
+  "format": "date-time"
+}

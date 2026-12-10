@@ -1,0 +1,20 @@
+{
+  "title": "AdresseDeSéJourLéGale",
+  "type": "object",
+  "description": "Lieu de résidence légalement établi.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse AdresseDeSéJourLéGale)",
+      "pattern": "^AdresseDeSéJourLéGale$",
+      "default": "AdresseDeSéJourLéGale"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

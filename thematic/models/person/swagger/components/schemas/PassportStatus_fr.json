@@ -1,0 +1,14 @@
+{
+  "title": "PassportStatus",
+  "type": "object",
+  "description": "Enumeratie van PassportStatus",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    }
+  },
+  "required": [
+    "@id"
+  ]
+}

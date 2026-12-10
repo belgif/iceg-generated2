@@ -1,0 +1,36 @@
+{
+  "title": "AlternativeName",
+  "type": "object",
+  "description": "Name which also reference to the same Person as official name, but deviates in usage, spelling, identity, etc.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse AlternativeName)",
+      "pattern": "^AlternativeName$",
+      "default": "AlternativeName"
+    },
+    "fullName": {
+      "type": "array",
+      "description": "The full name of the person, usually the combination of given names and family name. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/AlternativeName.fullName"
+      },
+      "minItems": 1
+    },
+    "type": {
+      "$ref": "#/components/schemas/AlternativeNameType"
+    },
+    "nationality": {
+      "$ref": "#/components/schemas/Nationality"
+    }
+  },
+  "required": [
+    "@type",
+    "fullName",
+    "type"
+  ]
+}

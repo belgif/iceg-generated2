@@ -1,0 +1,14 @@
+{
+  "title": "EnterYourTranslationHere",
+  "type": "object",
+  "description": "Enumeratie van EnterYourTranslationHere",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    }
+  },
+  "required": [
+    "@id"
+  ]
+}

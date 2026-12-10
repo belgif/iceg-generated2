@@ -1,0 +1,14 @@
+{
+  "title": "Sexe",
+  "type": "object",
+  "description": "Enumeratie van Sexe",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    }
+  },
+  "required": [
+    "@id"
+  ]
+}

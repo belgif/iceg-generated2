@@ -1,0 +1,24 @@
+{
+  "title": "StructuredValue",
+  "type": "object",
+  "description": "Generic, weakly typed value.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse StructuredValue)",
+      "pattern": "^StructuredValue$",
+      "default": "StructuredValue"
+    },
+    "name": {
+      "$ref": "#/components/schemas/StructuredValue.name"
+    }
+  },
+  "required": [
+    "@type",
+    "name"
+  ]
+}

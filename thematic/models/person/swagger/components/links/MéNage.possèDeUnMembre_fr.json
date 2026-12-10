@@ -1,0 +1,7 @@
+{
+  "operationId": "MéNageGET",
+  "parameters": {
+    "id": "$response.body#/MéNage.possèDeUnMembre/@id"
+  },
+  "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Personne` op te halen."
+}

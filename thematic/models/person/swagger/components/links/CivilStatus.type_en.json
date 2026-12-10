@@ -1,0 +1,7 @@
+{
+  "operationId": "CivilStatusGET",
+  "parameters": {
+    "id": "$response.body#/CivilStatus.type/@id"
+  },
+  "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `CivilStateType` op te halen."
+}

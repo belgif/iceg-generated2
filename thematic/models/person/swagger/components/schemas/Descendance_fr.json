@@ -1,0 +1,26 @@
+{
+  "title": "Descendance",
+  "type": "object",
+  "description": "La descendance est la relation descendante entre les différentes générations.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Descendance)",
+      "pattern": "^Descendance$",
+      "default": "Descendance"
+    },
+    "enterYourTranslationHere": {
+      "$ref": "#/components/schemas/EnterYourTranslationHere"
+    },
+    "dateDeLignéE": {
+      "$ref": "#/components/schemas/Instant"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

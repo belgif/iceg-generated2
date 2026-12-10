@@ -1,0 +1,23 @@
+{
+  "title": "Volonté",
+  "type": "object",
+  "description": "L’expression, par un individu, d’un choix, d’une préférence ou d’une décision concernant une question qui le touche personnellement.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Volonté)",
+      "pattern": "^Volonté$",
+      "default": "Volonté"
+    },
+    "déClaration": {
+      "$ref": "#/components/schemas/DéClaration"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

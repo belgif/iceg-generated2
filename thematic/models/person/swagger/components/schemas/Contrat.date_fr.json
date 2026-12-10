@@ -1,0 +1,6 @@
+{
+  "title": "Contrat.date",
+  "description": "Date à laquelle le contrat a été enregistrée.",
+  "type": "string",
+  "format": "date"
+}

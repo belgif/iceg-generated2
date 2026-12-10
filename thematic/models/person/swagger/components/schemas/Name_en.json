@@ -1,0 +1,28 @@
+{
+  "title": "Name",
+  "type": "object",
+  "description": "Names or a combination of names assigned to a person.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Name)",
+      "pattern": "^Name$",
+      "default": "Name"
+    },
+    "givenNames": {
+      "type": "array",
+      "description": "Given names of the person (given names also known as firstnames). Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/Name.givenNames"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

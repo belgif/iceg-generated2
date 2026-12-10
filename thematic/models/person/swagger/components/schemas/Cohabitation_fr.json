@@ -1,0 +1,23 @@
+{
+  "title": "Cohabitation",
+  "type": "object",
+  "description": "Arrangement par lequel deux personnes non mariées vivent ensemble.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Cohabitation)",
+      "pattern": "^Cohabitation$",
+      "default": "Cohabitation"
+    },
+    "lieu": {
+      "$ref": "#/components/schemas/Lieu"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

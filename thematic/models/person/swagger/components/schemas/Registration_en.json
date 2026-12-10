@@ -1,0 +1,23 @@
+{
+  "title": "Registration",
+  "type": "object",
+  "description": "Status of the registration of a Person in a registry.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Registration)",
+      "pattern": "^Registration$",
+      "default": "Registration"
+    },
+    "register": {
+      "$ref": "#/components/schemas/RegisterType"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

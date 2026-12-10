@@ -1,0 +1,16 @@
+{
+  "title": "Identifier.identifier",
+  "description": "undefined The type of the string refers to the identification system (including its version), while the string itself refers to the actual identifier.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@type": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "@value"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "RelationDeMenage",
+  "type": "object",
+  "description": "Relation entre membres d'une même famille.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse RelationDeMenage)",
+      "pattern": "^RelationDeMenage$",
+      "default": "RelationDeMenage"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

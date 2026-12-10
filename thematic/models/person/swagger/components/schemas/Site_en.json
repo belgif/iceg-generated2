@@ -1,0 +1,49 @@
+{
+  "title": "Site",
+  "type": "object",
+  "description": "An office or other premise at which the organization is located. Many organizations are spread across multiple sites and many sites will host multiple locations. In most cases a Site will be a physical location. However, we don't exclude the possibility of non-physical sites such as a virtual office with an associated post box and phone reception service. Extensions may provide subclasses to denote particular types of site.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Site)",
+      "pattern": "^Site$",
+      "default": "Site"
+    },
+    "preferredName": {
+      "$ref": "#/components/schemas/Site.preferredName"
+    },
+    "identifier": {
+      "$ref": "#/components/schemas/Identifier"
+    },
+    "siteOf": {
+      "type": "array",
+      "description": "Indicates an Organization which has some presence at the given site. Lijst van Organization items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Organization"
+          },
+          {
+            "$ref": "#/components/schemas/Household"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Organization": "#/components/schemas/Organization",
+            "Household": "#/components/schemas/Household"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type",
+    "siteOf"
+  ]
+}

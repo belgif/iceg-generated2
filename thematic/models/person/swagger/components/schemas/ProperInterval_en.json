@@ -1,0 +1,26 @@
+{
+  "title": "ProperInterval",
+  "type": "object",
+  "description": "Temporal entity with a non-zero extent and duration—that is, one for which the start time and end time are distinct.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse ProperInterval)",
+      "pattern": "^ProperInterval$",
+      "default": "ProperInterval"
+    },
+    "hasEnd": {
+      "$ref": "#/components/schemas/Instant"
+    },
+    "hasBeginning": {
+      "$ref": "#/components/schemas/Instant"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

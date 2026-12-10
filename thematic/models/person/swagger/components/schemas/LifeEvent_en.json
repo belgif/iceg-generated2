@@ -1,0 +1,23 @@
+{
+  "title": "LifeEvent",
+  "type": "object",
+  "description": "Important event in a Person’s life.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse LifeEvent)",
+      "pattern": "^LifeEvent$",
+      "default": "LifeEvent"
+    },
+    "date": {
+      "$ref": "#/components/schemas/Instant"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

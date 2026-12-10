@@ -1,0 +1,18 @@
+{
+  "title": "Adresvoorstelling.straatnaam",
+  "description": "Een adrescomponent die de naam is van een passage of een weg door de ene locatie naar de andere. Een verkeersweg is niet noodzakelijkerwijs een weg, het kan een waterweg zijn of een andere functie.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@language": {
+      "type": "string",
+      "pattern": "^nl$"
+    }
+  },
+  "required": [
+    "@value",
+    "@language"
+  ]
+}

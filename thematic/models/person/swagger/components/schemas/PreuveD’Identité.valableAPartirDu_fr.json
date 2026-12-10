@@ -1,0 +1,6 @@
+{
+  "title": "PreuveD’Identité.valableAPartirDu",
+  "description": "Le moment à partir duquel le titre d’accréditation est valide.",
+  "type": "string",
+  "format": "date-time"
+}

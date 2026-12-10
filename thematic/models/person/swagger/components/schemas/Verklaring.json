@@ -1,0 +1,23 @@
+{
+  "title": "Verklaring",
+  "type": "object",
+  "description": "Document dat een uiting van wil, kennisname of bevestiging door één of meer personen vastlegt.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Verklaring)",
+      "pattern": "^Verklaring$",
+      "default": "Verklaring"
+    },
+    "datum": {
+      "$ref": "#/components/schemas/Verklaring.datum"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

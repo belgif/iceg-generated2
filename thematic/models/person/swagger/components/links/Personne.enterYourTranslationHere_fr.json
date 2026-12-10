@@ -1,0 +1,7 @@
+{
+  "operationId": "PersonneGET",
+  "parameters": {
+    "id": "$response.body#/Personne.enterYourTranslationHere/@id"
+  },
+  "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Naissance` op te halen."
+}

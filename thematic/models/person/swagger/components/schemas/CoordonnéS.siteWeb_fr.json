@@ -1,0 +1,6 @@
+{
+  "title": "CoordonnéS.siteWeb",
+  "description": "Site web que l'on peut visiter.",
+  "type": "string",
+  "format": "uri"
+}

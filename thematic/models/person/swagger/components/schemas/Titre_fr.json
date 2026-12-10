@@ -1,0 +1,24 @@
+{
+  "title": "Titre",
+  "type": "object",
+  "description": "Une appellation officielle, héréditaire ou acquise, ajoutée au nom d’une personne et indiquant son statut social, sa noblesse, sa fonction, sa profession ou ses titres universitaires.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Titre)",
+      "pattern": "^Titre$",
+      "default": "Titre"
+    },
+    "type": {
+      "$ref": "#/components/schemas/TitleType"
+    }
+  },
+  "required": [
+    "@type",
+    "type"
+  ]
+}

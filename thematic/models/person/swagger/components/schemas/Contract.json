@@ -1,0 +1,26 @@
+{
+  "title": "Contract",
+  "type": "object",
+  "description": "Een vrijwillige, bewuste overeenkomst tussen handelingsbekwame partijen waarbij de partijen zich juridisch binden en een tegenprestatie van waarde leveren.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Contract)",
+      "pattern": "^Contract$",
+      "default": "Contract"
+    },
+    "datum": {
+      "$ref": "#/components/schemas/Contract.datum"
+    },
+    "plaats": {
+      "$ref": "#/components/schemas/Plaats"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

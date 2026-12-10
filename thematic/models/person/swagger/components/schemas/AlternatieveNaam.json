@@ -1,0 +1,39 @@
+{
+  "title": "AlternatieveNaam",
+  "type": "object",
+  "description": "Naam die verwijst naar dezelfde Persoon als de officiële naam, maar daarvan afwijkt door gebruik, spelling, identiteit etc.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse AlternatieveNaam)",
+      "pattern": "^AlternatieveNaam$",
+      "default": "AlternatieveNaam"
+    },
+    "volledigeNaam": {
+      "type": "array",
+      "description": "De volledige naam van de Persoon, doorgaans de combinatie van voornamen en familienaam. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/AlternatieveNaam.volledigeNaam"
+      },
+      "minItems": 1
+    },
+    "type": {
+      "$ref": "#/components/schemas/AlternativeNameType"
+    },
+    "geboorte": {
+      "$ref": "#/components/schemas/Geboorte"
+    },
+    "nationaliteit": {
+      "$ref": "#/components/schemas/Nationality"
+    }
+  },
+  "required": [
+    "@type",
+    "volledigeNaam",
+    "type"
+  ]
+}

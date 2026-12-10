@@ -1,0 +1,91 @@
+{
+  "title": "Household",
+  "type": "object",
+  "description": "Form of cooperation that forms a recognizable social unit (eg through marriage), with persons who are related or not, who have lasting ties and provide mutual support and care.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Household)",
+      "pattern": "^Household$",
+      "default": "Household"
+    },
+    "contactPoint": {
+      "$ref": "#/components/schemas/ContactPoint"
+    },
+    "referencePerson": {
+      "oneOf": [
+        {
+          "$ref": "#/components/schemas/Person"
+        },
+        {
+          "$ref": "#/components/schemas/RegisteredPerson"
+        }
+      ],
+      "discriminator": {
+        "propertyName": "@type",
+        "mapping": {
+          "Person": "#/components/schemas/Person",
+          "RegisteredPerson": "#/components/schemas/RegisteredPerson"
+        }
+      }
+    },
+    "hasMember": {
+      "type": "array",
+      "description": "Indicates a person who is a member of the subject Organization. Lijst van Person items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Person"
+          },
+          {
+            "$ref": "#/components/schemas/RegisteredPerson"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Person": "#/components/schemas/Person",
+            "RegisteredPerson": "#/components/schemas/RegisteredPerson"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "preferredName": {
+      "$ref": "#/components/schemas/Household.preferredName"
+    },
+    "identifier": {
+      "$ref": "#/components/schemas/Identifier"
+    },
+    "hasSite": {
+      "type": "array",
+      "description": "Indicates a site at which the Organization has some presence even if only indirect (e.g. virtual office or a professional service which is acting as the registered address for a company). Lijst van Site items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Site"
+          },
+          {
+            "$ref": "#/components/schemas/HouseholdSite"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Site": "#/components/schemas/Site",
+            "HouseholdSite": "#/components/schemas/HouseholdSite"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type",
+    "hasSite"
+  ]
+}

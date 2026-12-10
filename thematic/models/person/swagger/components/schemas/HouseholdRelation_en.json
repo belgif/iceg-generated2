@@ -1,0 +1,20 @@
+{
+  "title": "HouseholdRelation",
+  "type": "object",
+  "description": "Relationship between members of the same family.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse HouseholdRelation)",
+      "pattern": "^HouseholdRelation$",
+      "default": "HouseholdRelation"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

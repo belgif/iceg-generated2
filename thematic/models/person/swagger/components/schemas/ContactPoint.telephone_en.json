@@ -1,0 +1,16 @@
+{
+  "title": "ContactPoint.telephone",
+  "description": "Telephone number that can be called.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@type": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "@value"
+  ]
+}

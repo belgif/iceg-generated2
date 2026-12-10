@@ -1,0 +1,5 @@
+{
+  "title": "RegisteredPerson.title",
+  "description": "Officiële, erfelijke of verkregen aanduiding die aan de naam van een Persoon is toegevoegd en die zijn sociale positie, adeldom, ambt, beroep of behaalde onderwijsgraden aangeeft.",
+  "type": "string"
+}

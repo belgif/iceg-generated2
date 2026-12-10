@@ -1,0 +1,7 @@
+{
+  "operationId": "FuneralPreferencesGET",
+  "parameters": {
+    "id": "$response.body#/FuneralPreferences.representative/@id"
+  },
+  "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `RegisteredPerson` op te halen."
+}

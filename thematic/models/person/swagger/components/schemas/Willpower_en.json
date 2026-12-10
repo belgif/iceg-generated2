@@ -1,0 +1,23 @@
+{
+  "title": "Willpower",
+  "type": "object",
+  "description": "The expression by an individual of a choice, preference, or decision regarding a matter that concerns them personally.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Willpower)",
+      "pattern": "^Willpower$",
+      "default": "Willpower"
+    },
+    "statement": {
+      "$ref": "#/components/schemas/Statement"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

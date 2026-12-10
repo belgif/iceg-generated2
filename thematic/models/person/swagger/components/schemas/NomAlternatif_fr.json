@@ -1,0 +1,36 @@
+{
+  "title": "NomAlternatif",
+  "type": "object",
+  "description": "Un nom qui désigne la même personne que le nom officiel, mais qui en diffère par son usage, son orthographe, son identité, etc.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse NomAlternatif)",
+      "pattern": "^NomAlternatif$",
+      "default": "NomAlternatif"
+    },
+    "nomComplet": {
+      "type": "array",
+      "description": "Le nom complet de la personne, généralement la combinaison des prénoms et du nom de famille. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/NomAlternatif.nomComplet"
+      },
+      "minItems": 1
+    },
+    "type": {
+      "$ref": "#/components/schemas/AlternativeNameType"
+    },
+    "nationalité": {
+      "$ref": "#/components/schemas/Nationality"
+    }
+  },
+  "required": [
+    "@type",
+    "nomComplet",
+    "type"
+  ]
+}

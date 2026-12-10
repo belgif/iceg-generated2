@@ -1,3 +1,49 @@
 {
-  "@context": {}
+  "@context": {
+    "AdministrativeStatus": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#AdministrativeStatus",
+    "AlternativeNameType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#AlternativeNameType",
+    "BurialType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#BurialType",
+    "CertificateType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CertificateType",
+    "CredentialType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CredentialType",
+    "Date": "http://www.w3.org/2001/XMLSchema#date",
+    "DateTime": "http://www.w3.org/2001/XMLSchema#dateTime",
+    "EnterYourTranslationHere": "http://www.w3.org/2004/02/skos/core#Concept",
+    "EnterYourTranslationHere.enterYourTranslationHere": {
+      "@id": "http://www.w3.org/2006/time#inDateTime",
+      "@type": "@id"
+    },
+    "FuneralRitualType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#FuneralRitualType",
+    "HistoryReason": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#HistoryReason",
+    "IdentityProveType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#IdentityProveType",
+    "LangString": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+    "Literal": "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "Nationality": "http://www.w3.org/2004/02/skos/core#Concept",
+    "PassportStatus": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#PassportStatus",
+    "PassportType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#PassportType",
+    "RegisterType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#RegisterType",
+    "ResidencyStatus": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#ResidencyStatus",
+    "Sex": "https://vocab.belgif.be/ns/person#Sex",
+    "SourceType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#SourceType",
+    "String": "http://www.w3.org/2001/XMLSchema#string",
+    "TemporaryAbscenceReason": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#TemporaryAbscenceReason",
+    "TitleType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#TitleType",
+    "URI": "http://www.w3.org/2001/XMLSchema#anyURI",
+    "bron": {
+      "@id": "http://purl.org/vocab/bio/0.1/bron",
+      "@type": "@id"
+    },
+    "enterYourTranslationHere": {
+      "@id": "https://vocab.belgif.be/ns/person#descentType",
+      "@type": "@id"
+    },
+    "identity": {
+      "@container": "@set",
+      "@id": "https://vocab.belgif.be/ns/person#identity",
+      "@type": "@id"
+    },
+    "siteAddress": {
+      "@id": "http://www.w3.org/ns/org#siteAddress",
+      "@type": "@id"
+    }
+  }
 }

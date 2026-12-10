@@ -1,0 +1,7 @@
+{
+  "operationId": "DescentGET",
+  "parameters": {
+    "id": "$response.body#/Descent.descentType/@id"
+  },
+  "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Filiationtype` op te halen."
+}

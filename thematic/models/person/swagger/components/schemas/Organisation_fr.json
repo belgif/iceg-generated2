@@ -1,0 +1,49 @@
+{
+  "title": "Organisation",
+  "type": "object",
+  "description": "Représente une collection de personnes organisées ensemble dans une communauté ou une autre structure sociale, commerciale ou politique. Le groupe a un objectif commun ou une raison d'existence qui dépasse le nombre de personnes qui lui appartiennent et peut agir en tant qu'agent. Les organisations sont souvent décomposables en structures hiérarchiques.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Organisation)",
+      "pattern": "^Organisation$",
+      "default": "Organisation"
+    },
+    "nomPriviléGié": {
+      "$ref": "#/components/schemas/Organisation.nomPriviléGié"
+    },
+    "identificateur": {
+      "$ref": "#/components/schemas/Identificateur"
+    },
+    "aSite": {
+      "type": "array",
+      "description": "Indique une Organisation qui a une présence sur le site en question. Lijst van Emplacement items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Emplacement"
+          },
+          {
+            "$ref": "#/components/schemas/MéNageEmplacement"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Emplacement": "#/components/schemas/Emplacement",
+            "MéNageEmplacement": "#/components/schemas/MéNageEmplacement"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type",
+    "aSite"
+  ]
+}

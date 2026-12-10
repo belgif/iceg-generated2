@@ -1,0 +1,6 @@
+{
+  "title": "IdentityProve.validFrom",
+  "description": "The point in time from which the credential is valid.",
+  "type": "string",
+  "format": "date-time"
+}

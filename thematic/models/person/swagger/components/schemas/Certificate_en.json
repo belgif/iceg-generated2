@@ -1,0 +1,51 @@
+{
+  "title": "Certificate",
+  "type": "object",
+  "description": "A document in which a competent authority formally confirms that certain conditions, characteristics, or requirements have been met.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Certificate)",
+      "pattern": "^Certificate$",
+      "default": "Certificate"
+    },
+    "certificateNumber": {
+      "$ref": "#/components/schemas/Identifier"
+    },
+    "type": {
+      "$ref": "#/components/schemas/CredentialType"
+    },
+    "identity": {
+      "type": "array",
+      "description": "undefined Lijst van IdentityProve items.",
+      "items": {
+        "$ref": "#/components/schemas/IdentityProve"
+      },
+      "minItems": 1
+    },
+    "issuanceDate": {
+      "$ref": "#/components/schemas/Certificate.issuanceDate"
+    },
+    "validFrom": {
+      "$ref": "#/components/schemas/Certificate.validFrom"
+    },
+    "validUntil": {
+      "$ref": "#/components/schemas/Certificate.validUntil"
+    },
+    "identifier": {
+      "type": "array",
+      "description": "Identifier of the Credential. Lijst van Identifier items.",
+      "items": {
+        "$ref": "#/components/schemas/Identifier"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

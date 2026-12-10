@@ -1,0 +1,43 @@
+{
+  "title": "PreuveD’Identité",
+  "type": "object",
+  "description": "Un document, délivré par une autorité compétente, pouvant servir à prouver l’identité d’une personne.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse PreuveD’Identité)",
+      "pattern": "^PreuveD’Identité$",
+      "default": "PreuveD’Identité"
+    },
+    "type": {
+      "$ref": "#/components/schemas/CredentialType"
+    },
+    "numéRoDeCarte": {
+      "$ref": "#/components/schemas/Identificateur"
+    },
+    "dateD’éMission": {
+      "$ref": "#/components/schemas/PreuveD’Identité.dateD’éMission"
+    },
+    "valableAPartirDu": {
+      "$ref": "#/components/schemas/PreuveD’Identité.valableAPartirDu"
+    },
+    "valideJusqu’Au": {
+      "$ref": "#/components/schemas/PreuveD’Identité.valideJusqu’Au"
+    },
+    "identificateur": {
+      "type": "array",
+      "description": "Identificateur de la Credential. Lijst van Identificateur items.",
+      "items": {
+        "$ref": "#/components/schemas/Identificateur"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

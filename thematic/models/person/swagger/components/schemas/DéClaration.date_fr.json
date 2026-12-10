@@ -1,0 +1,6 @@
+{
+  "title": "DéClaration.date",
+  "description": "Date à laquelle la déclaration a été enregistrée.",
+  "type": "string",
+  "format": "date"
+}

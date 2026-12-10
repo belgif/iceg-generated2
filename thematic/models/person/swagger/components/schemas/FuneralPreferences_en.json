@@ -1,0 +1,52 @@
+{
+  "title": "FuneralPreferences",
+  "type": "object",
+  "description": "Expression of wishes regarding the individual's funeral.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse FuneralPreferences)",
+      "pattern": "^FuneralPreferences$",
+      "default": "FuneralPreferences"
+    },
+    "place": {
+      "$ref": "#/components/schemas/Location"
+    },
+    "contract": {
+      "oneOf": [
+        {
+          "$ref": "#/components/schemas/Contract"
+        },
+        {
+          "$ref": "#/components/schemas/FuneralContract"
+        }
+      ],
+      "discriminator": {
+        "propertyName": "@type",
+        "mapping": {
+          "Contract": "#/components/schemas/Contract",
+          "FuneralContract": "#/components/schemas/FuneralContract"
+        }
+      }
+    },
+    "burial": {
+      "$ref": "#/components/schemas/BurialType"
+    },
+    "ritual": {
+      "$ref": "#/components/schemas/FuneralRitualType"
+    },
+    "representative": {
+      "$ref": "#/components/schemas/RegisteredPerson"
+    },
+    "statement": {
+      "$ref": "#/components/schemas/Statement"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

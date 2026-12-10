@@ -1,0 +1,119 @@
+{
+  "title": "RegisteredPerson",
+  "type": "object",
+  "description": "A Person whose data is recorded in a register.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse RegisteredPerson)",
+      "pattern": "^RegisteredPerson$",
+      "default": "RegisteredPerson"
+    },
+    "registration": {
+      "type": "array",
+      "description": "Identification code of the Person in the register. Lijst van Identifier items.",
+      "items": {
+        "$ref": "#/components/schemas/Identifier"
+      },
+      "minItems": 1
+    },
+    "givenNames": {
+      "type": "array",
+      "description": "Given names of the person (given names also known as firstnames). Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/RegisteredPerson.givenNames"
+      },
+      "minItems": 1
+    },
+    "title": {
+      "type": "array",
+      "description": "Reference to a Person's Title. Lijst van Title items.",
+      "items": {
+        "$ref": "#/components/schemas/Title"
+      },
+      "minItems": 1
+    },
+    "alternativeName": {
+      "type": "array",
+      "description": "Name which also reference to the same Person as official name, but deviates in usage, spelling, identity, etc. Lijst van AlternativeName items.",
+      "items": {
+        "$ref": "#/components/schemas/AlternativeName"
+      },
+      "minItems": 1
+    },
+    "fullName": {
+      "$ref": "#/components/schemas/RegisteredPerson.fullName"
+    },
+    "identifier": {
+      "type": "array",
+      "description": "Identifier of the Person. Lijst van Identifier items.",
+      "items": {
+        "$ref": "#/components/schemas/Identifier"
+      },
+      "minItems": 1
+    },
+    "contactPoint": {
+      "$ref": "#/components/schemas/ContactPoint"
+    },
+    "gender": {
+      "type": "array",
+      "description": "Reference to the person's gender. Lijst van Sex items.",
+      "items": {
+        "$ref": "#/components/schemas/Sex"
+      },
+      "minItems": 1
+    },
+    "hasDeath": {
+      "$ref": "#/components/schemas/Death"
+    },
+    "hasBirth": {
+      "$ref": "#/components/schemas/Birth"
+    },
+    "isReferencePersonOf": {
+      "$ref": "#/components/schemas/Household"
+    },
+    "hasCivilStatus": {
+      "$ref": "#/components/schemas/CivilStatus"
+    },
+    "name": {
+      "type": "array",
+      "description": "Reference to the person's name. Lijst van Name items.",
+      "items": {
+        "$ref": "#/components/schemas/Name"
+      },
+      "minItems": 1
+    },
+    "hasNationality": {
+      "type": "array",
+      "description": "Nationalities of the person. Lijst van Nationality items.",
+      "items": {
+        "$ref": "#/components/schemas/Nationality"
+      },
+      "minItems": 1
+    },
+    "memberOf": {
+      "type": "array",
+      "description": "Indicates that a person is a member of the Organization with no indication of the nature of that membership or the role played. Lijst van Household items.",
+      "items": {
+        "$ref": "#/components/schemas/Household"
+      },
+      "minItems": 1
+    },
+    "parents": {
+      "type": "array",
+      "description": "Reference to the person who is their parent. Lijst van Parents items.",
+      "items": {
+        "$ref": "#/components/schemas/Parents"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type",
+    "registration"
+  ]
+}

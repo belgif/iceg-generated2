@@ -1,0 +1,23 @@
+{
+  "title": "Jurisdiction",
+  "type": "object",
+  "description": "The extent or range of judicial, law enforcement, or other authority.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Jurisdiction)",
+      "pattern": "^Jurisdiction$",
+      "default": "Jurisdiction"
+    },
+    "place": {
+      "$ref": "#/components/schemas/Location"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

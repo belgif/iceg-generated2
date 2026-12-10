@@ -1,0 +1,7 @@
+{
+  "operationId": "PersonneInscriteGET",
+  "parameters": {
+    "id": "$response.body#/PersonneInscrite.identificateur/@id"
+  },
+  "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificateur` op te halen."
+}

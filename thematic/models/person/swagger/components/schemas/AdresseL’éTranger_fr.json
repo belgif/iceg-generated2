@@ -1,0 +1,20 @@
+{
+  "title": "AdresseL’éTranger",
+  "type": "object",
+  "description": "Lieu de résidence à l’étranger.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse AdresseL’éTranger)",
+      "pattern": "^AdresseL’éTranger$",
+      "default": "AdresseL’éTranger"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

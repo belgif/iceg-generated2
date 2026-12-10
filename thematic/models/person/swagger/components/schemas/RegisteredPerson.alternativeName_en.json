@@ -1,0 +1,5 @@
+{
+  "title": "RegisteredPerson.alternativeName",
+  "description": "Name which also reference to the same Person as official name, but deviates in usage, spelling, identity, etc.",
+  "type": "string"
+}

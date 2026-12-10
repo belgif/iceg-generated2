@@ -1,0 +1,20 @@
+{
+  "title": "Cohabitation",
+  "type": "object",
+  "description": "Arrangement whereby two people who are not married live together.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Cohabitation)",
+      "pattern": "^Cohabitation$",
+      "default": "Cohabitation"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

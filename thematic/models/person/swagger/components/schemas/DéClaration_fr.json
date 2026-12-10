@@ -1,0 +1,23 @@
+{
+  "title": "DéClaration",
+  "type": "object",
+  "description": "Document qui consigne une manifestation de volonté, une reconnaissance ou une confirmation de la part d’une ou de plusieurs personnes.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse DéClaration)",
+      "pattern": "^DéClaration$",
+      "default": "DéClaration"
+    },
+    "date": {
+      "$ref": "#/components/schemas/DéClaration.date"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

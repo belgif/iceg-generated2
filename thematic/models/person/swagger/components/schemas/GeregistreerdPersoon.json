@@ -1,0 +1,195 @@
+{
+  "title": "GeregistreerdPersoon",
+  "type": "object",
+  "description": "Persoon waarvan de gegevens zijn ingeschreven in een register.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse GeregistreerdPersoon)",
+      "pattern": "^GeregistreerdPersoon$",
+      "default": "GeregistreerdPersoon"
+    },
+    "registratie": {
+      "type": "array",
+      "description": "Identificatiecode van de Persoon in het register. Lijst van Identificator items.",
+      "items": {
+        "$ref": "#/components/schemas/Identificator"
+      },
+      "minItems": 1
+    },
+    "credential": {
+      "type": "array",
+      "description": "Verwijzing naar de credential van een Persoon. Lijst van Credential items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Identiteitsbewijs"
+          },
+          {
+            "$ref": "#/components/schemas/Certificaat"
+          },
+          {
+            "$ref": "#/components/schemas/Paspoort"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Identiteitsbewijs": "#/components/schemas/Identiteitsbewijs",
+            "Certificaat": "#/components/schemas/Certificaat",
+            "Paspoort": "#/components/schemas/Paspoort"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "voornamen": {
+      "type": "array",
+      "description": "Eerste voornaam en andere voornamen. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/GeregistreerdPersoon.voornamen"
+      },
+      "minItems": 1
+    },
+    "titel": {
+      "type": "array",
+      "description": "Verwijzing naar de Titel van een Persoon. Lijst van Titel items.",
+      "items": {
+        "$ref": "#/components/schemas/Titel"
+      },
+      "minItems": 1
+    },
+    "alternatieveNaam": {
+      "type": "array",
+      "description": "Naam die verwijst naar dezelfde Persoon als de officiële naam, maar daarvan afwijkt door gebruik, spelling, identiteit etc. Lijst van AlternatieveNaam items.",
+      "items": {
+        "$ref": "#/components/schemas/AlternatieveNaam"
+      },
+      "minItems": 1
+    },
+    "volledigeNaam": {
+      "$ref": "#/components/schemas/GeregistreerdPersoon.volledigeNaam"
+    },
+    "familienaam": {
+      "type": "array",
+      "description": "Gedeelte van de volledige naam van de Persoon ontvangen van de vorige generatie. Een familienaam wordt meestal gedeeld door leden van een gezin. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/GeregistreerdPersoon.familienaam"
+      },
+      "minItems": 1
+    },
+    "identificator": {
+      "type": "array",
+      "description": "Identificator van de Persoon. Lijst van Identificator items.",
+      "items": {
+        "$ref": "#/components/schemas/Identificator"
+      },
+      "minItems": 1
+    },
+    "contactinfo": {
+      "$ref": "#/components/schemas/Contactinfo"
+    },
+    "geslacht": {
+      "$ref": "#/components/schemas/Geslacht"
+    },
+    "heeftOverlijden": {
+      "$ref": "#/components/schemas/Overlijden"
+    },
+    "heeftGeboorte": {
+      "$ref": "#/components/schemas/Geboorte"
+    },
+    "isReferentiePersoonVan": {
+      "$ref": "#/components/schemas/Gezin"
+    },
+    "heeftBurgerlijkeStaat": {
+      "$ref": "#/components/schemas/BurgerlijkeStaat"
+    },
+    "naam": {
+      "type": "array",
+      "description": "Verwijzing naar de naam van de Persoon. Lijst van Naam items.",
+      "items": {
+        "$ref": "#/components/schemas/Naam"
+      },
+      "minItems": 1
+    },
+    "heeftNationaliteit": {
+      "type": "array",
+      "description": "Nationaliteiten van de persoon. Lijst van Nationaliteit items.",
+      "items": {
+        "$ref": "#/components/schemas/Nationaliteit"
+      },
+      "minItems": 1
+    },
+    "gender": {
+      "type": "array",
+      "description": "Verwijzing naar het geslacht van de Persoon. Lijst van Sex items.",
+      "items": {
+        "$ref": "#/components/schemas/Sex"
+      },
+      "minItems": 1
+    },
+    "heeftInwonerschap": {
+      "type": "array",
+      "description": "Inwonerschap van de persoon. Lijst van Inwonerschap items.",
+      "items": {
+        "$ref": "#/components/schemas/Inwonerschap"
+      },
+      "minItems": 1
+    },
+    "heeftPersoonsrelatie": {
+      "type": "array",
+      "description": "Persoonsrelatie van de persoon. Lijst van Persoonsrelatie items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Afstamming"
+          },
+          {
+            "$ref": "#/components/schemas/Gezinsrelatie"
+          },
+          {
+            "$ref": "#/components/schemas/Samenwonen"
+          },
+          {
+            "$ref": "#/components/schemas/Huwelijk"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Afstamming": "#/components/schemas/Afstamming",
+            "Gezinsrelatie": "#/components/schemas/Gezinsrelatie",
+            "Samenwonen": "#/components/schemas/Samenwonen",
+            "Huwelijk": "#/components/schemas/Huwelijk"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "isLidVan": {
+      "type": "array",
+      "description": "Persoon die tot een Gezin behoort. Lijst van Gezin items.",
+      "items": {
+        "$ref": "#/components/schemas/Gezin"
+      },
+      "minItems": 1
+    },
+    "ouders": {
+      "type": "array",
+      "description": "Verwijzing naar de ouders van de Persoon. Lijst van Ouders items.",
+      "items": {
+        "$ref": "#/components/schemas/Ouders"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type",
+    "registratie",
+    "credential"
+  ]
+}

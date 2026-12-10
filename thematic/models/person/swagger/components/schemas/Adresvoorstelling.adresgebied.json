@@ -1,0 +1,18 @@
+{
+  "title": "Adresvoorstelling.adresgebied",
+  "description": "De naam of namen van een geografisch gebied of een geografische locatie die een aantal adresseerbare objecten groepeert voor adresdoeleinden, zonder een administratieve eenheid te zijn. Dit zou typisch onderdeel zijn van een stad, een buurt of een dorp.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@language": {
+      "type": "string",
+      "pattern": "^nl$"
+    }
+  },
+  "required": [
+    "@value",
+    "@language"
+  ]
+}

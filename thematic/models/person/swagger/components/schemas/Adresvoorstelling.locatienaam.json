@@ -1,0 +1,18 @@
+{
+  "title": "Adresvoorstelling.locatienaam",
+  "description": "Naam toegepast op de entiteit in de echte wereld geïdentificeerd door de locator. De locatornaam kan de naam zijn van het pand of complex, van het gebouw of een deel van het gebouw, of het kan de naam zijn van een kamer in een gebouw.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@language": {
+      "type": "string",
+      "pattern": "^nl$"
+    }
+  },
+  "required": [
+    "@value",
+    "@language"
+  ]
+}

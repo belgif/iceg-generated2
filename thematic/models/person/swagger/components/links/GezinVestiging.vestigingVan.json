@@ -1,0 +1,7 @@
+{
+  "operationId": "GezinVestigingGET",
+  "parameters": {
+    "id": "$response.body#/GezinVestiging.vestigingVan/@id"
+  },
+  "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Organisatie` op te halen."
+}

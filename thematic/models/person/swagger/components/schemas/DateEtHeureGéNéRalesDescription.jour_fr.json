@@ -1,0 +1,5 @@
+{
+  "title": "DateEtHeureGéNéRalesDescription.jour",
+  "description": "Position d’un jour au sein d’un système calendaire.",
+  "type": "string"
+}

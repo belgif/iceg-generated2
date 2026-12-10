@@ -1,0 +1,68 @@
+{
+  "title": "Contactinfo",
+  "type": "object",
+  "description": "Informatie zoals email, telefoon, adres die toelaat om iemand of iets te contacteren.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Contactinfo)",
+      "pattern": "^Contactinfo$",
+      "default": "Contactinfo"
+    },
+    "email": {
+      "type": "array",
+      "description": "Email-adres waarnaar men kan mailen. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/Contactinfo.email"
+      },
+      "minItems": 1
+    },
+    "faxnummer": {
+      "type": "array",
+      "description": "Faxnummer waarnaar men kan faxen. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/Contactinfo.faxnummer"
+      },
+      "minItems": 1
+    },
+    "aanschrijfvorm": {
+      "type": "array",
+      "description": "De aanspreking van een Persoon. Lijst van LangString items.",
+      "items": {
+        "$ref": "#/components/schemas/Contactinfo.aanschrijfvorm"
+      },
+      "minItems": 1
+    },
+    "telefoon": {
+      "type": "array",
+      "description": "Telefoonnummer waarop men kan bellen. Lijst van Literal items.",
+      "items": {
+        "$ref": "#/components/schemas/Contactinfo.telefoon"
+      },
+      "minItems": 1
+    },
+    "website": {
+      "type": "array",
+      "description": "Website waarnaar men kan surfen. Lijst van URI items.",
+      "items": {
+        "$ref": "#/components/schemas/Contactinfo.website"
+      },
+      "minItems": 1
+    },
+    "adres": {
+      "type": "array",
+      "description": "Adres dat men kan aanschrijven of bezoeken. Lijst van Adresvoorstelling items.",
+      "items": {
+        "$ref": "#/components/schemas/Adresvoorstelling"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

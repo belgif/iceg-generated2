@@ -1,0 +1,49 @@
+{
+  "title": "Parents",
+  "type": "object",
+  "description": "Persons to whom the individual is legally related as a child by virtue of descent or adoption.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Parents)",
+      "pattern": "^Parents$",
+      "default": "Parents"
+    },
+    "dateOfDescent": {
+      "$ref": "#/components/schemas/Instant"
+    },
+    "parent": {
+      "type": "array",
+      "description": "Reference to the person who is their parent. Lijst van Person items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Person"
+          },
+          {
+            "$ref": "#/components/schemas/RegisteredPerson"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Person": "#/components/schemas/Person",
+            "RegisteredPerson": "#/components/schemas/RegisteredPerson"
+          }
+        }
+      },
+      "minItems": 1,
+      "maxItems": 2
+    },
+    "descentType": {
+      "$ref": "#/components/schemas/Filiationtype"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Contrat",
+  "type": "object",
+  "description": "Un accord volontaire et délibéré entre des parties dotées de la capacité juridique d’agir, par lequel celles-ci s’engagent juridiquement et fournissent une contrepartie ayant une valeur.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Contrat)",
+      "pattern": "^Contrat$",
+      "default": "Contrat"
+    },
+    "date": {
+      "$ref": "#/components/schemas/Contrat.date"
+    },
+    "lieu": {
+      "$ref": "#/components/schemas/Lieu"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

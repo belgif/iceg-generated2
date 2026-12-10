@@ -1,0 +1,5 @@
+{
+  "title": "CoordonnéS.numéRoDeFax",
+  "description": "Numéro de fax auquel on peut envoyer un fax.",
+  "type": "string"
+}

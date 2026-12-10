@@ -1,0 +1,5 @@
+{
+  "title": "GeregistreerdPersoon.volledigeNaam",
+  "description": "De volledige naam van de persoon, doorgaans de combinatie van voornamen en familienaam.",
+  "type": "string"
+}

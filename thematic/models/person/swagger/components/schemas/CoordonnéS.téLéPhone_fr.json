@@ -1,0 +1,16 @@
+{
+  "title": "CoordonnéS.téLéPhone",
+  "description": "Numéro de téléphone que l’on peut appeler.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@type": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "@value"
+  ]
+}

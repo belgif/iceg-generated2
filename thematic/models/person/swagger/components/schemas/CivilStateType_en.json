@@ -1,0 +1,14 @@
+{
+  "title": "CivilStateType",
+  "type": "object",
+  "description": "Enumeratie van CivilStateType",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    }
+  },
+  "required": [
+    "@id"
+  ]
+}

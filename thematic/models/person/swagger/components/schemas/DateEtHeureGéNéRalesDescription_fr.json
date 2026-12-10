@@ -1,0 +1,29 @@
+{
+  "title": "DateEtHeureGéNéRalesDescription",
+  "type": "object",
+  "description": "Description générale de la date et de l’heure.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse DateEtHeureGéNéRalesDescription)",
+      "pattern": "^DateEtHeureGéNéRalesDescription$",
+      "default": "DateEtHeureGéNéRalesDescription"
+    },
+    "annéE": {
+      "$ref": "#/components/schemas/DateEtHeureGéNéRalesDescription.annéE"
+    },
+    "mois": {
+      "$ref": "#/components/schemas/DateEtHeureGéNéRalesDescription.mois"
+    },
+    "jour": {
+      "$ref": "#/components/schemas/DateEtHeureGéNéRalesDescription.jour"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

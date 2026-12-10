@@ -1,0 +1,23 @@
+{
+  "title": "Statement",
+  "type": "object",
+  "description": "A document that records an expression of intent, an acknowledgement, or a confirmation by one or more persons.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Statement)",
+      "pattern": "^Statement$",
+      "default": "Statement"
+    },
+    "date": {
+      "$ref": "#/components/schemas/Statement.date"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

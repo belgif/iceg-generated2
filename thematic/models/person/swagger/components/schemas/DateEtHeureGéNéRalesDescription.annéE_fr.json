@@ -1,0 +1,5 @@
+{
+  "title": "DateEtHeureGéNéRalesDescription.annéE",
+  "description": "Position d’une année au sein d’un système calendaire.",
+  "type": "string"
+}

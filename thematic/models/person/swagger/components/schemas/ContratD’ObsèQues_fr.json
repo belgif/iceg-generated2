@@ -1,0 +1,43 @@
+{
+  "title": "ContratD’ObsèQues",
+  "type": "object",
+  "description": "Un contrat conclu avec une entreprise de pompes funèbres pour les obsèques d'une personne.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse ContratD’ObsèQues)",
+      "pattern": "^ContratD’ObsèQues$",
+      "default": "ContratD’ObsèQues"
+    },
+    "enterprise": {
+      "oneOf": [
+        {
+          "$ref": "#/components/schemas/Organisation"
+        },
+        {
+          "$ref": "#/components/schemas/MéNage"
+        }
+      ],
+      "discriminator": {
+        "propertyName": "@type",
+        "mapping": {
+          "Organisation": "#/components/schemas/Organisation",
+          "MéNage": "#/components/schemas/MéNage"
+        }
+      }
+    },
+    "date": {
+      "$ref": "#/components/schemas/ContratD’ObsèQues.date"
+    },
+    "lieu": {
+      "$ref": "#/components/schemas/Lieu"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

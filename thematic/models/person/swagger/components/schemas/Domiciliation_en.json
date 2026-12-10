@@ -1,0 +1,20 @@
+{
+  "title": "Domiciliation",
+  "type": "object",
+  "description": "Main residence of a Person.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Domiciliation)",
+      "pattern": "^Domiciliation$",
+      "default": "Domiciliation"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

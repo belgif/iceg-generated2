@@ -1,0 +1,5 @@
+{
+  "title": "PersonneInscrite.nomComplet",
+  "description": "Le nom complet de la personne, généralement la combinaison des prénoms et du nom de famille.",
+  "type": "string"
+}

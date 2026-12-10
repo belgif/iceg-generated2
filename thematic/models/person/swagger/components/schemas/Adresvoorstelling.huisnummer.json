@@ -1,0 +1,5 @@
+{
+  "title": "Adresvoorstelling.huisnummer",
+  "description": "Een aantal of een reeks tekens die de locator op unieke wijze identificeert binnen de relevante scope (s). De volledige identificatie van de locator kan een of meer locator-aanduidingen bevatten.",
+  "type": "string"
+}

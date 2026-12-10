@@ -1,0 +1,49 @@
+{
+  "title": "HouseholdSite",
+  "type": "object",
+  "description": "Location where the family is staying.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse HouseholdSite)",
+      "pattern": "^HouseholdSite$",
+      "default": "HouseholdSite"
+    },
+    "preferredName": {
+      "$ref": "#/components/schemas/HouseholdSite.preferredName"
+    },
+    "identifier": {
+      "$ref": "#/components/schemas/Identifier"
+    },
+    "siteOf": {
+      "type": "array",
+      "description": "Indicates an Organization which has some presence at the given site. Lijst van Organization items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Organization"
+          },
+          {
+            "$ref": "#/components/schemas/Household"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Organization": "#/components/schemas/Organization",
+            "Household": "#/components/schemas/Household"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type",
+    "siteOf"
+  ]
+}

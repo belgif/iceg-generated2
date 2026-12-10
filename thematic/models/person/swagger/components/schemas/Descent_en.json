@@ -1,0 +1,26 @@
+{
+  "title": "Descent",
+  "type": "object",
+  "description": "Descent is the descending line between different generations.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Descent)",
+      "pattern": "^Descent$",
+      "default": "Descent"
+    },
+    "descentType": {
+      "$ref": "#/components/schemas/Filiationtype"
+    },
+    "dateOfDescent": {
+      "$ref": "#/components/schemas/Instant"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

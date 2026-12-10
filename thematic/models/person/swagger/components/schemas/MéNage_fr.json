@@ -1,0 +1,91 @@
+{
+  "title": "MéNage",
+  "type": "object",
+  "description": "Forme de coopération qui forme une unité sociale reconnaissable (par exemple par le mariage), avec des personnes apparentées ou non, qui ont des liens durables et se soutiennent mutuellement.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse MéNage)",
+      "pattern": "^MéNage$",
+      "default": "MéNage"
+    },
+    "coordonnéEs": {
+      "$ref": "#/components/schemas/CoordonnéS"
+    },
+    "personneDeRéFéRence": {
+      "oneOf": [
+        {
+          "$ref": "#/components/schemas/Personne"
+        },
+        {
+          "$ref": "#/components/schemas/PersonneInscrite"
+        }
+      ],
+      "discriminator": {
+        "propertyName": "@type",
+        "mapping": {
+          "Personne": "#/components/schemas/Personne",
+          "PersonneInscrite": "#/components/schemas/PersonneInscrite"
+        }
+      }
+    },
+    "possèDeUnMembre": {
+      "type": "array",
+      "description": "Indique une personne membre de l'Organisation sujet. Lijst van Personne items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Personne"
+          },
+          {
+            "$ref": "#/components/schemas/PersonneInscrite"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Personne": "#/components/schemas/Personne",
+            "PersonneInscrite": "#/components/schemas/PersonneInscrite"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "nomPriviléGié": {
+      "$ref": "#/components/schemas/MéNage.nomPriviléGié"
+    },
+    "identificateur": {
+      "$ref": "#/components/schemas/Identificateur"
+    },
+    "aSite": {
+      "type": "array",
+      "description": "Indique une Organisation qui a une présence sur le site en question. Lijst van Emplacement items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Emplacement"
+          },
+          {
+            "$ref": "#/components/schemas/MéNageEmplacement"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Emplacement": "#/components/schemas/Emplacement",
+            "MéNageEmplacement": "#/components/schemas/MéNageEmplacement"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type",
+    "aSite"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Nationality",
+  "type": "object",
+  "description": "Enumeratie van Nationality",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    }
+  },
+  "required": [
+    "@id"
+  ]
+}

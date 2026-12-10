@@ -1,0 +1,14 @@
+{
+  "title": "AlternativeNameType",
+  "type": "object",
+  "description": "Enumeratie van AlternativeNameType",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    }
+  },
+  "required": [
+    "@id"
+  ]
+}

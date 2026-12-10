@@ -1,0 +1,14 @@
+{
+  "title": "SourceType",
+  "type": "object",
+  "description": "Enumeratie van SourceType",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    }
+  },
+  "required": [
+    "@id"
+  ]
+}

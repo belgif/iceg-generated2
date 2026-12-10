@@ -1,0 +1,20 @@
+{
+  "title": "EntitéTemporelle",
+  "type": "object",
+  "description": "Classe abstraite pour les objets temporels.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse EntitéTemporelle)",
+      "pattern": "^EntitéTemporelle$",
+      "default": "EntitéTemporelle"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

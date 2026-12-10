@@ -1,0 +1,14 @@
+{
+  "title": "HumanSex",
+  "type": "object",
+  "description": "Enumeratie van HumanSex",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    }
+  },
+  "required": [
+    "@id"
+  ]
+}

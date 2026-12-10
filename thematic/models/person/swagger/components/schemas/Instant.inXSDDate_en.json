@@ -1,0 +1,6 @@
+{
+  "title": "Instant.inXSDDate",
+  "description": "Position in time expressed using xsd:date.",
+  "type": "string",
+  "format": "date"
+}

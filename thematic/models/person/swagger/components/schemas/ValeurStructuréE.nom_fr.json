@@ -1,0 +1,16 @@
+{
+  "title": "ValeurStructuréE.nom",
+  "description": "Nom du type de la valeur.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@type": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "@value"
+  ]
+}

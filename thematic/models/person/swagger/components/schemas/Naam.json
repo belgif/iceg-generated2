@@ -1,0 +1,36 @@
+{
+  "title": "Naam",
+  "type": "object",
+  "description": "Namen of combinatie van namen toegekend aan een Persoon.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Naam)",
+      "pattern": "^Naam$",
+      "default": "Naam"
+    },
+    "voornamen": {
+      "type": "array",
+      "description": "Eerste voornaam en andere voornamen. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/Naam.voornamen"
+      },
+      "minItems": 1
+    },
+    "familienaam": {
+      "type": "array",
+      "description": "Gedeelte van de volledige naam van de Persoon ontvangen van de vorige generatie. Een familienaam wordt meestal gedeeld door leden van een gezin. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/Naam.familienaam"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

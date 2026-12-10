@@ -1,0 +1,5 @@
+{
+  "title": "PersonneInscrite.nomAlternatif",
+  "description": "Un nom qui désigne la même personne que le nom officiel, mais qui en diffère par son usage, son orthographe, son identité, etc.",
+  "type": "string"
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Parents",
+  "type": "object",
+  "description": "Personnes auxquelles l’individu est légalement lié en tant qu’enfant, par filiation ou par adoption.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Parents)",
+      "pattern": "^Parents$",
+      "default": "Parents"
+    },
+    "lieu": {
+      "$ref": "#/components/schemas/Lieu"
+    },
+    "dateDeLignéE": {
+      "$ref": "#/components/schemas/Instant"
+    },
+    "parent": {
+      "type": "array",
+      "description": "Référence à la personne qui est leur parent. Lijst van Personne items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Personne"
+          },
+          {
+            "$ref": "#/components/schemas/PersonneInscrite"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Personne": "#/components/schemas/Personne",
+            "PersonneInscrite": "#/components/schemas/PersonneInscrite"
+          }
+        }
+      },
+      "minItems": 1,
+      "maxItems": 2
+    },
+    "enterYourTranslationHere": {
+      "$ref": "#/components/schemas/EnterYourTranslationHere"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

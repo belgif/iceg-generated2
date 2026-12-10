@@ -1,0 +1,49 @@
+{
+  "title": "Emplacement",
+  "type": "object",
+  "description": "Un bureau ou tout autre local où est établie l'organisation. De nombreuses organisations sont réparties sur plusieurs sites, et un même site peut accueillir plusieurs implantations. Dans la plupart des cas, un site correspond à un emplacement physique. Toutefois, la possibilité de sites non physiques — par exemple un bureau virtuel assorti d'une boîte postale et d'un service de réception téléphonique — n'est pas exclue. Des extensions peuvent proposer des sous-classes permettant de désigner des types de sites spécifiques.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Emplacement)",
+      "pattern": "^Emplacement$",
+      "default": "Emplacement"
+    },
+    "nomPriviléGié": {
+      "$ref": "#/components/schemas/Emplacement.nomPriviléGié"
+    },
+    "identificateur": {
+      "$ref": "#/components/schemas/Identificateur"
+    },
+    "siteDe": {
+      "type": "array",
+      "description": "Indique un site sur lequel l'Organisation possède une présence, même indirecte (domiciliation, boite postale). Lijst van Organisation items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Organisation"
+          },
+          {
+            "$ref": "#/components/schemas/MéNage"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Organisation": "#/components/schemas/Organisation",
+            "MéNage": "#/components/schemas/MéNage"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type",
+    "siteDe"
+  ]
+}

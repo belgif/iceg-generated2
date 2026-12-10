@@ -1,0 +1,23 @@
+{
+  "title": "BuitenlandsAdres",
+  "type": "object",
+  "description": "Verblijfplaats in het buitenland.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse BuitenlandsAdres)",
+      "pattern": "^BuitenlandsAdres$",
+      "default": "BuitenlandsAdres"
+    },
+    "verblijfsadres": {
+      "$ref": "#/components/schemas/Adresvoorstelling"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Ouders",
+  "type": "object",
+  "description": "Personen waartoe de Persoon zich juridisch op grond van afstamming of adoptie als kind verhoudt.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Ouders)",
+      "pattern": "^Ouders$",
+      "default": "Ouders"
+    },
+    "plaats": {
+      "$ref": "#/components/schemas/Plaats"
+    },
+    "datumVanAfstamming": {
+      "$ref": "#/components/schemas/Moment"
+    },
+    "ouder": {
+      "type": "array",
+      "description": "Verwijzing naar de Persoon die zijn ouder is. Lijst van Persoon items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Persoon"
+          },
+          {
+            "$ref": "#/components/schemas/GeregistreerdPersoon"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Persoon": "#/components/schemas/Persoon",
+            "GeregistreerdPersoon": "#/components/schemas/GeregistreerdPersoon"
+          }
+        }
+      },
+      "minItems": 1,
+      "maxItems": 2
+    },
+    "afstammingstype": {
+      "$ref": "#/components/schemas/EnterYourTranslationHere"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

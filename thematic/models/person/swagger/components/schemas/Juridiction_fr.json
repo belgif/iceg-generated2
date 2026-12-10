@@ -1,0 +1,23 @@
+{
+  "title": "Juridiction",
+  "type": "object",
+  "description": "L’étendue ou le champ d’application d’une autorité judiciaire, policière ou autre.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Juridiction)",
+      "pattern": "^Juridiction$",
+      "default": "Juridiction"
+    },
+    "lieu": {
+      "$ref": "#/components/schemas/Lieu"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

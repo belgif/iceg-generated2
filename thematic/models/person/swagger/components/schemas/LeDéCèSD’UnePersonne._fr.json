@@ -1,0 +1,26 @@
+{
+  "title": "LeDéCèSD’UnePersonne.",
+  "type": "object",
+  "description": "Le décès d’une personne.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse LeDéCèSD’UnePersonne.)",
+      "pattern": "^LeDéCèSD’UnePersonne.$",
+      "default": "LeDéCèSD’UnePersonne."
+    },
+    "date": {
+      "$ref": "#/components/schemas/Instant"
+    },
+    "lieu": {
+      "$ref": "#/components/schemas/Lieu"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

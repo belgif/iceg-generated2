@@ -1,0 +1,24 @@
+{
+  "title": "ValeurStructuréE",
+  "type": "object",
+  "description": "Valeur générique faiblement typée.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse ValeurStructuréE)",
+      "pattern": "^ValeurStructuréE$",
+      "default": "ValeurStructuréE"
+    },
+    "nom": {
+      "$ref": "#/components/schemas/ValeurStructuréE.nom"
+    }
+  },
+  "required": [
+    "@type",
+    "nom"
+  ]
+}

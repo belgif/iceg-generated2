@@ -1,0 +1,23 @@
+{
+  "title": "CivilStatus",
+  "type": "object",
+  "description": "Civil status of a Person.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse CivilStatus)",
+      "pattern": "^CivilStatus$",
+      "default": "CivilStatus"
+    },
+    "type": {
+      "$ref": "#/components/schemas/CivilStateType"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

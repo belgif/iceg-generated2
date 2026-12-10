@@ -1,0 +1,20 @@
+{
+  "title": "Marriage",
+  "type": "object",
+  "description": "A form of cohabitation organized by civil or religious law of two persons.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Marriage)",
+      "pattern": "^Marriage$",
+      "default": "Marriage"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

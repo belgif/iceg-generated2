@@ -1,0 +1,7 @@
+{
+  "operationId": "MéNageGET",
+  "parameters": {
+    "id": "$response.body#/MéNage.aSite/@id"
+  },
+  "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Emplacement` op te halen."
+}

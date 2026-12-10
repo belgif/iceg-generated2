@@ -1,0 +1,5 @@
+{
+  "title": "Persoon.familienaam",
+  "description": "Gedeelte van de volledige naam van de Persoon ontvangen van de vorige generatie. Een familienaam wordt meestal gedeeld door leden van een gezin.",
+  "type": "string"
+}

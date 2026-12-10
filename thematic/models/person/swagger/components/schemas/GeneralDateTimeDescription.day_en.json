@@ -1,0 +1,5 @@
+{
+  "title": "GeneralDateTimeDescription.day",
+  "description": "Day position within a calendar system.",
+  "type": "string"
+}

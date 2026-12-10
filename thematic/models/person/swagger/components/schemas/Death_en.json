@@ -1,0 +1,23 @@
+{
+  "title": "Death",
+  "type": "object",
+  "description": "The decease of a Person.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Death)",
+      "pattern": "^Death$",
+      "default": "Death"
+    },
+    "date": {
+      "$ref": "#/components/schemas/Instant"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

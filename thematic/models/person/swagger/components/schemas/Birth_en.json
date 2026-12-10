@@ -1,0 +1,26 @@
+{
+  "title": "Birth",
+  "type": "object",
+  "description": "The coming into the world of a Person.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Birth)",
+      "pattern": "^Birth$",
+      "default": "Birth"
+    },
+    "bron": {
+      "$ref": "#/components/schemas/SourceType"
+    },
+    "date": {
+      "$ref": "#/components/schemas/Instant"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

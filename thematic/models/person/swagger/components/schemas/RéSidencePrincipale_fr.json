@@ -1,0 +1,20 @@
+{
+  "title": "RéSidencePrincipale",
+  "type": "object",
+  "description": "Lieu de résidence principal d’une personne.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse RéSidencePrincipale)",
+      "pattern": "^RéSidencePrincipale$",
+      "default": "RéSidencePrincipale"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Filiationtype",
+  "type": "object",
+  "description": "Enumeratie van Filiationtype",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    }
+  },
+  "required": [
+    "@id"
+  ]
+}

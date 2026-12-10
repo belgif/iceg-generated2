@@ -1,0 +1,20 @@
+{
+  "title": "LegalStayAddress",
+  "type": "object",
+  "description": "Legally established place of residence.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse LegalStayAddress)",
+      "pattern": "^LegalStayAddress$",
+      "default": "LegalStayAddress"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

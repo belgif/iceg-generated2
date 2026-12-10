@@ -1,0 +1,6 @@
+{
+  "title": "Statement.date",
+  "description": "Date on which the Statement was registered.",
+  "type": "string",
+  "format": "date"
+}

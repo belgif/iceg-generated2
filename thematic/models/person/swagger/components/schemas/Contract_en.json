@@ -1,0 +1,26 @@
+{
+  "title": "Contract",
+  "type": "object",
+  "description": "A voluntary, deliberate agreement between parties with the legal capacity to act, whereby the parties bind themselves legally and provide consideration of value.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Contract)",
+      "pattern": "^Contract$",
+      "default": "Contract"
+    },
+    "date": {
+      "$ref": "#/components/schemas/Contract.date"
+    },
+    "place": {
+      "$ref": "#/components/schemas/Location"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

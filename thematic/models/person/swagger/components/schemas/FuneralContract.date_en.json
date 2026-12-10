@@ -1,0 +1,6 @@
+{
+  "title": "FuneralContract.date",
+  "description": "Date on which the Contract was registered.",
+  "type": "string",
+  "format": "date"
+}

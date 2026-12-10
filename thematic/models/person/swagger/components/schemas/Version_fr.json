@@ -1,0 +1,29 @@
+{
+  "title": "Version",
+  "type": "object",
+  "description": "Une entité, durant une période donnée, dans la réalité.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Version)",
+      "pattern": "^Version$",
+      "default": "Version"
+    },
+    "raison": {
+      "$ref": "#/components/schemas/HistoryReason"
+    },
+    "dateDeFin": {
+      "$ref": "#/components/schemas/Instant"
+    },
+    "dateDeDéBut": {
+      "$ref": "#/components/schemas/Instant"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

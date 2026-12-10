@@ -1,0 +1,52 @@
+{
+  "title": "Vestiging",
+  "type": "object",
+  "description": "Een kantoor of ander pand waar een organisatie gevestigd is. Organisaties kunnen over meerdere vestigingen verspreid zijn en vestigingen kunnen op meerdere locaties slaan.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Vestiging)",
+      "pattern": "^Vestiging$",
+      "default": "Vestiging"
+    },
+    "voorkeursnaam": {
+      "$ref": "#/components/schemas/Vestiging.voorkeursnaam"
+    },
+    "identificator": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "siteAddress": {
+      "$ref": "#/components/schemas/Adresvoorstelling"
+    },
+    "vestigingVan": {
+      "type": "array",
+      "description": "Verwijst naar een plek waar de organisatie op een of andere manier, desnoods indirect, aanwezig is. Lijst van Organisatie items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Organisatie"
+          },
+          {
+            "$ref": "#/components/schemas/Gezin"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Organisatie": "#/components/schemas/Organisatie",
+            "Gezin": "#/components/schemas/Gezin"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type",
+    "vestigingVan"
+  ]
+}

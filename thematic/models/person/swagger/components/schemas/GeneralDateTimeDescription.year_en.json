@@ -1,0 +1,5 @@
+{
+  "title": "GeneralDateTimeDescription.year",
+  "description": "Year position within a calendar system.",
+  "type": "string"
+}

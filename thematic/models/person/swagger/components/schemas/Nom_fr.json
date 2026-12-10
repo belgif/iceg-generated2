@@ -1,0 +1,36 @@
+{
+  "title": "Nom",
+  "type": "object",
+  "description": "Noms ou combinaison de noms attribués à une personne.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Nom)",
+      "pattern": "^Nom$",
+      "default": "Nom"
+    },
+    "préNoms": {
+      "type": "array",
+      "description": "Premier prénom et autres prénom. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/Nom.préNoms"
+      },
+      "minItems": 1
+    },
+    "nomDeFamille": {
+      "type": "array",
+      "description": "Enter your translation here Un nom de famille est généralement partagé par les membres d'une famille. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/Nom.nomDeFamille"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

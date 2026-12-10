@@ -1,0 +1,26 @@
+{
+  "title": "Instant",
+  "type": "object",
+  "description": "Un instant de grandeur nulle et de durée nulle.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Instant)",
+      "pattern": "^Instant$",
+      "default": "Instant"
+    },
+    "enXSDDate": {
+      "$ref": "#/components/schemas/Instant.enXSDDate"
+    },
+    "enDateHeure": {
+      "$ref": "#/components/schemas/DateEtHeureGéNéRalesDescription"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

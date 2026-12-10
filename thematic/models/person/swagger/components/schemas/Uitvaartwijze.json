@@ -1,0 +1,52 @@
+{
+  "title": "Uitvaartwijze",
+  "type": "object",
+  "description": "Wilsuiting met betrekking tot de uitvaart van de Persoon.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Uitvaartwijze)",
+      "pattern": "^Uitvaartwijze$",
+      "default": "Uitvaartwijze"
+    },
+    "plaats": {
+      "$ref": "#/components/schemas/Plaats"
+    },
+    "contract": {
+      "oneOf": [
+        {
+          "$ref": "#/components/schemas/Contract"
+        },
+        {
+          "$ref": "#/components/schemas/Uitvaartcontract"
+        }
+      ],
+      "discriminator": {
+        "propertyName": "@type",
+        "mapping": {
+          "Contract": "#/components/schemas/Contract",
+          "Uitvaartcontract": "#/components/schemas/Uitvaartcontract"
+        }
+      }
+    },
+    "lijkbezorging": {
+      "$ref": "#/components/schemas/BurialType"
+    },
+    "ritueel": {
+      "$ref": "#/components/schemas/FuneralRitualType"
+    },
+    "wettelijkeVertegenwoordiger": {
+      "$ref": "#/components/schemas/GeregistreerdPersoon"
+    },
+    "verklaring": {
+      "$ref": "#/components/schemas/Verklaring"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

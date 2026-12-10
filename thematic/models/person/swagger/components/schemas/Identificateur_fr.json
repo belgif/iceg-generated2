@@ -1,0 +1,23 @@
+{
+  "title": "Identificateur",
+  "type": "object",
+  "description": "Informations utilisées pour identifier un objet de manière unique.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Identificateur)",
+      "pattern": "^Identificateur$",
+      "default": "Identificateur"
+    },
+    "identificateur": {
+      "$ref": "#/components/schemas/Identificateur.identificateur"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

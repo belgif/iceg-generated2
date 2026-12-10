@@ -1,0 +1,29 @@
+{
+  "title": "Versie",
+  "type": "object",
+  "description": "Entiteit gedurende een bepaalde periode in de werkelijkheid.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Versie)",
+      "pattern": "^Versie$",
+      "default": "Versie"
+    },
+    "reden": {
+      "$ref": "#/components/schemas/HistoryReason"
+    },
+    "einddatum": {
+      "$ref": "#/components/schemas/Moment"
+    },
+    "begindatum": {
+      "$ref": "#/components/schemas/Moment"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}
