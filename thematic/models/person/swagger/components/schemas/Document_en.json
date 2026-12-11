@@ -15,6 +15,14 @@
     },
     "description": {
       "$ref": "#/components/schemas/Document.description"
+    },
+    "identifier": {
+      "type": "array",
+      "description": "Identifier of the document. Lijst van Identifier items.",
+      "items": {
+        "$ref": "#/components/schemas/Identifier"
+      },
+      "minItems": 1
     }
   },
   "required": [

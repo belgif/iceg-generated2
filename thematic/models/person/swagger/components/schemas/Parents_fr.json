@@ -42,7 +42,7 @@
       "minItems": 1,
       "maxItems": 2
     },
-    "enterYourTranslationHere": {
+    "typeDeFiliation": {
       "$ref": "#/components/schemas/EnterYourTranslationHere"
     }
   },

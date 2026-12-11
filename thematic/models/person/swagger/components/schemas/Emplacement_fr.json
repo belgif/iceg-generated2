@@ -19,6 +19,9 @@
     "identificateur": {
       "$ref": "#/components/schemas/Identificateur"
     },
+    "siteAddress": {
+      "$ref": "#/components/schemas/Adresse"
+    },
     "siteDe": {
       "type": "array",
       "description": "Indique un site sur lequel l'Organisation possède une présence, même indirecte (domiciliation, boite postale). Lijst van Organisation items.",

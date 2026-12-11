@@ -1,0 +1,18 @@
+{
+  "title": "Address.streetname",
+  "description": "An address component that represents the name of a passage or way through from one location to another. A thoroughfare is not necessarily a road, it might be a waterway or some other feature.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@language": {
+      "type": "string",
+      "pattern": "^nl$"
+    }
+  },
+  "required": [
+    "@value",
+    "@language"
+  ]
+}

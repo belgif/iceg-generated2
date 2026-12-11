@@ -1,0 +1,7 @@
+{
+  "operationId": "MainResidenceAddressGET",
+  "parameters": {
+    "id": "$response.body#/MainResidenceAddress.residenceAddress/@id"
+  },
+  "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Address` op te halen."
+}

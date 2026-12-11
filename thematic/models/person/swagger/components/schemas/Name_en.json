@@ -20,6 +20,14 @@
         "$ref": "#/components/schemas/Name.givenNames"
       },
       "minItems": 1
+    },
+    "familyName": {
+      "type": "array",
+      "description": "Part of a person's full name inherited from previous generations. A family name is usually shared by members of a family. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/Name.familyName"
+      },
+      "minItems": 1
     }
   },
   "required": [

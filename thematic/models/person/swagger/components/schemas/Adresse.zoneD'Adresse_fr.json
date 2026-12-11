@@ -1,0 +1,18 @@
+{
+  "title": "Adresse.zoneD'Adresse",
+  "description": "Le ou les noms d'une zone géographique ou d'une localité regroupant un certain nombre d'objets adressables à des fins d'adressage, sans être une unité administrative. Cela ferait typiquement partie d'une ville, d'un quartier ou d'un village.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@language": {
+      "type": "string",
+      "pattern": "^nl$"
+    }
+  },
+  "required": [
+    "@value",
+    "@language"
+  ]
+}

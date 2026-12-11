@@ -52,6 +52,14 @@
         "$ref": "#/components/schemas/ContactPoint.website"
       },
       "minItems": 1
+    },
+    "address": {
+      "type": "array",
+      "description": "Address that one can write to or visit. Lijst van Address items.",
+      "items": {
+        "$ref": "#/components/schemas/Address"
+      },
+      "minItems": 1
     }
   },
   "required": [

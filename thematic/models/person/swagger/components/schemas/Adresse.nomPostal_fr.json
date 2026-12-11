@@ -1,0 +1,18 @@
+{
+  "title": "Adresse.nomPostal",
+  "description": "La division postale clé de l'adresse, généralement la ville.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@language": {
+      "type": "string",
+      "pattern": "^nl$"
+    }
+  },
+  "required": [
+    "@value",
+    "@language"
+  ]
+}

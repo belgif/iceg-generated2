@@ -15,6 +15,9 @@
     },
     "dateDeFin": {
       "$ref": "#/components/schemas/AdresseDeRéFéRence.dateDeFin"
+    },
+    "adresseRéSidentielle": {
+      "$ref": "#/components/schemas/Adresse"
     }
   },
   "required": [

@@ -15,6 +15,9 @@
     },
     "date": {
       "$ref": "#/components/schemas/Instant"
+    },
+    "place": {
+      "$ref": "#/components/schemas/Location"
     }
   },
   "required": [

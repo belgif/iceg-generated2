@@ -40,6 +40,14 @@
     "fullName": {
       "$ref": "#/components/schemas/Person.fullName"
     },
+    "familyName": {
+      "type": "array",
+      "description": "A family name is usually shared by members of a family. A family name is usually shared by members of a family. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/Person.familyName"
+      },
+      "minItems": 1
+    },
     "identifier": {
       "type": "array",
       "description": "Identifier of the Person. Lijst van Identifier items.",

@@ -13,7 +13,7 @@
       "pattern": "^RelationDeMenage$",
       "default": "RelationDeMenage"
     },
-    "dePersonne": {
+    "enterYourTranslationHere": {
       "oneOf": [
         {
           "$ref": "#/components/schemas/Personne"
@@ -30,7 +30,7 @@
         }
       }
     },
-    "enterYourTranslationHere": {
+    "dePersonne": {
       "oneOf": [
         {
           "$ref": "#/components/schemas/Personne"

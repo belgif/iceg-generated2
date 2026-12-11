@@ -1,0 +1,18 @@
+{
+  "title": "Address.adminUnitL2",
+  "description": "The region of the address, usually a county, state or other such area that typically encompasses several localities.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@language": {
+      "type": "string",
+      "pattern": "^nl$"
+    }
+  },
+  "required": [
+    "@value",
+    "@language"
+  ]
+}

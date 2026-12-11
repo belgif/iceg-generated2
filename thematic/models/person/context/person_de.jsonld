@@ -31,7 +31,7 @@
     "TitleType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#TitleType",
     "URI": "http://www.w3.org/2001/XMLSchema#anyURI",
     "enterYourTranslationHere": {
-      "@id": "http://purl.org/dc/terms/type",
+      "@id": "http://purl.org/dc/terms/references",
       "@type": "@id"
     },
     "identity": {

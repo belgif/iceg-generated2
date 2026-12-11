@@ -19,6 +19,9 @@
     "identifier": {
       "$ref": "#/components/schemas/Identifier"
     },
+    "siteAddress": {
+      "$ref": "#/components/schemas/Address"
+    },
     "siteOf": {
       "type": "array",
       "description": "Indicates an Organization which has some presence at the given site. Lijst van Organization items.",

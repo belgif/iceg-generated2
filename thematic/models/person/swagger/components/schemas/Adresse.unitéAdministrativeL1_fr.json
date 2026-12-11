@@ -1,0 +1,18 @@
+{
+  "title": "Adresse.unitéAdministrativeL1",
+  "description": "L'unité administrative la plus élevée pour l'adresse, presque toujours un pays.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@language": {
+      "type": "string",
+      "pattern": "^nl$"
+    }
+  },
+  "required": [
+    "@value",
+    "@language"
+  ]
+}

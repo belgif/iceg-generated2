@@ -13,6 +13,21 @@
       "pattern": "^LeDéCèSD’UnePersonne.$",
       "default": "LeDéCèSD’UnePersonne."
     },
+    "déCision": {
+      "$ref": "#/components/schemas/DocumentDecisionJuridique"
+    },
+    "acte": {
+      "$ref": "#/components/schemas/Acte"
+    },
+    "typeDeSource": {
+      "$ref": "#/components/schemas/SourceType"
+    },
+    "transcription": {
+      "$ref": "#/components/schemas/Transcription"
+    },
+    "typeDeDéClaration": {
+      "$ref": "#/components/schemas/DeclarationType"
+    },
     "date": {
       "$ref": "#/components/schemas/Instant"
     },

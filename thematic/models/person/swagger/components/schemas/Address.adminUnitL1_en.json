@@ -1,0 +1,18 @@
+{
+  "title": "Address.adminUnitL1",
+  "description": "The uppermost administrative unit for the address, almost always a country.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@language": {
+      "type": "string",
+      "pattern": "^nl$"
+    }
+  },
+  "required": [
+    "@value",
+    "@language"
+  ]
+}

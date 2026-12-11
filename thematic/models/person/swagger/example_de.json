@@ -46,6 +46,13 @@
                 },
                 "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `EnterYourTranslationHere` op te halen."
               },
+              "EnterYourTranslationHere.siteAddress": {
+                "operationId": "EnterYourTranslationHereGET",
+                "parameters": {
+                  "id": "$response.body#/EnterYourTranslationHere.siteAddress/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `EnterYourTranslationHere` op te halen."
+              },
               "EnterYourTranslationHere.source": {
                 "operationId": "EnterYourTranslationHereGET",
                 "parameters": {

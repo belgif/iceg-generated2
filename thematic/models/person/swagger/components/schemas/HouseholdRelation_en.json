@@ -13,6 +13,9 @@
       "pattern": "^HouseholdRelation$",
       "default": "HouseholdRelation"
     },
+    "householdRelationType": {
+      "$ref": "#/components/schemas/HouseholdRelationType"
+    },
     "fromPerson": {
       "oneOf": [
         {

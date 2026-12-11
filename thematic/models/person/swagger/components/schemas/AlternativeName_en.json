@@ -24,6 +24,9 @@
     "type": {
       "$ref": "#/components/schemas/AlternativeNameType"
     },
+    "birth": {
+      "$ref": "#/components/schemas/Birth"
+    },
     "nationality": {
       "$ref": "#/components/schemas/Nationality"
     }

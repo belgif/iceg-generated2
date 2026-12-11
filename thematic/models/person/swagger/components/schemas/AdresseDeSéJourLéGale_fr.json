@@ -12,6 +12,9 @@
       "description": "Object type (klasse AdresseDeSéJourLéGale)",
       "pattern": "^AdresseDeSéJourLéGale$",
       "default": "AdresseDeSéJourLéGale"
+    },
+    "adresseRéSidentielle": {
+      "$ref": "#/components/schemas/Adresse"
     }
   },
   "required": [

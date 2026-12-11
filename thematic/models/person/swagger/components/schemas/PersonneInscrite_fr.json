@@ -76,7 +76,7 @@
     },
     "nomDeFamille": {
       "type": "array",
-      "description": "Enter your translation here Un nom de famille est généralement partagé par les membres d'une famille. Lijst van String items.",
+      "description": "Partie du nom complet de la personne héritée des générations précédentes. Un nom de famille est généralement partagé par les membres d'une famille. Lijst van String items.",
       "items": {
         "$ref": "#/components/schemas/PersonneInscrite.nomDeFamille"
       },

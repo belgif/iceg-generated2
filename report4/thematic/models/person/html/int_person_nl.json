@@ -1353,7 +1353,7 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
         {
-          "id": "https://vocab.belgif.be/ns/person#Overlijden.akte",
+          "id": "https://vocab.belgif.be/ns/person#Birth.act",
           "vocabularyLabel": {
             "nl": "akte"
           },
@@ -1361,10 +1361,10 @@
             "nl": "akte"
           },
           "vocabularyDefinition": {
-            "nl": "Verwijzing naar de overlijdensakte."
+            "nl": "Verwijzing naar de geboorte-akte."
           },
           "applicationProfileDefinition": {
-            "nl": "Verwijzing naar de overlijdensakte."
+            "nl": "Verwijzing naar de geboorte-akte."
           },
           "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
@@ -1726,7 +1726,7 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
         {
-          "id": "https://data.vlaanderen.be/ns/persoon#gezinsrelatietype",
+          "id": "https://vocab.belgif.be/ns/person#householdRelationType",
           "vocabularyLabel": {
             "nl": "householdRelationType"
           },
@@ -1739,7 +1739,7 @@
           "applicationProfileUsageNote": {
             "nl": "Wordt typisch bepaald ten opzichte van het gezinshoofd. Bijvoorbeeld als de vader gezinshoofd en een gezinslid is zoon, dan zou als de grootvader gezinshoofd zou zijn datzelfde gezinslid kleinzoon."
           },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "https://vocab.belgif.be/ns/person#HouseholdRelation",
           "range": {
@@ -2812,7 +2812,7 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
         {
-          "id": "https://vocab.belgif.be/ns/person#Overlijden.akte",
+          "id": "https://vocab.belgif.be/ns/person#Death.act",
           "vocabularyLabel": {
             "nl": "akte"
           },
@@ -2872,7 +2872,7 @@
           "maxCount": "1"
         },
         {
-          "id": "https://vocab.belgif.be/ns/person#Overlijden.overschrijving",
+          "id": "https://vocab.belgif.be/ns/person#Death.transcription",
           "vocabularyLabel": {
             "nl": "overschrijving"
           },

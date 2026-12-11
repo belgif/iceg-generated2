@@ -1,0 +1,5 @@
+{
+  "title": "Address.boxNumber",
+  "description": "An officially assigned alphanumeric code that is added to the house number to distinguish multiple building units, mooring places, stands or parcels that have the same house number.",
+  "type": "string"
+}

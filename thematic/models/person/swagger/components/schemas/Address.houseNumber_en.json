@@ -1,0 +1,5 @@
+{
+  "title": "Address.houseNumber",
+  "description": "A number or a sequence of characters that uniquely identifies the locator within the relevant scope(s). The full identification of the locator could include one or more locator designators.",
+  "type": "string"
+}

@@ -13,6 +13,9 @@
       "pattern": "^Naissance$",
       "default": "Naissance"
     },
+    "acte": {
+      "$ref": "#/components/schemas/Acte"
+    },
     "source": {
       "$ref": "#/components/schemas/SourceType"
     },

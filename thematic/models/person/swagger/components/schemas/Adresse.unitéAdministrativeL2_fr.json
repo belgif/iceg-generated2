@@ -1,0 +1,18 @@
+{
+  "title": "Adresse.unitéAdministrativeL2",
+  "description": "La région de l'adresse, généralement un comté, un état ou une autre zone, qui englobe généralement plusieurs localités.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@language": {
+      "type": "string",
+      "pattern": "^nl$"
+    }
+  },
+  "required": [
+    "@value",
+    "@language"
+  ]
+}

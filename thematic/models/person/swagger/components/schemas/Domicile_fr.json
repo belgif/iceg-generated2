@@ -12,6 +12,9 @@
       "description": "Object type (klasse Domicile)",
       "pattern": "^Domicile$",
       "default": "Domicile"
+    },
+    "adresseRéSidentielle": {
+      "$ref": "#/components/schemas/Adresse"
     }
   },
   "required": [

@@ -12,6 +12,9 @@
       "description": "Object type (klasse ForeignAddress)",
       "pattern": "^ForeignAddress$",
       "default": "ForeignAddress"
+    },
+    "residenceAddress": {
+      "$ref": "#/components/schemas/Address"
     }
   },
   "required": [

@@ -13,11 +13,17 @@
       "pattern": "^HouseholdSite$",
       "default": "HouseholdSite"
     },
+    "householdAddress": {
+      "$ref": "#/components/schemas/Address"
+    },
     "preferredName": {
       "$ref": "#/components/schemas/HouseholdSite.preferredName"
     },
     "identifier": {
       "$ref": "#/components/schemas/Identifier"
+    },
+    "siteAddress": {
+      "$ref": "#/components/schemas/Address"
     },
     "siteOf": {
       "type": "array",

@@ -12,6 +12,9 @@
       "description": "Object type (klasse AdresseL’éTranger)",
       "pattern": "^AdresseL’éTranger$",
       "default": "AdresseL’éTranger"
+    },
+    "adresseRéSidentielle": {
+      "$ref": "#/components/schemas/Adresse"
     }
   },
   "required": [

@@ -30,24 +30,6 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
         {
-          "id": "https://data.vlaanderen.be/ns/generiek/register",
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://data.vlaanderen.be/ns/generiek/Act",
-          "range": {
-            "id": "https://data.vlaanderen.be/ns/generiek/Register",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "fr": "Registre"
-            },
-            "applicationProfileLabel": {
-              "fr": "Registre"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "1"
-        },
-        {
           "id": "http://purl.org/dc/terms/issued",
           "vocabularyLabel": {
             "fr": "date"
@@ -69,6 +51,36 @@
             },
             "applicationProfileLabel": {
               "fr": "Date"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
+          "id": "https://data.vlaanderen.be/ns/generiek/register",
+          "vocabularyLabel": {
+            "fr": "registre"
+          },
+          "applicationProfileLabel": {
+            "fr": "registre"
+          },
+          "vocabularyDefinition": {
+            "fr": "Registre dans lequel l'acte est inscrit."
+          },
+          "applicationProfileDefinition": {
+            "fr": "Registre dans lequel l'acte est inscrit."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://data.vlaanderen.be/ns/generiek/Act",
+          "range": {
+            "id": "https://data.vlaanderen.be/ns/generiek/Register",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "fr": "Registre"
+            },
+            "applicationProfileLabel": {
+              "fr": "Registre"
             }
           },
           "minCount": "0",
@@ -1278,48 +1290,6 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
         {
-          "id": "http://purl.org/dc/terms/subject",
-          "vocabularyLabel": {
-            "fr": "^onderwerp"
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "http://xmlns.com/foaf/0.1/Document",
-          "range": {
-            "id": "http://www.w3.org/2000/01/rdf-schema#Resource",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "fr": "Resource"
-            },
-            "applicationProfileLabel": {
-              "fr": "Resource"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "*"
-        },
-        {
-          "id": "http://www.w3.org/ns/adms#Identifier",
-          "vocabularyLabel": {
-            "fr": "identificator"
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "http://xmlns.com/foaf/0.1/Document",
-          "range": {
-            "id": "http://www.w3.org/ns/adms#Identifier",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "fr": "Identifier"
-            },
-            "applicationProfileLabel": {
-              "fr": "Identificateur"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "*"
-        },
-        {
           "id": "http://purl.org/dc/elements/1.1/description",
           "vocabularyLabel": {
             "fr": "beschrijving"
@@ -1345,6 +1315,60 @@
           },
           "minCount": "0",
           "maxCount": "1"
+        },
+        {
+          "id": "http://www.w3.org/ns/adms#Identifier",
+          "vocabularyLabel": {
+            "fr": "identificator"
+          },
+          "applicationProfileLabel": {
+            "fr": "identifiant"
+          },
+          "applicationProfileDefinition": {
+            "fr": "Identifiant du document."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "http://xmlns.com/foaf/0.1/Document",
+          "range": {
+            "id": "http://www.w3.org/ns/adms#Identifier",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "fr": "Identifier"
+            },
+            "applicationProfileLabel": {
+              "fr": "Identificateur"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "*"
+        },
+        {
+          "id": "http://purl.org/dc/terms/subject",
+          "vocabularyLabel": {
+            "fr": "^onderwerp"
+          },
+          "applicationProfileLabel": {
+            "fr": "sujet"
+          },
+          "applicationProfileDefinition": {
+            "fr": "Subject matter to which the document relates."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "http://xmlns.com/foaf/0.1/Document",
+          "range": {
+            "id": "http://www.w3.org/2000/01/rdf-schema#Resource",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "fr": "Resource"
+            },
+            "applicationProfileLabel": {
+              "fr": "Resource"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "*"
         }
       ]
     },
@@ -1383,27 +1407,6 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
         {
-          "id": "http://purl.org/dc/terms/spatial",
-          "vocabularyLabel": {
-            "fr": "place"
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
-          "range": {
-            "id": "http://purl.org/dc/terms/Location",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "fr": "Location"
-            },
-            "applicationProfileLabel": {
-              "fr": "Lieu"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "1"
-        },
-        {
           "id": "http://purl.org/dc/terms/date",
           "vocabularyLabel": {
             "fr": "date"
@@ -1425,6 +1428,36 @@
             },
             "applicationProfileLabel": {
               "fr": "Date"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
+          "id": "http://purl.org/dc/terms/spatial",
+          "vocabularyLabel": {
+            "fr": "place"
+          },
+          "applicationProfileLabel": {
+            "fr": "lieu"
+          },
+          "applicationProfileDefinition": {
+            "fr": "Lieu où la décision judiciaire a été rendue."
+          },
+          "applicationProfileUsageNote": {
+            "fr": "En pratique, la commune où se trouve le tribunal ayant rendu la décision."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
+          "range": {
+            "id": "http://purl.org/dc/terms/Location",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "fr": "Location"
+            },
+            "applicationProfileLabel": {
+              "fr": "Lieu"
             }
           },
           "minCount": "0",
@@ -1512,6 +1545,9 @@
             "listedInDocument": true,
             "vocabularyLabel": {
               "fr": "Address"
+            },
+            "applicationProfileLabel": {
+              "fr": "Adresse"
             }
           },
           "minCount": "0",
@@ -1603,6 +1639,9 @@
             "listedInDocument": true,
             "vocabularyLabel": {
               "fr": "Address"
+            },
+            "applicationProfileLabel": {
+              "fr": "Adresse"
             }
           },
           "minCount": "0",
@@ -1937,25 +1976,19 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
         {
-          "id": "https://vocab.belgif.be/ns/person#declaration",
-          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "http://purl.org/vocab/bio/0.1/Death",
-          "range": {
-            "id": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "fr": "DocumentDecisionJuridique"
-            },
-            "applicationProfileLabel": {
-              "fr": "DocumentDecisionJuridique"
-            }
+          "id": "https://vocab.belgif.be/ns/person#Death.act",
+          "vocabularyLabel": {
+            "fr": "acte"
           },
-          "minCount": "0",
-          "maxCount": "1"
-        },
-        {
-          "id": "https://vocab.belgif.be/ns/person#Overlijden.akte",
+          "applicationProfileLabel": {
+            "fr": "acte"
+          },
+          "vocabularyDefinition": {
+            "fr": "Référence à l'acte de décès."
+          },
+          "applicationProfileDefinition": {
+            "fr": "Référence à l'acte de décès."
+          },
           "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "http://purl.org/vocab/bio/0.1/Death",
@@ -1973,25 +2006,49 @@
           "maxCount": "1"
         },
         {
-          "id": "https://vocab.belgif.be/ns/person#source",
+          "id": "https://vocab.belgif.be/ns/person#declaration",
+          "vocabularyLabel": {
+            "fr": "décision"
+          },
+          "applicationProfileLabel": {
+            "fr": "décision"
+          },
+          "vocabularyDefinition": {
+            "fr": "Référence à la décision judiciaire relative au décès d'une personne."
+          },
+          "applicationProfileDefinition": {
+            "fr": "Référence à la décision judiciaire relative au décès d'une personne."
+          },
           "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "http://purl.org/vocab/bio/0.1/Death",
           "range": {
-            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#SourceType",
+            "id": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
             "listedInDocument": true,
             "vocabularyLabel": {
-              "fr": "SourceType"
+              "fr": "DocumentDecisionJuridique"
             },
             "applicationProfileLabel": {
-              "fr": "SourceType"
+              "fr": "DocumentDecisionJuridique"
             }
           },
           "minCount": "0",
           "maxCount": "1"
         },
         {
-          "id": "https://vocab.belgif.be/ns/person#Overlijden.overschrijving",
+          "id": "https://vocab.belgif.be/ns/person#Death.transcription",
+          "vocabularyLabel": {
+            "fr": "transcription"
+          },
+          "applicationProfileLabel": {
+            "fr": "transcription"
+          },
+          "vocabularyDefinition": {
+            "fr": "Référence à la transcription dans le registre de l'état civil d'une décision judiciaire relative au décès d'une personne."
+          },
+          "applicationProfileDefinition": {
+            "fr": "Référence à la transcription dans le registre de l'état civil d'une décision judiciaire relative au décès d'une personne."
+          },
           "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "http://purl.org/vocab/bio/0.1/Death",
@@ -2010,6 +2067,24 @@
         },
         {
           "id": "https://vocab.belgif.be/ns/person#declarationType",
+          "vocabularyLabel": {
+            "fr": "typeDeDéclaration"
+          },
+          "applicationProfileLabel": {
+            "fr": "typeDeDéclaration"
+          },
+          "vocabularyDefinition": {
+            "fr": "Nature de la déclaration."
+          },
+          "applicationProfileDefinition": {
+            "fr": "Nature de la déclaration."
+          },
+          "vocabularyUsageNote": {
+            "fr": "Indique si la déclaration concerne le décès de la personne ou l'annulation d'une déclaration antérieure en ce sens."
+          },
+          "applicationProfileUsageNote": {
+            "fr": "Indique si la déclaration concerne le décès de la personne ou l'annulation d'une déclaration antérieure en ce sens."
+          },
           "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "http://purl.org/vocab/bio/0.1/Death",
@@ -2021,6 +2096,36 @@
             },
             "applicationProfileLabel": {
               "fr": "DeclarationType"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
+          "id": "https://vocab.belgif.be/ns/person#source",
+          "vocabularyLabel": {
+            "fr": "typeDeSource"
+          },
+          "applicationProfileLabel": {
+            "fr": "typeDeSource"
+          },
+          "vocabularyDefinition": {
+            "fr": "Nature de la source des données relatives au décès."
+          },
+          "applicationProfileDefinition": {
+            "fr": "Nature de la source des données relatives au décès."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "http://purl.org/vocab/bio/0.1/Death",
+          "range": {
+            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#SourceType",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "fr": "SourceType"
+            },
+            "applicationProfileLabel": {
+              "fr": "SourceType"
             }
           },
           "minCount": "0",
@@ -2368,6 +2473,9 @@
             "listedInDocument": true,
             "vocabularyLabel": {
               "fr": "Address"
+            },
+            "applicationProfileLabel": {
+              "fr": "Adresse"
             }
           },
           "minCount": "0",
@@ -2401,7 +2509,19 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
         {
-          "id": "https://vocab.belgif.be/ns/person#Overlijden.akte",
+          "id": "https://vocab.belgif.be/ns/person#Birth.act",
+          "vocabularyLabel": {
+            "fr": "acte"
+          },
+          "applicationProfileLabel": {
+            "fr": "acte"
+          },
+          "vocabularyDefinition": {
+            "fr": "Référence à l'acte de naissance."
+          },
+          "applicationProfileDefinition": {
+            "fr": "Référence à l'acte de naissance."
+          },
           "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "http://purl.org/vocab/bio/0.1/Birth",
@@ -2559,10 +2679,10 @@
             "fr": "nomDeFamille"
           },
           "vocabularyDefinition": {
-            "fr": "Enter your translation here"
+            "fr": "Partie du nom complet de la personne héritée des générations précédentes."
           },
           "applicationProfileDefinition": {
-            "fr": "Enter your translation here"
+            "fr": "Partie du nom complet de la personne héritée des générations précédentes."
           },
           "vocabularyUsageNote": {
             "fr": "Un nom de famille est généralement partagé par les membres d'une famille."
@@ -2648,6 +2768,24 @@
       "properties": [
         {
           "id": "http://vocab.belgif.be/ns/person#hasBirth",
+          "vocabularyLabel": {
+            "fr": "naissance"
+          },
+          "applicationProfileLabel": {
+            "fr": "naissance"
+          },
+          "vocabularyDefinition": {
+            "fr": "Fait référence à l'événement de naissance de la personne."
+          },
+          "applicationProfileDefinition": {
+            "fr": "Fait référence à l'événement de naissance de la personne."
+          },
+          "vocabularyUsageNote": {
+            "fr": "Contient souvent les données relatives à la naissance de la personne."
+          },
+          "applicationProfileUsageNote": {
+            "fr": "Contient souvent les données relatives à la naissance de la personne."
+          },
           "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "https://vocab.belgif.be/ns/person#AlternativeName",
@@ -2916,42 +3054,6 @@
           "maxCount": "1"
         },
         {
-          "id": "https://vocab.belgif.be/ns/person#descentType",
-          "vocabularyLabel": {
-            "fr": "Enter your translation here"
-          },
-          "applicationProfileLabel": {
-            "fr": "Enter your translation here"
-          },
-          "vocabularyDefinition": {
-            "fr": "Nature de la lignée."
-          },
-          "applicationProfileDefinition": {
-            "fr": "Nature de la lignée."
-          },
-          "vocabularyUsageNote": {
-            "fr": "Par exemple : adopté, enfant né dans le cadre du mariage, reconnu par le père, etc."
-          },
-          "applicationProfileUsageNote": {
-            "fr": "Par exemple : adopté, enfant né dans le cadre du mariage, reconnu par le père, etc."
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://vocab.belgif.be/ns/person#Parents",
-          "range": {
-            "id": "http://www.w3.org/2004/02/skos/core#Concept",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "fr": "Descenttype"
-            },
-            "applicationProfileLabel": {
-              "fr": "Enter your translation here"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "1"
-        },
-        {
           "id": "https://vocab.belgif.be/ns/person#place",
           "vocabularyLabel": {
             "fr": "place"
@@ -3007,6 +3109,42 @@
           },
           "minCount": "0",
           "maxCount": "2"
+        },
+        {
+          "id": "https://vocab.belgif.be/ns/person#descentType",
+          "vocabularyLabel": {
+            "fr": "typeDeFiliation"
+          },
+          "applicationProfileLabel": {
+            "fr": "typeDeFiliation"
+          },
+          "vocabularyDefinition": {
+            "fr": "Nature de la lignée."
+          },
+          "applicationProfileDefinition": {
+            "fr": "Nature de la lignée."
+          },
+          "vocabularyUsageNote": {
+            "fr": "Par exemple : adopté, enfant né dans le cadre du mariage, reconnu par le père, etc."
+          },
+          "applicationProfileUsageNote": {
+            "fr": "Par exemple : adopté, enfant né dans le cadre du mariage, reconnu par le père, etc."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://vocab.belgif.be/ns/person#Parents",
+          "range": {
+            "id": "http://www.w3.org/2004/02/skos/core#Concept",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "fr": "Descenttype"
+            },
+            "applicationProfileLabel": {
+              "fr": "Enter your translation here"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
         }
       ]
     },
@@ -3657,10 +3795,10 @@
             "fr": "nomDeFamille"
           },
           "vocabularyDefinition": {
-            "fr": "Enter your translation here"
+            "fr": "Partie du nom complet de la personne héritée des générations précédentes."
           },
           "applicationProfileDefinition": {
-            "fr": "Enter your translation here"
+            "fr": "Partie du nom complet de la personne héritée des générations précédentes."
           },
           "vocabularyUsageNote": {
             "fr": "Un nom de famille est généralement partagé par les membres d'une famille."
@@ -4370,11 +4508,20 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
         {
-          "id": "https://data.vlaanderen.be/ns/persoon#gezinsrelatietype",
+          "id": "https://vocab.belgif.be/ns/person#householdRelationType",
           "vocabularyLabel": {
             "fr": "householdRelationType"
           },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "applicationProfileLabel": {
+            "fr": "Enter your translation here"
+          },
+          "applicationProfileDefinition": {
+            "fr": "Nature de la relation au sein du ménage."
+          },
+          "applicationProfileUsageNote": {
+            "fr": "Généralement déterminé par rapport à la personne de référence du ménage. Par exemple, si le père est le chef de ménage et qu'un membre du ménage est son fils, ce même membre serait le petit-fils si le grand-père était le chef de ménage."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "https://vocab.belgif.be/ns/person#HouseholdRelation",
           "range": {
@@ -4513,6 +4660,9 @@
             "listedInDocument": true,
             "vocabularyLabel": {
               "fr": "Address"
+            },
+            "applicationProfileLabel": {
+              "fr": "Adresse"
             }
           },
           "minCount": "0",
@@ -4944,48 +5094,6 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
         {
-          "id": "http://purl.org/dc/terms/references",
-          "vocabularyLabel": {
-            "fr": "transcriptionOf"
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://vocab.belgif.be/ns/person#Transcription",
-          "range": {
-            "id": "http://xmlns.com/foaf/0.1/Document",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "fr": "Document"
-            },
-            "applicationProfileLabel": {
-              "fr": "Document"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "1"
-        },
-        {
-          "id": "http://purl.org/dc/terms/spatial",
-          "vocabularyLabel": {
-            "fr": "place"
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://vocab.belgif.be/ns/person#Transcription",
-          "range": {
-            "id": "http://purl.org/dc/terms/Location",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "fr": "Location"
-            },
-            "applicationProfileLabel": {
-              "fr": "Lieu"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "1"
-        },
-        {
           "id": "http://purl.org/dc/terms/date",
           "vocabularyLabel": {
             "fr": "date"
@@ -5007,6 +5115,63 @@
             },
             "applicationProfileLabel": {
               "fr": "Date"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
+          "id": "http://purl.org/dc/terms/spatial",
+          "vocabularyLabel": {
+            "fr": "place"
+          },
+          "applicationProfileLabel": {
+            "fr": "lieu"
+          },
+          "applicationProfileDefinition": {
+            "fr": "Lieu où la transcription est effectuée."
+          },
+          "applicationProfileUsageNote": {
+            "fr": "En pratique, la commune où est tenu le registre de l'état civil dans lequel la décision judiciaire est transcrite."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://vocab.belgif.be/ns/person#Transcription",
+          "range": {
+            "id": "http://purl.org/dc/terms/Location",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "fr": "Location"
+            },
+            "applicationProfileLabel": {
+              "fr": "Lieu"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
+          "id": "http://purl.org/dc/terms/references",
+          "vocabularyLabel": {
+            "fr": "transcriptionOf"
+          },
+          "applicationProfileLabel": {
+            "fr": "transcriptionDe"
+          },
+          "applicationProfileDefinition": {
+            "fr": "Référence au document qui fait l'objet de la transcription."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://vocab.belgif.be/ns/person#Transcription",
+          "range": {
+            "id": "http://xmlns.com/foaf/0.1/Document",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "fr": "Document"
+            },
+            "applicationProfileLabel": {
+              "fr": "Document"
             }
           },
           "minCount": "0",
@@ -5189,6 +5354,15 @@
       "id": "http://www.w3.org/ns/locn#Address",
       "vocabularyLabel": {
         "fr": "Address"
+      },
+      "applicationProfileLabel": {
+        "fr": "Adresse"
+      },
+      "applicationProfileDefinition": {
+        "fr": "Représentation lisible par l'humain contenant uniquement les informations de base d'une adresse, destinée à être utilisée lorsqu'une adresse constitue un attribut d'un autre objet."
+      },
+      "applicationProfileUsageNote": {
+        "fr": "Par exemple, en tant qu'attribut d'une personne ou d'un bâtiment. La représentation d'adresse ne se limite pas aux adresses belges ; elle peut également être utilisée pour représenter des adresses étrangères, qui peuvent utiliser d'autres éléments d'identification que les numéros de maison ou de boîte, ou comporter des composants d'adresse tels que des zones d'adressage."
       },
       "parents": [
         {
@@ -5592,6 +5766,9 @@
             "listedInDocument": true,
             "vocabularyLabel": {
               "fr": "Address"
+            },
+            "applicationProfileLabel": {
+              "fr": "Adresse"
             }
           },
           "minCount": "0",

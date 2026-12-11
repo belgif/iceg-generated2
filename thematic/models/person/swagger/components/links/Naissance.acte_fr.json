@@ -1,0 +1,7 @@
+{
+  "operationId": "NaissanceGET",
+  "parameters": {
+    "id": "$response.body#/Naissance.acte/@id"
+  },
+  "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Acte` op te halen."
+}

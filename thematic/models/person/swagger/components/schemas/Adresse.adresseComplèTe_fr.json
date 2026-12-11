@@ -1,0 +1,18 @@
+{
+  "title": "Adresse.adresseComplèTe",
+  "description": "L'adresse complète dans une chaîne, formatée ou non. Évite les erreurs dues à la division de l'adresse dans ses parties.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@language": {
+      "type": "string",
+      "pattern": "^nl$"
+    }
+  },
+  "required": [
+    "@value",
+    "@language"
+  ]
+}

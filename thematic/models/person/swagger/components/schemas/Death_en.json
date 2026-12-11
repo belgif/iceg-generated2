@@ -13,8 +13,26 @@
       "pattern": "^Death$",
       "default": "Death"
     },
+    "decision": {
+      "$ref": "#/components/schemas/LegalDecisionDocument"
+    },
+    "act": {
+      "$ref": "#/components/schemas/Act"
+    },
+    "sourceType": {
+      "$ref": "#/components/schemas/SourceType"
+    },
+    "transcription": {
+      "$ref": "#/components/schemas/Transcription"
+    },
+    "declarationType": {
+      "$ref": "#/components/schemas/DeclarationType"
+    },
     "date": {
       "$ref": "#/components/schemas/Instant"
+    },
+    "place": {
+      "$ref": "#/components/schemas/Location"
     }
   },
   "required": [

@@ -52,6 +52,14 @@
         "$ref": "#/components/schemas/CoordonnéS.siteWeb"
       },
       "minItems": 1
+    },
+    "adresse": {
+      "type": "array",
+      "description": "Adresse à laquelle on peut écrire ou se rendre. Lijst van Adresse items.",
+      "items": {
+        "$ref": "#/components/schemas/Adresse"
+      },
+      "minItems": 1
     }
   },
   "required": [

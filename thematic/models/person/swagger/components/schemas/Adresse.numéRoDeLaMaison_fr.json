@@ -1,0 +1,5 @@
+{
+  "title": "Adresse.numéRoDeLaMaison",
+  "description": "Un nombre ou une séquence de caractères identifiant de manière unique le localisateur dans la ou les portées pertinentes. L’identification complète du localisateur pourrait inclure un ou plusieurs indicateurs de localisateur.",
+  "type": "string"
+}

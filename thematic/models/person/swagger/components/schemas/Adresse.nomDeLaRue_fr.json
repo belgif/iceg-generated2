@@ -1,0 +1,18 @@
+{
+  "title": "Adresse.nomDeLaRue",
+  "description": "Un composant d'adresse qui est le nom d'un passage ou d'une route passant d'un endroit à un autre. Une route n'est pas nécessairement une route, elle peut être une voie navigable ou une fonction différente.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@language": {
+      "type": "string",
+      "pattern": "^nl$"
+    }
+  },
+  "required": [
+    "@value",
+    "@language"
+  ]
+}

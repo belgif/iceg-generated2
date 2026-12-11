@@ -15,6 +15,30 @@
     },
     "date": {
       "$ref": "#/components/schemas/Transcription.date"
+    },
+    "transcriptionOf": {
+      "oneOf": [
+        {
+          "$ref": "#/components/schemas/Document"
+        },
+        {
+          "$ref": "#/components/schemas/Act"
+        },
+        {
+          "$ref": "#/components/schemas/LegalDecisionDocument"
+        }
+      ],
+      "discriminator": {
+        "propertyName": "@type",
+        "mapping": {
+          "Document": "#/components/schemas/Document",
+          "Act": "#/components/schemas/Act",
+          "LegalDecisionDocument": "#/components/schemas/LegalDecisionDocument"
+        }
+      }
+    },
+    "place": {
+      "$ref": "#/components/schemas/Location"
     }
   },
   "required": [

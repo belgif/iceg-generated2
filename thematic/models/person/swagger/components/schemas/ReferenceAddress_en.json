@@ -15,6 +15,9 @@
     },
     "endDate": {
       "$ref": "#/components/schemas/ReferenceAddress.endDate"
+    },
+    "residenceAddress": {
+      "$ref": "#/components/schemas/Address"
     }
   },
   "required": [

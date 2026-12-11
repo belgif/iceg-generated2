@@ -16,11 +16,22 @@
     "date": {
       "$ref": "#/components/schemas/DocumentDecisionJuridique.date"
     },
+    "lieu": {
+      "$ref": "#/components/schemas/Lieu"
+    },
     "tribunal": {
       "$ref": "#/components/schemas/Court"
     },
     "description": {
       "$ref": "#/components/schemas/DocumentDecisionJuridique.description"
+    },
+    "identifiant": {
+      "type": "array",
+      "description": "Identifiant du document. Lijst van Identificateur items.",
+      "items": {
+        "$ref": "#/components/schemas/Identificateur"
+      },
+      "minItems": 1
     }
   },
   "required": [

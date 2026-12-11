@@ -1,0 +1,57 @@
+{
+  "title": "Adresse",
+  "type": "object",
+  "description": "Représentation lisible par l'humain contenant uniquement les informations de base d'une adresse, destinée à être utilisée lorsqu'une adresse constitue un attribut d'un autre objet.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Adresse)",
+      "pattern": "^Adresse$",
+      "default": "Adresse"
+    },
+    "unitéAdministrativeL1": {
+      "$ref": "#/components/schemas/Adresse.unitéAdministrativeL1"
+    },
+    "unitéAdministrativeL2": {
+      "$ref": "#/components/schemas/Adresse.unitéAdministrativeL2"
+    },
+    "numéRoDeBoite": {
+      "$ref": "#/components/schemas/Adresse.numéRoDeBoite"
+    },
+    "nomDeLaCommune": {
+      "$ref": "#/components/schemas/Adresse.nomDeLaCommune"
+    },
+    "nomDeLaLocalisation": {
+      "$ref": "#/components/schemas/Adresse.nomDeLaLocalisation"
+    },
+    "numéRoDeLaMaison": {
+      "$ref": "#/components/schemas/Adresse.numéRoDeLaMaison"
+    },
+    "codePostal": {
+      "$ref": "#/components/schemas/Adresse.codePostal"
+    },
+    "nomPostal": {
+      "$ref": "#/components/schemas/Adresse.nomPostal"
+    },
+    "zoneD'Adresse": {
+      "$ref": "#/components/schemas/Adresse.zoneD'Adresse"
+    },
+    "nomDeLaRue": {
+      "$ref": "#/components/schemas/Adresse.nomDeLaRue"
+    },
+    "adresseComplèTe": {
+      "$ref": "#/components/schemas/Adresse.adresseComplèTe"
+    },
+    "réFéRences": {
+      "$ref": "#/components/schemas/AdresseBelge"
+    }
+  },
+  "required": [
+    "@type",
+    "nomDeLaLocalisation"
+  ]
+}

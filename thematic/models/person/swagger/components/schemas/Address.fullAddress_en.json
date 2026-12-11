@@ -1,0 +1,18 @@
+{
+  "title": "Address.fullAddress",
+  "description": "The complete address in one string, whether or not formatted. Avoids errors due to the splitting of the address in its parts.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@language": {
+      "type": "string",
+      "pattern": "^nl$"
+    }
+  },
+  "required": [
+    "@value",
+    "@language"
+  ]
+}

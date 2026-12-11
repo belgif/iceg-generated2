@@ -12,6 +12,9 @@
       "description": "Object type (klasse LegalStayAddress)",
       "pattern": "^LegalStayAddress$",
       "default": "LegalStayAddress"
+    },
+    "residenceAddress": {
+      "$ref": "#/components/schemas/Address"
     }
   },
   "required": [

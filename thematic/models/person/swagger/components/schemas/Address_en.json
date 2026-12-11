@@ -1,0 +1,57 @@
+{
+  "title": "Address",
+  "type": "object",
+  "description": "A human-readable representation containing only the basic address details, intended for use when an address is an attribute of another object.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Address)",
+      "pattern": "^Address$",
+      "default": "Address"
+    },
+    "adminUnitL1": {
+      "$ref": "#/components/schemas/Address.adminUnitL1"
+    },
+    "adminUnitL2": {
+      "$ref": "#/components/schemas/Address.adminUnitL2"
+    },
+    "boxNumber": {
+      "$ref": "#/components/schemas/Address.boxNumber"
+    },
+    "municipalityName": {
+      "$ref": "#/components/schemas/Address.municipalityName"
+    },
+    "locatorName": {
+      "$ref": "#/components/schemas/Address.locatorName"
+    },
+    "houseNumber": {
+      "$ref": "#/components/schemas/Address.houseNumber"
+    },
+    "postCode": {
+      "$ref": "#/components/schemas/Address.postCode"
+    },
+    "postName": {
+      "$ref": "#/components/schemas/Address.postName"
+    },
+    "addressArea": {
+      "$ref": "#/components/schemas/Address.addressArea"
+    },
+    "streetname": {
+      "$ref": "#/components/schemas/Address.streetname"
+    },
+    "fullAddress": {
+      "$ref": "#/components/schemas/Address.fullAddress"
+    },
+    "references": {
+      "$ref": "#/components/schemas/BelgianAddress"
+    }
+  },
+  "required": [
+    "@type",
+    "locatorName"
+  ]
+}

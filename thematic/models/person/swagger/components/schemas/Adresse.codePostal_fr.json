@@ -1,0 +1,5 @@
+{
+  "title": "Adresse.codePostal",
+  "description": "Les codes postaux sont des éléments communs dans les systèmes d'adresses postales de nombreux pays.\r\nCode accordé par le fournisseur du service postal universel pour l'identification d'un regroupement d'adresses dans une zone géographique à des fins postales.",
+  "type": "string"
+}

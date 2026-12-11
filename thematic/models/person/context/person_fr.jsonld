@@ -1,7 +1,12 @@
 {
   "@context": {
     "Acte": "https://data.vlaanderen.be/ns/generiek/Act",
+    "Acte.registre": {
+      "@id": "https://data.vlaanderen.be/ns/generiek/register",
+      "@type": "@id"
+    },
     "AdministrativeStatus": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#AdministrativeStatus",
+    "Adresse": "http://www.w3.org/ns/locn#Address",
     "AdresseBelge": "http://vocab.belgif.be/ns/location#Address",
     "AdresseD'AbsenceTemporaire": "https://vocab.belgif.be/ns/person#TemporaryAbscenceAddress",
     "AdresseD'AbsenceTemporaire.raison": {
@@ -70,12 +75,20 @@
     "Juridiction": "http://purl.org/dc/terms/Jurisdiction",
     "LangString": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
     "LeDéCèSD’UnePersonne.": "http://purl.org/vocab/bio/0.1/Death",
+    "LeDéCèSD’UnePersonne..acte": {
+      "@id": "https://vocab.belgif.be/ns/person#Death.act",
+      "@type": "@id"
+    },
     "Lieu": "http://www.w3.org/ns/prov#Location",
     "Literal": "http://www.w3.org/2000/01/rdf-schema#Literal",
     "Mariage": "https://vocab.belgif.be/ns/person#Mariage",
     "MéNage": "https://vocab.belgif.be/ns/person#Household",
     "MéNageEmplacement": "https://vocab.belgif.be/ns/person#HouseholdSite",
     "Naissance": "http://purl.org/vocab/bio/0.1/Birth",
+    "Naissance.acte": {
+      "@id": "https://vocab.belgif.be/ns/person#Birth.act",
+      "@type": "@id"
+    },
     "Nationality": "http://www.w3.org/2004/02/skos/core#Concept",
     "Nationalité": "https://vocab.belgif.be/ns/person#Nationality",
     "Nom": "https://vocab.belgif.be/ns/person#Name",
@@ -153,6 +166,10 @@
     "RegisterType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#RegisterType",
     "Registre": "https://data.vlaanderen.be/ns/generiek/Register",
     "RelationDeMenage": "https://vocab.belgif.be/ns/person#HouseholdRelation",
+    "RelationDeMenage.enterYourTranslationHere": {
+      "@id": "https://vocab.belgif.be/ns/person#householdRelationType",
+      "@type": "@id"
+    },
     "RelationInterpersonnelle": "http://vocab.belgif.be/ns/person#PersonRelation",
     "RelationInterpersonnelle.enterYourTranslationHere": {
       "@id": "http://vocab.belgif.be/ns/person#person2",
@@ -165,6 +182,10 @@
     "Sexe": "http://www.w3.org/2004/02/skos/core#Concept",
     "SourceType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#SourceType",
     "StatutInscription": "https://vocab.belgif.be/ns/person#Registration",
+    "StatutInscription.registre": {
+      "@id": "https://vocab.belgif.be/ns/person#register",
+      "@type": "@id"
+    },
     "String": "http://www.w3.org/2001/XMLSchema#string",
     "TemporaryAbscenceReason": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#TemporaryAbscenceReason",
     "TitleType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#TitleType",
@@ -233,6 +254,10 @@
       "@id": "http://www.w3.org/ns/locn#address",
       "@type": "@id"
     },
+    "adresseComplèTe": {
+      "@id": "http://www.w3.org/ns/locn#fullAddress",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+    },
     "adresseFamiliale": {
       "@id": "https://vocab.belgif.be/ns/person#householdAddress",
       "@type": "@id"
@@ -252,6 +277,10 @@
     "avecAgent": {
       "@id": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractswithAgent",
       "@type": "@id"
+    },
+    "codePostal": {
+      "@id": "http://vocab.belgif.be/ns/location#PostalDescriptor.postCode",
+      "@type": "http://www.w3.org/2001/XMLSchema#string"
     },
     "contract": {
       "@id": "https://vocab.belgif.be/ns/person#contract",
@@ -297,6 +326,10 @@
       "@id": "https://www.w3.org/2018/credentials#issuer",
       "@type": "@id"
     },
+    "déCision": {
+      "@id": "https://vocab.belgif.be/ns/person#declaration",
+      "@type": "@id"
+    },
     "déClaration": {
       "@id": "https://vocab.belgif.be/ns/person#statement",
       "@type": "@id"
@@ -318,10 +351,6 @@
       "@id": "http://www.w3.org/2006/time#inXSDdate",
       "@type": "http://www.w3.org/2001/XMLSchema#date"
     },
-    "enterYourTranslationHere": {
-      "@id": "https://vocab.belgif.be/ns/person#descentType",
-      "@type": "@id"
-    },
     "enterprise": {
       "@id": "https://vocab.belgif.be/ns/person#company",
       "@type": "@id"
@@ -341,6 +370,11 @@
     "gender": {
       "@container": "@set",
       "@id": "https://vocab.belgif.be/ns/person#gender",
+      "@type": "@id"
+    },
+    "identifiant": {
+      "@container": "@set",
+      "@id": "http://www.w3.org/ns/adms#Identifier",
       "@type": "@id"
     },
     "identificateur": {
@@ -367,7 +401,7 @@
       "@type": "@id"
     },
     "lieu": {
-      "@id": "https://vocab.belgif.be/ns/person#place",
+      "@id": "http://purl.org/dc/terms/spatial",
       "@type": "@id"
     },
     "membreDe": {
@@ -379,6 +413,10 @@
       "@id": "http://www.w3.org/2006/time#month",
       "@type": "http://www.w3.org/2001/XMLSchema#string"
     },
+    "naissance": {
+      "@id": "http://vocab.belgif.be/ns/person#hasBirth",
+      "@type": "@id"
+    },
     "nationalité": {
       "@id": "https://vocab.belgif.be/ns/person#nationality",
       "@type": "@id"
@@ -388,13 +426,33 @@
       "@id": "http://xmlns.com/foaf/0.1/familyName",
       "@type": "http://www.w3.org/2001/XMLSchema#string"
     },
+    "nomDeLaCommune": {
+      "@id": "http://vocab.belgif.be/ns/location#municipalityName",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+    },
+    "nomDeLaLocalisation": {
+      "@id": "http://www.w3.org/ns/locn#locatorName",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+    },
+    "nomDeLaRue": {
+      "@id": "http://www.w3.org/ns/locn#thoroughfare",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+    },
     "nomDeLieu": {
       "@id": "http://www.w3.org/2000/01/rdf-schema#label",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+    },
+    "nomPostal": {
+      "@id": "http://www.w3.org/ns/locn#postName",
       "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
     },
     "nomPriviléGié": {
       "@id": "http://www.w3.org/2004/02/skos/core#prefLabel",
       "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+    },
+    "numéRoDeBoite": {
+      "@id": "http://www.w3.org/ns/locn#locatorDesignator",
+      "@type": "http://www.w3.org/2001/XMLSchema#string"
     },
     "numéRoDeCarte": {
       "@id": "http://www.w3.org/ns/adms#identifier",
@@ -407,6 +465,10 @@
     "numéRoDeFax": {
       "@container": "@set",
       "@id": "https://schema.org/faxNumber",
+      "@type": "http://www.w3.org/2001/XMLSchema#string"
+    },
+    "numéRoDeLaMaison": {
+      "@id": "http://www.w3.org/ns/locn#locatorDesignator",
       "@type": "http://www.w3.org/2001/XMLSchema#string"
     },
     "numéRoDePasseport": {
@@ -449,16 +511,16 @@
       "@id": "http://vocab.belgif.be/ns/person#givenNames",
       "@type": "http://www.w3.org/2001/XMLSchema#string"
     },
-    "registre": {
-      "@id": "https://vocab.belgif.be/ns/person#register",
-      "@type": "@id"
-    },
     "repréSentant": {
       "@id": "https://vocab.belgif.be/ns/person#representative",
       "@type": "@id"
     },
     "rituel": {
       "@id": "https://vocab.belgif.be/ns/person#ritual",
+      "@type": "@id"
+    },
+    "réFéRences": {
+      "@id": "http://purl.org/dc/terms/references",
       "@type": "@id"
     },
     "sexe": {
@@ -492,6 +554,14 @@
       "@id": "http://purl.org/dc/terms/subject",
       "@type": "@id"
     },
+    "transcription": {
+      "@id": "https://vocab.belgif.be/ns/person#Death.transcription",
+      "@type": "@id"
+    },
+    "transcriptionDe": {
+      "@id": "http://purl.org/dc/terms/references",
+      "@type": "@id"
+    },
     "tribunal": {
       "@id": "https://data.vlaanderen.be/ns/generiek/court",
       "@type": "@id"
@@ -500,10 +570,30 @@
       "@id": "http://purl.org/dc/terms/type",
       "@type": "@id"
     },
+    "typeDeDéClaration": {
+      "@id": "https://vocab.belgif.be/ns/person#declarationType",
+      "@type": "@id"
+    },
+    "typeDeFiliation": {
+      "@id": "https://vocab.belgif.be/ns/person#descentType",
+      "@type": "@id"
+    },
+    "typeDeSource": {
+      "@id": "https://vocab.belgif.be/ns/person#source",
+      "@type": "@id"
+    },
     "téLéPhone": {
       "@container": "@set",
       "@id": "https://schema.org/telephone",
       "@type": "http://www.w3.org/2000/01/rdf-schema#Literal"
+    },
+    "unitéAdministrativeL1": {
+      "@id": "http://www.w3.org/ns/locn#adminUnitL1",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+    },
+    "unitéAdministrativeL2": {
+      "@id": "http://www.w3.org/ns/locn#adminUnitL2",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
     },
     "valableAPartirDu": {
       "@id": "https://www.w3.org/2018/credentials#validFrom",
@@ -516,6 +606,10 @@
     "valideJusqu’Au": {
       "@id": "https://www.w3.org/2018/credentials#validUntil",
       "@type": "http://www.w3.org/2001/XMLSchema#dateTime"
+    },
+    "zoneD'Adresse": {
+      "@id": "http://www.w3.org/ns/locn#addressArea",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
     },
     "ÉVéNementDeVie": "http://purl.org/vocab/bio/0.1/event",
     "ÉVéNementDeVie.date": {

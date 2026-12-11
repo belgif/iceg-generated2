@@ -1,0 +1,18 @@
+{
+  "title": "Adresse.nomDeLaLocalisation",
+  "description": "Le nom du localisateur pourrait être le nom de la propriété ou du complexe, du bâtiment ou d’une partie du bâtiment, ou le nom d’une pièce à l’intérieur d’un bâtiment. Nom (s) approprié (s) appliqué (s) à l'entité du monde réel identifiée par le localisateur.",
+  "type": "object",
+  "properties": {
+    "@value": {
+      "type": "string"
+    },
+    "@language": {
+      "type": "string",
+      "pattern": "^nl$"
+    }
+  },
+  "required": [
+    "@value",
+    "@language"
+  ]
+}

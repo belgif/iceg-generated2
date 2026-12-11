@@ -551,6 +551,13 @@
               }
             },
             "links": {
+              "Birth.act": {
+                "operationId": "BirthGET",
+                "parameters": {
+                  "id": "$response.body#/Birth.act/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Act` op te halen."
+              },
               "Birth.source": {
                 "operationId": "BirthGET",
                 "parameters": {
@@ -564,6 +571,13 @@
                   "id": "$response.body#/Birth.date/@id"
                 },
                 "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Instant` op te halen."
+              },
+              "Birth.place": {
+                "operationId": "BirthGET",
+                "parameters": {
+                  "id": "$response.body#/Birth.place/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Location` op te halen."
               }
             }
           },
@@ -773,6 +787,13 @@
                   "id": "$response.body#/LifeEvent.date/@id"
                 },
                 "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Instant` op te halen."
+              },
+              "LifeEvent.place": {
+                "operationId": "LifeEventGET",
+                "parameters": {
+                  "id": "$response.body#/LifeEvent.place/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Location` op te halen."
               }
             }
           },
@@ -976,12 +997,54 @@
               }
             },
             "links": {
+              "Death.decision": {
+                "operationId": "DeathGET",
+                "parameters": {
+                  "id": "$response.body#/Death.decision/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `LegalDecisionDocument` op te halen."
+              },
+              "Death.act": {
+                "operationId": "DeathGET",
+                "parameters": {
+                  "id": "$response.body#/Death.act/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Act` op te halen."
+              },
+              "Death.sourceType": {
+                "operationId": "DeathGET",
+                "parameters": {
+                  "id": "$response.body#/Death.sourceType/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `SourceType` op te halen."
+              },
+              "Death.transcription": {
+                "operationId": "DeathGET",
+                "parameters": {
+                  "id": "$response.body#/Death.transcription/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Transcription` op te halen."
+              },
+              "Death.declarationType": {
+                "operationId": "DeathGET",
+                "parameters": {
+                  "id": "$response.body#/Death.declarationType/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `DeclarationType` op te halen."
+              },
               "Death.date": {
                 "operationId": "DeathGET",
                 "parameters": {
                   "id": "$response.body#/Death.date/@id"
                 },
                 "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Instant` op te halen."
+              },
+              "Death.place": {
+                "operationId": "DeathGET",
+                "parameters": {
+                  "id": "$response.body#/Death.place/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Location` op te halen."
               }
             }
           },
@@ -1594,6 +1657,13 @@
               }
             },
             "links": {
+              "HouseholdRelation.householdRelationType": {
+                "operationId": "HouseholdRelationGET",
+                "parameters": {
+                  "id": "$response.body#/HouseholdRelation.householdRelationType/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HouseholdRelationType` op te halen."
+              },
               "HouseholdRelation.fromPerson": {
                 "operationId": "HouseholdRelationGET",
                 "parameters": {
@@ -2633,6 +2703,13 @@
                   "id": "$response.body#/AlternativeName.type/@id"
                 },
                 "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `AlternativeNameType` op te halen."
+              },
+              "AlternativeName.birth": {
+                "operationId": "AlternativeNameGET",
+                "parameters": {
+                  "id": "$response.body#/AlternativeName.birth/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Birth` op te halen."
               },
               "AlternativeName.nationality": {
                 "operationId": "AlternativeNameGET",
@@ -4269,6 +4346,15 @@
                   "$ref": "#/components/schemas/MainResidenceAddress"
                 }
               }
+            },
+            "links": {
+              "MainResidenceAddress.residenceAddress": {
+                "operationId": "MainResidenceAddressGET",
+                "parameters": {
+                  "id": "$response.body#/MainResidenceAddress.residenceAddress/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Address` op te halen."
+              }
             }
           },
           "400": {
@@ -4468,6 +4554,15 @@
                 "schema": {
                   "$ref": "#/components/schemas/Domiciliation"
                 }
+              }
+            },
+            "links": {
+              "Domiciliation.residenceAddress": {
+                "operationId": "DomiciliationGET",
+                "parameters": {
+                  "id": "$response.body#/Domiciliation.residenceAddress/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Address` op te halen."
               }
             }
           },
@@ -4669,6 +4764,15 @@
                   "$ref": "#/components/schemas/ForeignAddress"
                 }
               }
+            },
+            "links": {
+              "ForeignAddress.residenceAddress": {
+                "operationId": "ForeignAddressGET",
+                "parameters": {
+                  "id": "$response.body#/ForeignAddress.residenceAddress/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Address` op te halen."
+              }
             }
           },
           "400": {
@@ -4869,6 +4973,15 @@
                 "schema": {
                   "$ref": "#/components/schemas/ReferenceAddress"
                 }
+              }
+            },
+            "links": {
+              "ReferenceAddress.residenceAddress": {
+                "operationId": "ReferenceAddressGET",
+                "parameters": {
+                  "id": "$response.body#/ReferenceAddress.residenceAddress/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Address` op te halen."
               }
             }
           },
@@ -5078,6 +5191,13 @@
                   "id": "$response.body#/TemporaryAbscenceAddress.reason/@id"
                 },
                 "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `TemporaryAbscenceReason` op te halen."
+              },
+              "TemporaryAbscenceAddress.residenceAddress": {
+                "operationId": "TemporaryAbscenceAddressGET",
+                "parameters": {
+                  "id": "$response.body#/TemporaryAbscenceAddress.residenceAddress/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Address` op te halen."
               }
             }
           },
@@ -5889,12 +6009,26 @@
               }
             },
             "links": {
+              "HouseholdSite.householdAddress": {
+                "operationId": "HouseholdSiteGET",
+                "parameters": {
+                  "id": "$response.body#/HouseholdSite.householdAddress/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Address` op te halen."
+              },
               "HouseholdSite.identifier": {
                 "operationId": "HouseholdSiteGET",
                 "parameters": {
                   "id": "$response.body#/HouseholdSite.identifier/@id"
                 },
                 "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identifier` op te halen."
+              },
+              "HouseholdSite.siteAddress": {
+                "operationId": "HouseholdSiteGET",
+                "parameters": {
+                  "id": "$response.body#/HouseholdSite.siteAddress/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Address` op te halen."
               },
               "HouseholdSite.siteOf": {
                 "operationId": "HouseholdSiteGET",
@@ -6111,6 +6245,13 @@
                   "id": "$response.body#/Site.identifier/@id"
                 },
                 "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identifier` op te halen."
+              },
+              "Site.siteAddress": {
+                "operationId": "SiteGET",
+                "parameters": {
+                  "id": "$response.body#/Site.siteAddress/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Address` op te halen."
               },
               "Site.siteOf": {
                 "operationId": "SiteGET",
@@ -6937,6 +7078,13 @@
               }
             },
             "links": {
+              "Marriage.place": {
+                "operationId": "MarriageGET",
+                "parameters": {
+                  "id": "$response.body#/Marriage.place/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Location` op te halen."
+              },
               "Marriage.fromPerson": {
                 "operationId": "MarriageGET",
                 "parameters": {
@@ -8927,6 +9075,15 @@
                   "$ref": "#/components/schemas/LegalStayAddress"
                 }
               }
+            },
+            "links": {
+              "LegalStayAddress.residenceAddress": {
+                "operationId": "LegalStayAddressGET",
+                "parameters": {
+                  "id": "$response.body#/LegalStayAddress.residenceAddress/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Address` op te halen."
+              }
             }
           },
           "400": {
@@ -10630,6 +10787,29 @@
                   "$ref": "#/components/schemas/Act"
                 }
               }
+            },
+            "links": {
+              "Act.register": {
+                "operationId": "ActGET",
+                "parameters": {
+                  "id": "$response.body#/Act.register/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Register` op te halen."
+              },
+              "Act.subject": {
+                "operationId": "ActGET",
+                "parameters": {
+                  "id": "$response.body#/Act.subject/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Resource` op te halen."
+              },
+              "Act.identifier": {
+                "operationId": "ActGET",
+                "parameters": {
+                  "id": "$response.body#/Act.identifier/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identifier` op te halen."
+              }
             }
           },
           "400": {
@@ -10829,6 +11009,22 @@
                 "schema": {
                   "$ref": "#/components/schemas/Document"
                 }
+              }
+            },
+            "links": {
+              "Document.subject": {
+                "operationId": "DocumentGET",
+                "parameters": {
+                  "id": "$response.body#/Document.subject/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Resource` op te halen."
+              },
+              "Document.identifier": {
+                "operationId": "DocumentGET",
+                "parameters": {
+                  "id": "$response.body#/Document.identifier/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identifier` op te halen."
               }
             }
           },
@@ -11033,12 +11229,33 @@
               }
             },
             "links": {
+              "LegalDecisionDocument.place": {
+                "operationId": "LegalDecisionDocumentGET",
+                "parameters": {
+                  "id": "$response.body#/LegalDecisionDocument.place/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Location` op te halen."
+              },
               "LegalDecisionDocument.court": {
                 "operationId": "LegalDecisionDocumentGET",
                 "parameters": {
                   "id": "$response.body#/LegalDecisionDocument.court/@id"
                 },
                 "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Court` op te halen."
+              },
+              "LegalDecisionDocument.subject": {
+                "operationId": "LegalDecisionDocumentGET",
+                "parameters": {
+                  "id": "$response.body#/LegalDecisionDocument.subject/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Resource` op te halen."
+              },
+              "LegalDecisionDocument.identifier": {
+                "operationId": "LegalDecisionDocumentGET",
+                "parameters": {
+                  "id": "$response.body#/LegalDecisionDocument.identifier/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identifier` op te halen."
               }
             }
           },
@@ -11449,6 +11666,22 @@
                 "schema": {
                   "$ref": "#/components/schemas/Transcription"
                 }
+              }
+            },
+            "links": {
+              "Transcription.transcriptionOf": {
+                "operationId": "TranscriptionGET",
+                "parameters": {
+                  "id": "$response.body#/Transcription.transcriptionOf/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Document` op te halen."
+              },
+              "Transcription.place": {
+                "operationId": "TranscriptionGET",
+                "parameters": {
+                  "id": "$response.body#/Transcription.place/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Location` op te halen."
               }
             }
           },
@@ -12281,6 +12514,13 @@
               }
             },
             "links": {
+              "Cohabitation.place": {
+                "operationId": "CohabitationGET",
+                "parameters": {
+                  "id": "$response.body#/Cohabitation.place/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Location` op te halen."
+              },
               "Cohabitation.fromPerson": {
                 "operationId": "CohabitationGET",
                 "parameters": {
@@ -14670,6 +14910,11 @@
         "description": "The full name of the person, usually the combination of given names and family name.",
         "type": "string"
       },
+      "Person.familyName": {
+        "title": "Person.familyName",
+        "description": "A family name is usually shared by members of a family. A family name is usually shared by members of a family.",
+        "type": "string"
+      },
       "Person": {
         "title": "Person",
         "type": "object",
@@ -14711,6 +14956,14 @@
           },
           "fullName": {
             "$ref": "#/components/schemas/Person.fullName"
+          },
+          "familyName": {
+            "type": "array",
+            "description": "A family name is usually shared by members of a family. A family name is usually shared by members of a family. Lijst van String items.",
+            "items": {
+              "$ref": "#/components/schemas/Person.familyName"
+            },
+            "minItems": 1
           },
           "identifier": {
             "type": "array",
@@ -14859,11 +15112,17 @@
             "pattern": "^Birth$",
             "default": "Birth"
           },
+          "act": {
+            "$ref": "#/components/schemas/Act"
+          },
           "source": {
             "$ref": "#/components/schemas/SourceType"
           },
           "date": {
             "$ref": "#/components/schemas/Instant"
+          },
+          "place": {
+            "$ref": "#/components/schemas/Location"
           }
         },
         "required": [
@@ -14887,6 +15146,9 @@
           },
           "date": {
             "$ref": "#/components/schemas/Instant"
+          },
+          "place": {
+            "$ref": "#/components/schemas/Location"
           }
         },
         "required": [
@@ -14908,8 +15170,26 @@
             "pattern": "^Death$",
             "default": "Death"
           },
+          "decision": {
+            "$ref": "#/components/schemas/LegalDecisionDocument"
+          },
+          "act": {
+            "$ref": "#/components/schemas/Act"
+          },
+          "sourceType": {
+            "$ref": "#/components/schemas/SourceType"
+          },
+          "transcription": {
+            "$ref": "#/components/schemas/Transcription"
+          },
+          "declarationType": {
+            "$ref": "#/components/schemas/DeclarationType"
+          },
           "date": {
             "$ref": "#/components/schemas/Instant"
+          },
+          "place": {
+            "$ref": "#/components/schemas/Location"
           }
         },
         "required": [
@@ -14968,6 +15248,9 @@
             "description": "Object type (klasse HouseholdRelation)",
             "pattern": "^HouseholdRelation$",
             "default": "HouseholdRelation"
+          },
+          "householdRelationType": {
+            "$ref": "#/components/schemas/HouseholdRelationType"
           },
           "fromPerson": {
             "oneOf": [
@@ -15065,6 +15348,9 @@
           "type": {
             "$ref": "#/components/schemas/AlternativeNameType"
           },
+          "birth": {
+            "$ref": "#/components/schemas/Birth"
+          },
           "nationality": {
             "$ref": "#/components/schemas/Nationality"
           }
@@ -15078,6 +15364,11 @@
       "Name.givenNames": {
         "title": "Name.givenNames",
         "description": "Given names of the person (given names also known as firstnames).",
+        "type": "string"
+      },
+      "Name.familyName": {
+        "title": "Name.familyName",
+        "description": "Part of a person's full name inherited from previous generations. A family name is usually shared by members of a family.",
         "type": "string"
       },
       "Name": {
@@ -15100,6 +15391,14 @@
             "description": "Given names of the person (given names also known as firstnames). Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Name.givenNames"
+            },
+            "minItems": 1
+          },
+          "familyName": {
+            "type": "array",
+            "description": "Part of a person's full name inherited from previous generations. A family name is usually shared by members of a family. Lijst van String items.",
+            "items": {
+              "$ref": "#/components/schemas/Name.familyName"
             },
             "minItems": 1
           }
@@ -15174,6 +15473,9 @@
             "description": "Object type (klasse MainResidenceAddress)",
             "pattern": "^MainResidenceAddress$",
             "default": "MainResidenceAddress"
+          },
+          "residenceAddress": {
+            "$ref": "#/components/schemas/Address"
           }
         },
         "required": [
@@ -15194,6 +15496,9 @@
             "description": "Object type (klasse Domiciliation)",
             "pattern": "^Domiciliation$",
             "default": "Domiciliation"
+          },
+          "residenceAddress": {
+            "$ref": "#/components/schemas/Address"
           }
         },
         "required": [
@@ -15214,6 +15519,9 @@
             "description": "Object type (klasse ForeignAddress)",
             "pattern": "^ForeignAddress$",
             "default": "ForeignAddress"
+          },
+          "residenceAddress": {
+            "$ref": "#/components/schemas/Address"
           }
         },
         "required": [
@@ -15243,6 +15551,9 @@
           },
           "endDate": {
             "$ref": "#/components/schemas/ReferenceAddress.endDate"
+          },
+          "residenceAddress": {
+            "$ref": "#/components/schemas/Address"
           }
         },
         "required": [
@@ -15267,6 +15578,9 @@
           },
           "reason": {
             "$ref": "#/components/schemas/TemporaryAbscenceReason"
+          },
+          "residenceAddress": {
+            "$ref": "#/components/schemas/Address"
           }
         },
         "required": [
@@ -15330,11 +15644,17 @@
             "pattern": "^HouseholdSite$",
             "default": "HouseholdSite"
           },
+          "householdAddress": {
+            "$ref": "#/components/schemas/Address"
+          },
           "preferredName": {
             "$ref": "#/components/schemas/HouseholdSite.preferredName"
           },
           "identifier": {
             "$ref": "#/components/schemas/Identifier"
+          },
+          "siteAddress": {
+            "$ref": "#/components/schemas/Address"
           },
           "siteOf": {
             "type": "array",
@@ -15402,6 +15722,9 @@
           },
           "identifier": {
             "$ref": "#/components/schemas/Identifier"
+          },
+          "siteAddress": {
+            "$ref": "#/components/schemas/Address"
           },
           "siteOf": {
             "type": "array",
@@ -15481,6 +15804,9 @@
             "description": "Object type (klasse Marriage)",
             "pattern": "^Marriage$",
             "default": "Marriage"
+          },
+          "place": {
+            "$ref": "#/components/schemas/Location"
           },
           "fromPerson": {
             "oneOf": [
@@ -15806,6 +16132,9 @@
             "description": "Object type (klasse LegalStayAddress)",
             "pattern": "^LegalStayAddress$",
             "default": "LegalStayAddress"
+          },
+          "residenceAddress": {
+            "$ref": "#/components/schemas/Address"
           }
         },
         "required": [
@@ -16037,8 +16366,19 @@
           "date": {
             "$ref": "#/components/schemas/Act.date"
           },
+          "register": {
+            "$ref": "#/components/schemas/Register"
+          },
           "description": {
             "$ref": "#/components/schemas/Act.description"
+          },
+          "identifier": {
+            "type": "array",
+            "description": "Identifier of the document. Lijst van Identifier items.",
+            "items": {
+              "$ref": "#/components/schemas/Identifier"
+            },
+            "minItems": 1
           }
         },
         "required": [
@@ -16080,6 +16420,14 @@
           },
           "description": {
             "$ref": "#/components/schemas/Document.description"
+          },
+          "identifier": {
+            "type": "array",
+            "description": "Identifier of the document. Lijst van Identifier items.",
+            "items": {
+              "$ref": "#/components/schemas/Identifier"
+            },
+            "minItems": 1
           }
         },
         "required": [
@@ -16128,11 +16476,22 @@
           "date": {
             "$ref": "#/components/schemas/LegalDecisionDocument.date"
           },
+          "place": {
+            "$ref": "#/components/schemas/Location"
+          },
           "court": {
             "$ref": "#/components/schemas/Court"
           },
           "description": {
             "$ref": "#/components/schemas/LegalDecisionDocument.description"
+          },
+          "identifier": {
+            "type": "array",
+            "description": "Identifier of the document. Lijst van Identifier items.",
+            "items": {
+              "$ref": "#/components/schemas/Identifier"
+            },
+            "minItems": 1
           }
         },
         "required": [
@@ -16194,6 +16553,30 @@
           },
           "date": {
             "$ref": "#/components/schemas/Transcription.date"
+          },
+          "transcriptionOf": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Document"
+              },
+              {
+                "$ref": "#/components/schemas/Act"
+              },
+              {
+                "$ref": "#/components/schemas/LegalDecisionDocument"
+              }
+            ],
+            "discriminator": {
+              "propertyName": "@type",
+              "mapping": {
+                "Document": "#/components/schemas/Document",
+                "Act": "#/components/schemas/Act",
+                "LegalDecisionDocument": "#/components/schemas/LegalDecisionDocument"
+              }
+            }
+          },
+          "place": {
+            "$ref": "#/components/schemas/Location"
           }
         },
         "required": [
@@ -16291,6 +16674,9 @@
             "pattern": "^Cohabitation$",
             "default": "Cohabitation"
           },
+          "place": {
+            "$ref": "#/components/schemas/Location"
+          },
           "fromPerson": {
             "oneOf": [
               {
@@ -16350,6 +16736,11 @@
       "RegisteredPerson.fullName": {
         "title": "RegisteredPerson.fullName",
         "description": "The full name of the person, usually the combination of given names and family name.",
+        "type": "string"
+      },
+      "RegisteredPerson.familyName": {
+        "title": "RegisteredPerson.familyName",
+        "description": "A family name is usually shared by members of a family. A family name is usually shared by members of a family.",
         "type": "string"
       },
       "RegisteredPerson": {
@@ -16427,6 +16818,14 @@
           },
           "fullName": {
             "$ref": "#/components/schemas/RegisteredPerson.fullName"
+          },
+          "familyName": {
+            "type": "array",
+            "description": "A family name is usually shared by members of a family. A family name is usually shared by members of a family. Lijst van String items.",
+            "items": {
+              "$ref": "#/components/schemas/RegisteredPerson.familyName"
+            },
+            "minItems": 1
           },
           "identifier": {
             "type": "array",
@@ -16944,10 +17343,234 @@
               "$ref": "#/components/schemas/ContactPoint.website"
             },
             "minItems": 1
+          },
+          "address": {
+            "type": "array",
+            "description": "Address that one can write to or visit. Lijst van Address items.",
+            "items": {
+              "$ref": "#/components/schemas/Address"
+            },
+            "minItems": 1
           }
         },
         "required": [
           "@type"
+        ]
+      },
+      "Address.adminUnitL1": {
+        "title": "Address.adminUnitL1",
+        "description": "The uppermost administrative unit for the address, almost always a country.",
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@language": {
+            "type": "string",
+            "pattern": "^nl$"
+          }
+        },
+        "required": [
+          "@value",
+          "@language"
+        ]
+      },
+      "Address.adminUnitL2": {
+        "title": "Address.adminUnitL2",
+        "description": "The region of the address, usually a county, state or other such area that typically encompasses several localities.",
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@language": {
+            "type": "string",
+            "pattern": "^nl$"
+          }
+        },
+        "required": [
+          "@value",
+          "@language"
+        ]
+      },
+      "Address.boxNumber": {
+        "title": "Address.boxNumber",
+        "description": "An officially assigned alphanumeric code that is added to the house number to distinguish multiple building units, mooring places, stands or parcels that have the same house number.",
+        "type": "string"
+      },
+      "Address.municipalityName": {
+        "title": "Address.municipalityName",
+        "description": "Name of the municipality.",
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@language": {
+            "type": "string",
+            "pattern": "^nl$"
+          }
+        },
+        "required": [
+          "@value",
+          "@language"
+        ]
+      },
+      "Address.locatorName": {
+        "title": "Address.locatorName",
+        "description": "Proper noun(s) applied to the real world entity identified by the locator. The locator name could be the name of the property or complex, of the building or part of the building, or it could be the name of a room inside a building.",
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@language": {
+            "type": "string",
+            "pattern": "^nl$"
+          }
+        },
+        "required": [
+          "@value",
+          "@language"
+        ]
+      },
+      "Address.houseNumber": {
+        "title": "Address.houseNumber",
+        "description": "A number or a sequence of characters that uniquely identifies the locator within the relevant scope(s). The full identification of the locator could include one or more locator designators.",
+        "type": "string"
+      },
+      "Address.postCode": {
+        "title": "Address.postCode",
+        "description": "The postcode (a.k.a. postal code, zip code etc.) Post codes are common elements in many countries' postal address systems. Code granted by the provider of the universal postal service for the identification of a grouping of addresses in a geographical area for postal purposes.",
+        "type": "string"
+      },
+      "Address.postName": {
+        "title": "Address.postName",
+        "description": "The key postal division of the address, usually the city.",
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@language": {
+            "type": "string",
+            "pattern": "^nl$"
+          }
+        },
+        "required": [
+          "@value",
+          "@language"
+        ]
+      },
+      "Address.addressArea": {
+        "title": "Address.addressArea",
+        "description": "The name or names of a geographic area or locality that groups a number of addressable objects for addressing purposes, without being an administrative unit. This would typically be part of a city, a neighbourhood or village.",
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@language": {
+            "type": "string",
+            "pattern": "^nl$"
+          }
+        },
+        "required": [
+          "@value",
+          "@language"
+        ]
+      },
+      "Address.streetname": {
+        "title": "Address.streetname",
+        "description": "An address component that represents the name of a passage or way through from one location to another. A thoroughfare is not necessarily a road, it might be a waterway or some other feature.",
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@language": {
+            "type": "string",
+            "pattern": "^nl$"
+          }
+        },
+        "required": [
+          "@value",
+          "@language"
+        ]
+      },
+      "Address.fullAddress": {
+        "title": "Address.fullAddress",
+        "description": "The complete address in one string, whether or not formatted. Avoids errors due to the splitting of the address in its parts.",
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@language": {
+            "type": "string",
+            "pattern": "^nl$"
+          }
+        },
+        "required": [
+          "@value",
+          "@language"
+        ]
+      },
+      "Address": {
+        "title": "Address",
+        "type": "object",
+        "description": "A human-readable representation containing only the basic address details, intended for use when an address is an attribute of another object.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Address)",
+            "pattern": "^Address$",
+            "default": "Address"
+          },
+          "adminUnitL1": {
+            "$ref": "#/components/schemas/Address.adminUnitL1"
+          },
+          "adminUnitL2": {
+            "$ref": "#/components/schemas/Address.adminUnitL2"
+          },
+          "boxNumber": {
+            "$ref": "#/components/schemas/Address.boxNumber"
+          },
+          "municipalityName": {
+            "$ref": "#/components/schemas/Address.municipalityName"
+          },
+          "locatorName": {
+            "$ref": "#/components/schemas/Address.locatorName"
+          },
+          "houseNumber": {
+            "$ref": "#/components/schemas/Address.houseNumber"
+          },
+          "postCode": {
+            "$ref": "#/components/schemas/Address.postCode"
+          },
+          "postName": {
+            "$ref": "#/components/schemas/Address.postName"
+          },
+          "addressArea": {
+            "$ref": "#/components/schemas/Address.addressArea"
+          },
+          "streetname": {
+            "$ref": "#/components/schemas/Address.streetname"
+          },
+          "fullAddress": {
+            "$ref": "#/components/schemas/Address.fullAddress"
+          },
+          "references": {
+            "$ref": "#/components/schemas/BelgianAddress"
+          }
+        },
+        "required": [
+          "@type",
+          "locatorName"
         ]
       },
       "Identifier.identifier": {

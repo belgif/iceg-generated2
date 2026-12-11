@@ -13,6 +13,9 @@
       "pattern": "^Marriage$",
       "default": "Marriage"
     },
+    "place": {
+      "$ref": "#/components/schemas/Location"
+    },
     "fromPerson": {
       "oneOf": [
         {

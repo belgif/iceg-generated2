@@ -1,0 +1,7 @@
+{
+  "operationId": "HouseholdRelationGET",
+  "parameters": {
+    "id": "$response.body#/HouseholdRelation.householdRelationType/@id"
+  },
+  "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HouseholdRelationType` op te halen."
+}

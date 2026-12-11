@@ -1,0 +1,5 @@
+{
+  "title": "Adresse.numéRoDeBoite",
+  "description": "Code alphanumérique, attribué officiellement, qui s’ajoute au numéro de la maison pour distinguer plusieurs unités de bâtiment, postes d’amarrage, emplacements ou parcelles  qui portent le même numéro de la maison.",
+  "type": "string"
+}

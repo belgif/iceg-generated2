@@ -13,11 +13,17 @@
       "pattern": "^MéNageEmplacement$",
       "default": "MéNageEmplacement"
     },
+    "adresseFamiliale": {
+      "$ref": "#/components/schemas/Adresse"
+    },
     "nomPriviléGié": {
       "$ref": "#/components/schemas/MéNageEmplacement.nomPriviléGié"
     },
     "identificateur": {
       "$ref": "#/components/schemas/Identificateur"
+    },
+    "siteAddress": {
+      "$ref": "#/components/schemas/Adresse"
     },
     "siteDe": {
       "type": "array",

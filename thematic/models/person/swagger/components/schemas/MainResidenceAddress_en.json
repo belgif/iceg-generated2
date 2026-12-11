@@ -12,6 +12,9 @@
       "description": "Object type (klasse MainResidenceAddress)",
       "pattern": "^MainResidenceAddress$",
       "default": "MainResidenceAddress"
+    },
+    "residenceAddress": {
+      "$ref": "#/components/schemas/Address"
     }
   },
   "required": [

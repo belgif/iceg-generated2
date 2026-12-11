@@ -1,0 +1,5 @@
+{
+  "title": "Address.postCode",
+  "description": "The postcode (a.k.a. postal code, zip code etc.) Post codes are common elements in many countries' postal address systems. Code granted by the provider of the universal postal service for the identification of a grouping of addresses in a geographical area for postal purposes.",
+  "type": "string"
+}

@@ -1,0 +1,5 @@
+{
+  "title": "Name.familyName",
+  "description": "Part of a person's full name inherited from previous generations. A family name is usually shared by members of a family.",
+  "type": "string"
+}

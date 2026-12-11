@@ -16,8 +16,19 @@
     "date": {
       "$ref": "#/components/schemas/Acte.date"
     },
+    "registre": {
+      "$ref": "#/components/schemas/Registre"
+    },
     "description": {
       "$ref": "#/components/schemas/Acte.description"
+    },
+    "identifiant": {
+      "type": "array",
+      "description": "Identifiant du document. Lijst van Identificateur items.",
+      "items": {
+        "$ref": "#/components/schemas/Identificateur"
+      },
+      "minItems": 1
     }
   },
   "required": [

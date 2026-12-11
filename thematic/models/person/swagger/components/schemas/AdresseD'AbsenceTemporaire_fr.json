@@ -15,6 +15,9 @@
     },
     "raison": {
       "$ref": "#/components/schemas/TemporaryAbscenceReason"
+    },
+    "adresseRéSidentielle": {
+      "$ref": "#/components/schemas/Adresse"
     }
   },
   "required": [

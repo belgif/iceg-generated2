@@ -2591,7 +2591,11 @@
         },
         {
           "@language": "en",
-          "@value": "A family name is usually shared by members of a family."
+          "@value": "Part of a person's full name inherited from previous generations."
+        },
+        {
+          "@language": "fr",
+          "@value": "Partie du nom complet de la personne héritée des générations précédentes."
         },
         {
           "@language": "nl",
@@ -2606,16 +2610,24 @@
         {
           "@language": "nl",
           "@value": "familienaam"
+        },
+        {
+          "@language": "en",
+          "@value": "familyName"
+        },
+        {
+          "@language": "nl",
+          "@value": "familienaam"
         }
       ],
       "vocUsageNote": [
         {
-          "@language": "en",
-          "@value": "A family name is usually shared by members of a family."
-        },
-        {
           "@language": "nl",
           "@value": "Een familienaam wordt meestal gedeeld door leden van een gezin."
+        },
+        {
+          "@language": "en",
+          "@value": "A family name is usually shared by members of a family."
         },
         {
           "@language": "fr",
@@ -2658,6 +2670,10 @@
           "@value": "Gedeelte van de volledige naam van de Persoon ontvangen van de vorige generatie."
         },
         {
+          "@language": "fr",
+          "@value": "Partie du nom complet de la personne héritée des générations précédentes."
+        },
+        {
           "@language": "en",
           "@value": "A family name is usually shared by members of a family."
         },
@@ -2674,16 +2690,24 @@
         {
           "@language": "nl",
           "@value": "familienaam"
+        },
+        {
+          "@language": "en",
+          "@value": "familyName"
+        },
+        {
+          "@language": "nl",
+          "@value": "familienaam"
         }
       ],
       "vocUsageNote": [
         {
-          "@language": "en",
-          "@value": "A family name is usually shared by members of a family."
-        },
-        {
           "@language": "nl",
           "@value": "Een familienaam wordt meestal gedeeld door leden van een gezin."
+        },
+        {
+          "@language": "en",
+          "@value": "A family name is usually shared by members of a family."
         },
         {
           "@language": "fr",
@@ -3399,6 +3423,14 @@
         {
           "@language": "fr",
           "@value": "lieu"
+        },
+        {
+          "@language": "en",
+          "@value": "place"
+        },
+        {
+          "@language": "nl",
+          "@value": "plaats"
         }
       ],
       "assignedURI": "http://purl.org/vocab/bio/0.1/place",
@@ -3579,15 +3611,51 @@
         {
           "@language": "nl",
           "@value": "Verwijst naar de geboortegebeurtenis van de Persoon."
+        },
+        {
+          "@language": "en",
+          "@value": "Refers to the person's birth event."
+        },
+        {
+          "@language": "fr",
+          "@value": "Fait référence à l'événement de naissance de la personne."
+        },
+        {
+          "@language": "nl",
+          "@value": "Verwijst naar de geboortegebeurtenis van de Persoon."
         }
       ],
       "vocLabel": [
         {
           "@language": "nl",
           "@value": "geboorte"
+        },
+        {
+          "@language": "en",
+          "@value": "birth"
+        },
+        {
+          "@language": "fr",
+          "@value": "naissance"
+        },
+        {
+          "@language": "nl",
+          "@value": "geboorte"
         }
       ],
       "vocUsageNote": [
+        {
+          "@language": "nl",
+          "@value": "Bevat vaak de geboortegevens van de Persoon."
+        },
+        {
+          "@language": "fr",
+          "@value": "Contient souvent les données relatives à la naissance de la personne."
+        },
+        {
+          "@language": "en",
+          "@value": "Often contains the person's birth details."
+        },
         {
           "@language": "nl",
           "@value": "Bevat vaak de geboortegevens van de Persoon."
@@ -4590,9 +4658,33 @@
         {
           "@language": "nl",
           "@value": "Verwijzing naar de Uitsprak van een rechtbank mbt het Overlijden."
+        },
+        {
+          "@language": "en",
+          "@value": "Reference to the judicial decision concerning a person's death."
+        },
+        {
+          "@language": "fr",
+          "@value": "Référence à la décision judiciaire relative au décès d'une personne."
+        },
+        {
+          "@language": "nl",
+          "@value": "Verwijzing naar de Uitsprak van een rechtbank mbt het Overlijden."
         }
       ],
       "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "uitspraak"
+        },
+        {
+          "@language": "en",
+          "@value": "decision"
+        },
+        {
+          "@language": "fr",
+          "@value": "décision"
+        },
         {
           "@language": "nl",
           "@value": "uitspraak"
@@ -4602,7 +4694,7 @@
     {
       "@id": "urn:oslo-toolchain:aec95615e5c66175b409c6cd4d14153fb341088741752147c7f40496b8ccd540",
       "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
-      "assignedURI": "https://vocab.belgif.be/ns/person#Overlijden.akte",
+      "assignedURI": "https://vocab.belgif.be/ns/person#Death.act",
       "diagramLabel": [
         {
           "@value": "act"
@@ -4628,9 +4720,33 @@
         {
           "@language": "nl",
           "@value": "Verwijzing naar de overlijdensakte."
+        },
+        {
+          "@language": "fr",
+          "@value": "Référence à l'acte de décès."
+        },
+        {
+          "@language": "en",
+          "@value": "Reference to the death certificate."
+        },
+        {
+          "@language": "nl",
+          "@value": "Verwijzing naar de overlijdensakte."
         }
       ],
       "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "akte"
+        },
+        {
+          "@language": "en",
+          "@value": "act"
+        },
+        {
+          "@language": "fr",
+          "@value": "acte"
+        },
         {
           "@language": "nl",
           "@value": "akte"
@@ -4666,9 +4782,33 @@
         {
           "@language": "nl",
           "@value": "Type bron van de overlijdensgegevens."
+        },
+        {
+          "@language": "en",
+          "@value": "Nature of the source of the death data."
+        },
+        {
+          "@language": "fr",
+          "@value": "Nature de la source des données relatives au décès."
+        },
+        {
+          "@language": "nl",
+          "@value": "Type bron van de overlijdensgegevens."
         }
       ],
       "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "brontype"
+        },
+        {
+          "@language": "fr",
+          "@value": "typeDeSource"
+        },
+        {
+          "@language": "en",
+          "@value": "sourceType"
+        },
         {
           "@language": "nl",
           "@value": "brontype"
@@ -6009,7 +6149,7 @@
     {
       "@id": "urn:oslo-toolchain:53057f0761bdcb06e91aaa5aa9d7ec3c9c69e3d51f7a12a7a2be5a6565a571d9",
       "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
-      "assignedURI": "https://vocab.belgif.be/ns/person#Overlijden.overschrijving",
+      "assignedURI": "https://vocab.belgif.be/ns/person#Death.transcription",
       "diagramLabel": [
         {
           "@value": "transcription"
@@ -6035,9 +6175,25 @@
         {
           "@language": "nl",
           "@value": "Verwijzing naar de Overschrijving van een JuridischeBeslissing die betrekking heeft op het Overlijden in het register van de burgerlijke stand."
+        },
+        {
+          "@language": "fr",
+          "@value": "Référence à la transcription dans le registre de l'état civil d'une décision judiciaire relative au décès d'une personne."
         }
       ],
       "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "overschrijving"
+        },
+        {
+          "@language": "en",
+          "@value": "transcription"
+        },
+        {
+          "@language": "fr",
+          "@value": "transcription"
+        },
         {
           "@language": "nl",
           "@value": "overschrijving"
@@ -6135,15 +6291,51 @@
         {
           "@language": "nl",
           "@value": "Soort Uitspraak."
+        },
+        {
+          "@language": "fr",
+          "@value": "Nature de la déclaration."
+        },
+        {
+          "@language": "en",
+          "@value": "Nature of the declaration."
+        },
+        {
+          "@language": "nl",
+          "@value": "Soort Uitspraak."
         }
       ],
       "vocLabel": [
         {
           "@language": "nl",
           "@value": "uitspraaktype"
+        },
+        {
+          "@language": "en",
+          "@value": "declarationType"
+        },
+        {
+          "@language": "fr",
+          "@value": "typeDeDéclaration"
+        },
+        {
+          "@language": "nl",
+          "@value": "uitspraaktype"
         }
       ],
       "vocUsageNote": [
+        {
+          "@language": "nl",
+          "@value": "In deze context of het een Uitspraak betreft die de Persoon overleden verklaart OF een eerdere Uitspraak in die zin ongedaan maakt."
+        },
+        {
+          "@language": "en",
+          "@value": "Indicates whether the declaration concerns the person's death or the annulment of a previous declaration to that effect."
+        },
+        {
+          "@language": "fr",
+          "@value": "Indique si la déclaration concerne le décès de la personne ou l'annulation d'une déclaration antérieure en ce sens."
+        },
         {
           "@language": "nl",
           "@value": "In deze context of het een Uitspraak betreft die de Persoon overleden verklaart OF een eerdere Uitspraak in die zin ongedaan maakt."
@@ -6485,9 +6677,29 @@
         {
           "@language": "nl",
           "@value": "Aard van de relatie."
+        },
+        {
+          "@language": "fr",
+          "@value": "Nature de la relation au sein du ménage."
+        },
+        {
+          "@language": "en",
+          "@value": "Nature of the household relationship."
+        },
+        {
+          "@language": "nl",
+          "@value": "Aard van de relatie."
         }
       ],
       "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "gezinsrelatietype"
+        },
+        {
+          "@language": "en",
+          "@value": "householdRelationType"
+        },
         {
           "@language": "nl",
           "@value": "gezinsrelatietype"
@@ -6497,9 +6709,21 @@
         {
           "@language": "nl",
           "@value": "Wordt typisch bepaald ten opzichte van het gezinshoofd. Bijvoorbeeld als de vader gezinshoofd en een gezinslid is zoon, dan zou als de grootvader gezinshoofd zou zijn datzelfde gezinslid kleinzoon."
+        },
+        {
+          "@language": "fr",
+          "@value": "Généralement déterminé par rapport à la personne de référence du ménage. Par exemple, si le père est le chef de ménage et qu'un membre du ménage est son fils, ce même membre serait le petit-fils si le grand-père était le chef de ménage."
+        },
+        {
+          "@language": "en",
+          "@value": "Typically determined in relation to the head of household. For example, if the father is the head of household and a household member is his son, that same household member would be the grandson if the grandfather were the head of household."
+        },
+        {
+          "@language": "nl",
+          "@value": "Wordt typisch bepaald ten opzichte van het gezinshoofd. Bijvoorbeeld als de vader gezinshoofd en een gezinslid is zoon, dan zou als de grootvader gezinshoofd zou zijn datzelfde gezinslid kleinzoon."
         }
       ],
-      "assignedURI": "https://data.vlaanderen.be/ns/persoon#gezinsrelatietype",
+      "assignedURI": "https://vocab.belgif.be/ns/person#householdRelationType",
       "codelist": "http://vocab.belgif.be/auth/householdrelationtype",
       "diagramLabel": [
         {
@@ -6520,7 +6744,7 @@
       "range": {
         "@id": "urn:oslo-toolchain:716a00575a392f5f4b92e9d43ecfd41a8ce69e7f95727e047612e67444188dc9"
       },
-      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
@@ -6748,7 +6972,7 @@
     {
       "@id": "urn:oslo-toolchain:9e5451459a6b35c8f5ce14549c7b1b332cdf728fbcb6e1e211a237600fd8eda3",
       "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
-      "assignedURI": "https://vocab.belgif.be/ns/person#Overlijden.akte",
+      "assignedURI": "https://vocab.belgif.be/ns/person#Birth.act",
       "diagramLabel": [
         {
           "@value": "act"
@@ -6773,10 +6997,34 @@
       "vocDefinition": [
         {
           "@language": "nl",
-          "@value": "Verwijzing naar de overlijdensakte."
+          "@value": "Verwijzing naar de geboorte-akte."
+        },
+        {
+          "@language": "en",
+          "@value": "Reference to the birth certificate."
+        },
+        {
+          "@language": "fr",
+          "@value": "Référence à l'acte de naissance."
+        },
+        {
+          "@language": "nl",
+          "@value": "Verwijzing naar de geboorte-akte."
         }
       ],
       "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "akte"
+        },
+        {
+          "@language": "en",
+          "@value": "act"
+        },
+        {
+          "@language": "fr",
+          "@value": "acte"
+        },
         {
           "@language": "nl",
           "@value": "akte"
@@ -6900,6 +7148,14 @@
         {
           "@language": "fr",
           "@value": "lieu"
+        },
+        {
+          "@language": "en",
+          "@value": "place"
+        },
+        {
+          "@language": "nl",
+          "@value": "plaats"
         }
       ],
       "assignedURI": "https://vocab.belgif.be/ns/person#place",
@@ -6954,6 +7210,14 @@
         {
           "@language": "fr",
           "@value": "lieu"
+        },
+        {
+          "@language": "en",
+          "@value": "place"
+        },
+        {
+          "@language": "nl",
+          "@value": "plaats"
         }
       ],
       "assignedURI": "https://vocab.belgif.be/ns/person#place",
@@ -7591,6 +7855,10 @@
           "@value": "afstammingstype"
         },
         {
+          "@language": "fr",
+          "@value": "typeDeFiliation"
+        },
+        {
           "@language": "nl",
           "@value": "afstammingstype"
         }
@@ -7643,9 +7911,33 @@
         {
           "@language": "nl",
           "@value": "Register waarin de Akte is opgenomen."
+        },
+        {
+          "@language": "fr",
+          "@value": "Registre dans lequel l'acte est inscrit."
+        },
+        {
+          "@language": "en",
+          "@value": "Register in which the act is recorded."
+        },
+        {
+          "@language": "nl",
+          "@value": "Register waarin de Akte is opgenomen."
         }
       ],
       "vocLabel": [
+        {
+          "@language": "en",
+          "@value": "register"
+        },
+        {
+          "@language": "nl",
+          "@value": "register"
+        },
+        {
+          "@language": "fr",
+          "@value": "registre"
+        },
         {
           "@language": "nl",
           "@value": "register"
@@ -7659,15 +7951,51 @@
         {
           "@language": "nl",
           "@value": "Plaats waar de Uitspraak plaatsvindt."
+        },
+        {
+          "@language": "en",
+          "@value": "Place where the judicial decision was rendered."
+        },
+        {
+          "@language": "fr",
+          "@value": "Lieu où la décision judiciaire a été rendue."
+        },
+        {
+          "@language": "nl",
+          "@value": "Plaats waar de Uitspraak plaatsvindt."
         }
       ],
       "apLabel": [
         {
           "@language": "nl",
           "@value": "plaats"
+        },
+        {
+          "@language": "fr",
+          "@value": "lieu"
+        },
+        {
+          "@language": "en",
+          "@value": "place"
+        },
+        {
+          "@language": "nl",
+          "@value": "plaats"
         }
       ],
       "apUsageNote": [
+        {
+          "@language": "nl",
+          "@value": "In praktijk de (gemeente van) de rechtbank die de Uitspraak doet."
+        },
+        {
+          "@language": "fr",
+          "@value": "En pratique, la commune où se trouve le tribunal ayant rendu la décision."
+        },
+        {
+          "@language": "en",
+          "@value": "In practice, the municipality where the court issuing the decision is located."
+        },
         {
           "@language": "nl",
           "@value": "In praktijk de (gemeente van) de rechtbank die de Uitspraak doet."
@@ -7827,9 +8155,33 @@
         {
           "@language": "nl",
           "@value": "Verwijzing naar het document dat wordt overgeschreven."
+        },
+        {
+          "@language": "en",
+          "@value": "Reference to the document being transcribed."
+        },
+        {
+          "@language": "fr",
+          "@value": "Référence au document qui fait l'objet de la transcription."
+        },
+        {
+          "@language": "nl",
+          "@value": "Verwijzing naar het document dat wordt overgeschreven."
         }
       ],
       "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "overschrijvingVan"
+        },
+        {
+          "@language": "en",
+          "@value": "transcriptionOf"
+        },
+        {
+          "@language": "fr",
+          "@value": "transcriptionDe"
+        },
         {
           "@language": "nl",
           "@value": "overschrijvingVan"
@@ -7865,15 +8217,51 @@
         {
           "@language": "nl",
           "@value": "Plaats waar de Overschrijving plaatsvindt."
+        },
+        {
+          "@language": "fr",
+          "@value": "Lieu où la transcription est effectuée."
+        },
+        {
+          "@language": "en",
+          "@value": "Place where the transcription takes place."
+        },
+        {
+          "@language": "nl",
+          "@value": "Plaats waar de Overschrijving plaatsvindt."
         }
       ],
       "apLabel": [
         {
           "@language": "nl",
           "@value": "plaats"
+        },
+        {
+          "@language": "fr",
+          "@value": "lieu"
+        },
+        {
+          "@language": "en",
+          "@value": "place"
+        },
+        {
+          "@language": "nl",
+          "@value": "plaats"
         }
       ],
       "apUsageNote": [
+        {
+          "@language": "nl",
+          "@value": "In praktijk de gemeente van het Register van de Burgerlijke Stand waarin de Uitspraak wordt overgeschreven."
+        },
+        {
+          "@language": "fr",
+          "@value": "En pratique, la commune où est tenu le registre de l'état civil dans lequel la décision judiciaire est transcrite."
+        },
+        {
+          "@language": "en",
+          "@value": "In practice, the municipality where the civil status register in which the judicial decision is transcribed is kept."
+        },
         {
           "@language": "nl",
           "@value": "In praktijk de gemeente van het Register van de Burgerlijke Stand waarin de Uitspraak wordt overgeschreven."
@@ -7909,9 +8297,33 @@
         {
           "@language": "nl",
           "@value": "Datgene waarop het Document betrekking heeft."
+        },
+        {
+          "@language": "en",
+          "@value": "Sujet sur lequel porte le document."
+        },
+        {
+          "@language": "fr",
+          "@value": "Subject matter to which the document relates."
+        },
+        {
+          "@language": "nl",
+          "@value": "Datgene waarop het Document betrekking heeft."
         }
       ],
       "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "onderwerp"
+        },
+        {
+          "@language": "en",
+          "@value": "subject"
+        },
+        {
+          "@language": "fr",
+          "@value": "sujet"
+        },
         {
           "@language": "nl",
           "@value": "onderwerp"
@@ -7947,9 +8359,33 @@
         {
           "@language": "nl",
           "@value": "Identificator van het Document."
+        },
+        {
+          "@language": "en",
+          "@value": "Identifier of the document."
+        },
+        {
+          "@language": "fr",
+          "@value": "Identifiant du document."
+        },
+        {
+          "@language": "nl",
+          "@value": "Identificator van het Document."
         }
       ],
       "apLabel": [
+        {
+          "@language": "en",
+          "@value": "identifier"
+        },
+        {
+          "@language": "nl",
+          "@value": "identificator"
+        },
+        {
+          "@language": "fr",
+          "@value": "identifiant"
+        },
         {
           "@language": "nl",
           "@value": "identificator"
@@ -8121,12 +8557,12 @@
           "@value": "Bevat vaak de geboortegevens van de Persoon."
         },
         {
-          "@language": "fr",
-          "@value": "Contient souvent les informations relatives à la naissance de la personne."
-        },
-        {
           "@language": "en",
           "@value": "Often contains the person's birth details."
+        },
+        {
+          "@language": "fr",
+          "@value": "Contient souvent les informations relatives à la naissance de la personne."
         },
         {
           "@language": "nl",
@@ -13279,15 +13715,51 @@
         {
           "@language": "nl",
           "@value": "Meer leesbare voorstelling met enkel de basisgegevens van het adres, bedoeld voor het gebruik van een adres als attribuut van een ander object."
+        },
+        {
+          "@language": "fr",
+          "@value": "Représentation lisible par l'humain contenant uniquement les informations de base d'une adresse, destinée à être utilisée lorsqu'une adresse constitue un attribut d'un autre objet."
+        },
+        {
+          "@language": "en",
+          "@value": "A human-readable representation containing only the basic address details, intended for use when an address is an attribute of another object."
+        },
+        {
+          "@language": "nl",
+          "@value": "Meer leesbare voorstelling met enkel de basisgegevens van het adres, bedoeld voor het gebruik van een adres als attribuut van een ander object."
         }
       ],
       "apLabel": [
         {
           "@language": "nl",
           "@value": "Adresvoorstelling"
+        },
+        {
+          "@language": "fr",
+          "@value": "Adresse"
+        },
+        {
+          "@language": "en",
+          "@value": "Address"
+        },
+        {
+          "@language": "nl",
+          "@value": "Adresvoorstelling"
         }
       ],
       "apUsageNote": [
+        {
+          "@language": "nl",
+          "@value": "Bijvoorbeeld als attribuut van een persoon of gebouw, ... De Adresvoorstelling heeft niet enkel betrekking op Belgische adressen, ze kan gebruikt worden om buitenlandse adressen weer te geven (waar mogelijk andere adresaanduidingen dan huisnummer of busnummer worden gebruikt of waar adrescomponenten zoals adresgebieden voorkomen)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Par exemple, en tant qu'attribut d'une personne ou d'un bâtiment. La représentation d'adresse ne se limite pas aux adresses belges ; elle peut également être utilisée pour représenter des adresses étrangères, qui peuvent utiliser d'autres éléments d'identification que les numéros de maison ou de boîte, ou comporter des composants d'adresse tels que des zones d'adressage."
+        },
+        {
+          "@language": "en",
+          "@value": "For example, as an attribute of a person or building. The address representation is not limited to Belgian addresses; it can also be used to represent foreign addresses, which may use different address designators instead of house or unit numbers, or include address components such as address areas."
+        },
         {
           "@language": "nl",
           "@value": "Bijvoorbeeld als attribuut van een persoon of gebouw, ... De Adresvoorstelling heeft niet enkel betrekking op Belgische adressen, ze kan gebruikt worden om buitenlandse adressen weer te geven (waar mogelijk andere adresaanduidingen dan huisnummer of busnummer worden gebruikt of waar adrescomponenten zoals adresgebieden voorkomen)."
@@ -13507,8 +13979,8 @@
     }
   ],
   "diagram": "ICEG-Person-IM-withEnumerations",
-  "documentcommit": "74c0183ed52b256348067086a5843949d534a5ed",
-  "dummy": "011",
+  "documentcommit": "5f72403dfc2ef4f0998c326911358f2258bfcbf1",
+  "dummy": "012",
   "eap": "person-ap.eap",
   "enumerations": [
     {
@@ -13646,7 +14118,7 @@
   ],
   "feedbackurl": "https://github.com/belgif/thematic/issues",
   "filename": "config/person-ap.json",
-  "generatedAtTime": "2026-12-11T02:40:58.464Z",
+  "generatedAtTime": "2026-12-11T10:20:37.922Z",
   "hostname": "https://belgif.github.io/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "name": "person",
@@ -13827,17 +14299,16 @@
   ],
   "template": "person.j2",
   "title": "Person",
-  "toolchaincommit": "0b55263b351b13e5ddff9cc51eeb544b46c6bd68",
+  "toolchaincommit": "610fa9ed01c4d40fe606866d7853693559ba1e8e",
   "translation": [
     {
       "language": "en",
       "mergefile": "person_en_merged.jsonld",
-      "template": "person.j2",
+      "template": "person_en.j2",
       "title": "Person",
       "translationjson": "person_en.json"
     },
     {
-      "autotranslate": true,
       "language": "nl",
       "mergefile": "person_nl_merged.jsonld",
       "template": "person_nl.j2",
@@ -13845,7 +14316,6 @@
       "translationjson": "person_nl.json"
     },
     {
-      "autotranslate": true,
       "language": "fr",
       "mergefile": "person_fr_merged.jsonld",
       "template": "person_fr.j2",

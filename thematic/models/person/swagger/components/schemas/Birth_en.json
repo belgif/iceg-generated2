@@ -13,11 +13,17 @@
       "pattern": "^Birth$",
       "default": "Birth"
     },
+    "act": {
+      "$ref": "#/components/schemas/Act"
+    },
     "source": {
       "$ref": "#/components/schemas/SourceType"
     },
     "date": {
       "$ref": "#/components/schemas/Instant"
+    },
+    "place": {
+      "$ref": "#/components/schemas/Location"
     }
   },
   "required": [

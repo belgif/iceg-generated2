@@ -13,8 +13,8 @@
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
   "statuslabel": "Ontwerp Standaard",
   "documentroot": "/thematic/models/person",
-  "repositoryurl": "https://github.com/belgif/ICEGthema-person/tree/74c0183ed52b256348067086a5843949d534a5ed",
-  "changelogurl": "https://github.com/belgif/ICEGthema-person/blob/74c0183ed52b256348067086a5843949d534a5ed/CHANGELOG",
+  "repositoryurl": "https://github.com/belgif/ICEGthema-person/tree/5f72403dfc2ef4f0998c326911358f2258bfcbf1",
+  "changelogurl": "https://github.com/belgif/ICEGthema-person/blob/5f72403dfc2ef4f0998c326911358f2258bfcbf1/CHANGELOG",
   "feedbackurl": "https://github.com/belgif/thematic/issues",
   "usesVocs": [],
   "usesAPs": [],
@@ -51,7 +51,6 @@
     "http://vocab.belgif.be/ns/person",
     "http://vocab.belgif.be/ns/location"
   ],
-  "autotranslate": true,
   "primaryLanguage": "Anglais",
   "hostname": "https://belgif.github.io/",
   "uridomain": "vocab.belgif.be"
