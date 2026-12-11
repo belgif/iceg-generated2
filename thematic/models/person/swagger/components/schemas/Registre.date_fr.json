@@ -1,0 +1,6 @@
+{
+  "title": "Registre.date",
+  "description": "Date d'inscription dans le registre.",
+  "type": "string",
+  "format": "date"
+}

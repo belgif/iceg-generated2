@@ -4,6 +4,11 @@
     "Adresvoorstelling": "http://www.w3.org/ns/locn#Address",
     "Afstamming": "https://vocab.belgif.be/ns/person#Descent",
     "Agent": "http://purl.org/dc/terms/Agent",
+    "Akte": "https://data.vlaanderen.be/ns/generiek/Act",
+    "Akte.register": {
+      "@id": "https://data.vlaanderen.be/ns/generiek/register",
+      "@type": "@id"
+    },
     "AlgemeneDatumTijdBeschrijving": "http://www.w3.org/2006/time#GeneralDateTimeDescription",
     "AlternatieveNaam": "https://vocab.belgif.be/ns/person#AlternativeName",
     "AlternatieveNaam.type": {
@@ -29,11 +34,19 @@
     "CertificateType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CertificateType",
     "Contactinfo": "https://schema.org/ContactPoint",
     "Contract": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractsContract",
+    "Court": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Court",
     "Credential": "https://www.w3.org/2018/credentials#VerifiableCredential",
     "CredentialSubject": "https://vocab.belgif.be/ns/person#CredentialSubject",
     "CredentialType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CredentialType",
     "Date": "http://www.w3.org/2001/XMLSchema#date",
     "DateTime": "http://www.w3.org/2001/XMLSchema#dateTime",
+    "DeclarationType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#DeclarationType",
+    "Document": "http://xmlns.com/foaf/0.1/Document",
+    "Document.identificator": {
+      "@container": "@set",
+      "@id": "http://www.w3.org/ns/adms#Identifier",
+      "@type": "@id"
+    },
     "Domicilie": "https://vocab.belgif.be/ns/person#Domiciliation",
     "EnterYourTranslationHere": "http://www.w3.org/2004/02/skos/core#Concept",
     "FuneralRitualType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#FuneralRitualType",
@@ -63,6 +76,11 @@
     },
     "IdentityProveType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#IdentityProveType",
     "Inwonerschap": "https://data.vlaanderen.be/ns/persoon#Inwonerschap",
+    "JuridischeUitspraakDocument": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
+    "JuridischeUitspraakDocument.datum": {
+      "@id": "http://purl.org/dc/terms/date",
+      "@type": "http://www.w3.org/2001/XMLSchema#date"
+    },
     "Jurisdictie": "http://purl.org/dc/terms/Jurisdiction",
     "LangString": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
     "Literal": "http://www.w3.org/2000/01/rdf-schema#Literal",
@@ -78,6 +96,7 @@
       "@type": "@id"
     },
     "Overlijden": "http://purl.org/vocab/bio/0.1/Death",
+    "Overschrijving": "https://vocab.belgif.be/ns/person#Transcription",
     "Paspoort": "https://vocab.belgif.be/ns/person#Passport",
     "PassportStatus": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#PassportStatus",
     "PassportType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#PassportType",
@@ -124,8 +143,13 @@
     "Persoonsrelatie": "http://vocab.belgif.be/ns/person#PersonRelation",
     "Plaats": "http://purl.org/dc/terms/Location",
     "Referentieadres": "https://vocab.belgif.be/ns/person#ReferenceAddress",
+    "Register": "https://data.vlaanderen.be/ns/generiek/Register",
     "RegisterType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#RegisterType",
     "Registratietoestand": "https://vocab.belgif.be/ns/person#Registration",
+    "Registratietoestand.register": {
+      "@id": "https://vocab.belgif.be/ns/person#register",
+      "@type": "@id"
+    },
     "ResidencyStatus": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#ResidencyStatus",
     "Resource": "http://www.w3.org/2000/01/rdf-schema#Resource",
     "Samenwonen": "https://vocab.belgif.be/ns/person#Cohabitation",
@@ -201,6 +225,10 @@
       "@id": "https://schema.org/startDate",
       "@type": "@id"
     },
+    "beschrijving": {
+      "@id": "http://purl.org/dc/elements/1.1/description",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+    },
     "bron": {
       "@id": "http://purl.org/vocab/bio/0.1/bron",
       "@type": "@id"
@@ -234,7 +262,7 @@
       "@type": "http://www.w3.org/2001/XMLSchema#string"
     },
     "datum": {
-      "@id": "http://purl.org/dc/terms/issued",
+      "@id": "http://purl.org/dc/terms/date",
       "@type": "http://www.w3.org/2001/XMLSchema#date"
     },
     "datumVanAfstamming": {
@@ -429,7 +457,7 @@
       "@type": "@id"
     },
     "plaats": {
-      "@id": "https://vocab.belgif.be/ns/person#place",
+      "@id": "http://purl.org/dc/terms/spatial",
       "@type": "@id"
     },
     "plaatsnaam": {
@@ -444,12 +472,12 @@
       "@id": "http://www.w3.org/ns/locn#postName",
       "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
     },
-    "referentiePersoon": {
-      "@id": "https://data.vlaanderen.be/ns/persoon#gezinshoofd",
+    "rechtbank": {
+      "@id": "https://data.vlaanderen.be/ns/generiek/court",
       "@type": "@id"
     },
-    "register": {
-      "@id": "https://vocab.belgif.be/ns/person#register",
+    "referentiePersoon": {
+      "@id": "https://data.vlaanderen.be/ns/persoon#gezinshoofd",
       "@type": "@id"
     },
     "registratie": {
@@ -491,12 +519,20 @@
       "@type": "@id"
     },
     "type": {
-      "@id": "http://purl.org/dc/elements/1.1/type",
+      "@id": "http://purl.org/dc/terms/type",
       "@type": "@id"
     },
     "uitgereiktOp": {
       "@id": "https://www.w3.org/2018/credentials#issuanceDate",
       "@type": "http://www.w3.org/2001/XMLSchema#dateTime"
+    },
+    "uitspraak": {
+      "@id": "https://vocab.belgif.be/ns/person#uitspraak",
+      "@type": "@id"
+    },
+    "uitspraaktype": {
+      "@id": "https://vocab.belgif.be/ns/person#uitspraaktype",
+      "@type": "@id"
     },
     "van": {
       "@id": "http://www.w3.org/2006/time#hasBeginning",

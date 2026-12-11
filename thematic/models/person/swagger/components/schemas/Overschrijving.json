@@ -1,0 +1,26 @@
+{
+  "title": "Overschrijving",
+  "type": "object",
+  "description": "Formele opname van een juridisch document in een officieel Register.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Overschrijving)",
+      "pattern": "^Overschrijving$",
+      "default": "Overschrijving"
+    },
+    "datum": {
+      "$ref": "#/components/schemas/Overschrijving.datum"
+    },
+    "plaats": {
+      "$ref": "#/components/schemas/Plaats"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

@@ -21,6 +21,20 @@
           "@id"
         ]
       },
+      "DeclarationType": {
+        "title": "DeclarationType",
+        "type": "object",
+        "description": "Enumeratie van DeclarationType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
       "Nationality": {
         "title": "Nationality",
         "type": "object",
@@ -273,6 +287,20 @@
         "title": "CivilStateType",
         "type": "object",
         "description": "Enumeratie van CivilStateType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "Court": {
+        "title": "Court",
+        "type": "object",
+        "description": "Enumeratie van Court",
         "properties": {
           "@id": {
             "type": "string",
@@ -1474,6 +1502,127 @@
           "@type"
         ]
       },
+      "Act.date": {
+        "title": "Act.date",
+        "description": "Date on which the act was drawn up.",
+        "type": "string",
+        "format": "date"
+      },
+      "Act": {
+        "title": "Act",
+        "type": "object",
+        "description": "Official document that establishes or records a fact.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Act)",
+            "pattern": "^Act$",
+            "default": "Act"
+          },
+          "date": {
+            "$ref": "#/components/schemas/Act.date"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Document": {
+        "title": "Document",
+        "type": "object",
+        "description": "Information recorded on a data carrier.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Document)",
+            "pattern": "^Document$",
+            "default": "Document"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "LegalDecisionDocument": {
+        "title": "LegalDecisionDocument",
+        "type": "object",
+        "description": "Document recording a decision made by a judicial authority.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse LegalDecisionDocument)",
+            "pattern": "^LegalDecisionDocument$",
+            "default": "LegalDecisionDocument"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Register.date": {
+        "title": "Register.date",
+        "description": "Date of entry in the register.",
+        "type": "string",
+        "format": "date"
+      },
+      "Register": {
+        "title": "Register",
+        "type": "object",
+        "description": "Continuously maintained list of data, persons or things.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Register)",
+            "pattern": "^Register$",
+            "default": "Register"
+          },
+          "date": {
+            "$ref": "#/components/schemas/Register.date"
+          },
+          "type": {
+            "$ref": "#/components/schemas/RegisterType"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Transcription": {
+        "title": "Transcription",
+        "type": "object",
+        "description": "Formal registration of a legal document in an official register.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Transcription)",
+            "pattern": "^Transcription$",
+            "default": "Transcription"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
       "Cohabitation": {
         "title": "Cohabitation",
         "type": "object",
@@ -2653,6 +2802,13 @@
           "id": "$response.body#/Parents.descentType/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Filiationtype` op te halen."
+      },
+      "Register.type": {
+        "operationId": "RegisterGET",
+        "parameters": {
+          "id": "$response.body#/Register.type/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `RegisterType` op te halen."
       },
       "RegisteredPerson.registration": {
         "operationId": "RegisteredPersonGET",

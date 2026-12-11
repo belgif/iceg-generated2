@@ -119,6 +119,20 @@
           "@id"
         ]
       },
+      "DeclarationType": {
+        "title": "DeclarationType",
+        "type": "object",
+        "description": "Enumeratie van DeclarationType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
       "SourceType": {
         "title": "SourceType",
         "type": "object",
@@ -235,6 +249,20 @@
         "title": "PassportType",
         "type": "object",
         "description": "Enumeratie van PassportType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "Court": {
+        "title": "Court",
+        "type": "object",
+        "description": "Enumeratie van Court",
         "properties": {
           "@id": {
             "type": "string",
@@ -823,6 +851,244 @@
             "description": "Gedeelte van de volledige naam van de Persoon ontvangen van de vorige generatie. Een familienaam wordt meestal gedeeld door leden van een gezin. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Naam.familienaam"
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Akte.datum": {
+        "title": "Akte.datum",
+        "description": "Datum waarop de Akte is verleden.",
+        "type": "string",
+        "format": "date"
+      },
+      "Akte.beschrijving": {
+        "title": "Akte.beschrijving",
+        "description": "Beschrijving van het Document.",
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@language": {
+            "type": "string",
+            "pattern": "^nl$"
+          }
+        },
+        "required": [
+          "@value",
+          "@language"
+        ]
+      },
+      "Akte": {
+        "title": "Akte",
+        "type": "object",
+        "description": "Officieel document dat een feit vaststelt of registreert.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Akte)",
+            "pattern": "^Akte$",
+            "default": "Akte"
+          },
+          "datum": {
+            "$ref": "#/components/schemas/Akte.datum"
+          },
+          "register": {
+            "$ref": "#/components/schemas/Register"
+          },
+          "beschrijving": {
+            "$ref": "#/components/schemas/Akte.beschrijving"
+          },
+          "identificator": {
+            "type": "array",
+            "description": "Identificator van het Document. Lijst van Identificator items.",
+            "items": {
+              "$ref": "#/components/schemas/Identificator"
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "JuridischeUitspraakDocument.datum": {
+        "title": "JuridischeUitspraakDocument.datum",
+        "description": "Datum waarop deJuridischeBeslissing is genomen.",
+        "type": "string",
+        "format": "date"
+      },
+      "JuridischeUitspraakDocument.beschrijving": {
+        "title": "JuridischeUitspraakDocument.beschrijving",
+        "description": "Beschrijving van het Document.",
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@language": {
+            "type": "string",
+            "pattern": "^nl$"
+          }
+        },
+        "required": [
+          "@value",
+          "@language"
+        ]
+      },
+      "JuridischeUitspraakDocument": {
+        "title": "JuridischeUitspraakDocument",
+        "type": "object",
+        "description": "Document dat de beslissing van een rechterlijke instantie vastlegt.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse JuridischeUitspraakDocument)",
+            "pattern": "^JuridischeUitspraakDocument$",
+            "default": "JuridischeUitspraakDocument"
+          },
+          "datum": {
+            "$ref": "#/components/schemas/JuridischeUitspraakDocument.datum"
+          },
+          "plaats": {
+            "$ref": "#/components/schemas/Plaats"
+          },
+          "rechtbank": {
+            "$ref": "#/components/schemas/Court"
+          },
+          "beschrijving": {
+            "$ref": "#/components/schemas/JuridischeUitspraakDocument.beschrijving"
+          },
+          "identificator": {
+            "type": "array",
+            "description": "Identificator van het Document. Lijst van Identificator items.",
+            "items": {
+              "$ref": "#/components/schemas/Identificator"
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Register.datum": {
+        "title": "Register.datum",
+        "description": "Datum van opname in het Register.",
+        "type": "string",
+        "format": "date"
+      },
+      "Register": {
+        "title": "Register",
+        "type": "object",
+        "description": "Doorlopend bijgehouden opsomming van gegevens,personen of zaken.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Register)",
+            "pattern": "^Register$",
+            "default": "Register"
+          },
+          "datum": {
+            "$ref": "#/components/schemas/Register.datum"
+          },
+          "type": {
+            "$ref": "#/components/schemas/RegisterType"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Overschrijving.datum": {
+        "title": "Overschrijving.datum",
+        "description": "Datum waarop de Overschrijving plaatsvindt.",
+        "type": "string",
+        "format": "date"
+      },
+      "Overschrijving": {
+        "title": "Overschrijving",
+        "type": "object",
+        "description": "Formele opname van een juridisch document in een officieel Register.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Overschrijving)",
+            "pattern": "^Overschrijving$",
+            "default": "Overschrijving"
+          },
+          "datum": {
+            "$ref": "#/components/schemas/Overschrijving.datum"
+          },
+          "plaats": {
+            "$ref": "#/components/schemas/Plaats"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Document.beschrijving": {
+        "title": "Document.beschrijving",
+        "description": "Beschrijving van het Document.",
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@language": {
+            "type": "string",
+            "pattern": "^nl$"
+          }
+        },
+        "required": [
+          "@value",
+          "@language"
+        ]
+      },
+      "Document": {
+        "title": "Document",
+        "type": "object",
+        "description": "Informatie vastgelegd op een gegevensdrager.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Document)",
+            "pattern": "^Document$",
+            "default": "Document"
+          },
+          "beschrijving": {
+            "$ref": "#/components/schemas/Document.beschrijving"
+          },
+          "identificator": {
+            "type": "array",
+            "description": "Identificator van het Document. Lijst van Identificator items.",
+            "items": {
+              "$ref": "#/components/schemas/Identificator"
             },
             "minItems": 1
           }
@@ -1643,8 +1909,14 @@
             "pattern": "^Overlijden$",
             "default": "Overlijden"
           },
+          "uitspraak": {
+            "$ref": "#/components/schemas/DeclarationType"
+          },
           "brontype": {
             "$ref": "#/components/schemas/SourceType"
+          },
+          "uitspraaktype": {
+            "$ref": "#/components/schemas/DeclarationType"
           },
           "datum": {
             "$ref": "#/components/schemas/Moment"
@@ -3111,6 +3383,83 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Plaats` op te halen."
       },
+      "Akte.register": {
+        "operationId": "AkteGET",
+        "parameters": {
+          "id": "$response.body#/Akte.register/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Register` op te halen."
+      },
+      "Akte.onderwerp": {
+        "operationId": "AkteGET",
+        "parameters": {
+          "id": "$response.body#/Akte.onderwerp/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Resource` op te halen."
+      },
+      "Akte.identificator": {
+        "operationId": "AkteGET",
+        "parameters": {
+          "id": "$response.body#/Akte.identificator/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
+      },
+      "JuridischeUitspraakDocument.plaats": {
+        "operationId": "JuridischeUitspraakDocumentGET",
+        "parameters": {
+          "id": "$response.body#/JuridischeUitspraakDocument.plaats/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Plaats` op te halen."
+      },
+      "JuridischeUitspraakDocument.rechtbank": {
+        "operationId": "JuridischeUitspraakDocumentGET",
+        "parameters": {
+          "id": "$response.body#/JuridischeUitspraakDocument.rechtbank/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Court` op te halen."
+      },
+      "JuridischeUitspraakDocument.onderwerp": {
+        "operationId": "JuridischeUitspraakDocumentGET",
+        "parameters": {
+          "id": "$response.body#/JuridischeUitspraakDocument.onderwerp/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Resource` op te halen."
+      },
+      "JuridischeUitspraakDocument.identificator": {
+        "operationId": "JuridischeUitspraakDocumentGET",
+        "parameters": {
+          "id": "$response.body#/JuridischeUitspraakDocument.identificator/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
+      },
+      "Register.type": {
+        "operationId": "RegisterGET",
+        "parameters": {
+          "id": "$response.body#/Register.type/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `RegisterType` op te halen."
+      },
+      "Overschrijving.plaats": {
+        "operationId": "OverschrijvingGET",
+        "parameters": {
+          "id": "$response.body#/Overschrijving.plaats/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Plaats` op te halen."
+      },
+      "Document.onderwerp": {
+        "operationId": "DocumentGET",
+        "parameters": {
+          "id": "$response.body#/Document.onderwerp/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Resource` op te halen."
+      },
+      "Document.identificator": {
+        "operationId": "DocumentGET",
+        "parameters": {
+          "id": "$response.body#/Document.identificator/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
+      },
       "Persoonsgebeurtenis.datum": {
         "operationId": "PersoonsgebeurtenisGET",
         "parameters": {
@@ -3503,12 +3852,26 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Vestiging` op te halen."
       },
+      "Overlijden.uitspraak": {
+        "operationId": "OverlijdenGET",
+        "parameters": {
+          "id": "$response.body#/Overlijden.uitspraak/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `DeclarationType` op te halen."
+      },
       "Overlijden.brontype": {
         "operationId": "OverlijdenGET",
         "parameters": {
           "id": "$response.body#/Overlijden.brontype/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `SourceType` op te halen."
+      },
+      "Overlijden.uitspraaktype": {
+        "operationId": "OverlijdenGET",
+        "parameters": {
+          "id": "$response.body#/Overlijden.uitspraaktype/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `DeclarationType` op te halen."
       },
       "Overlijden.datum": {
         "operationId": "OverlijdenGET",

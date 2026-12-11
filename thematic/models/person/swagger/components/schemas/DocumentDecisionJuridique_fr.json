@@ -1,0 +1,20 @@
+{
+  "title": "DocumentDecisionJuridique",
+  "type": "object",
+  "description": "Document consignant la décision d'une autorité judiciaire.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse DocumentDecisionJuridique)",
+      "pattern": "^DocumentDecisionJuridique$",
+      "default": "DocumentDecisionJuridique"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Document",
+  "type": "object",
+  "description": "Information recorded on a data carrier.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Document)",
+      "pattern": "^Document$",
+      "default": "Document"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

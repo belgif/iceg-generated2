@@ -1,0 +1,6 @@
+{
+  "title": "Act.date",
+  "description": "Date on which the act was drawn up.",
+  "type": "string",
+  "format": "date"
+}

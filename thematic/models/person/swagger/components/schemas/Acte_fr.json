@@ -1,0 +1,23 @@
+{
+  "title": "Acte",
+  "type": "object",
+  "description": "Document officiel qui constate ou enregistre un fait.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Acte)",
+      "pattern": "^Acte$",
+      "default": "Acte"
+    },
+    "date": {
+      "$ref": "#/components/schemas/Acte.date"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

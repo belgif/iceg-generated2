@@ -1,0 +1,6 @@
+{
+  "title": "Acte.date",
+  "description": "Date à laquelle l'acte a été dressé.",
+  "type": "string",
+  "format": "date"
+}

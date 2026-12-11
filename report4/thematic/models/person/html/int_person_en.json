@@ -73,7 +73,7 @@
         {
           "id": "https://data.vlaanderen.be/ns/generiek#VersieVolgensTransactietijd",
           "vocabularyLabel": {
-            "en": "BELGIF-Generic::Version"
+            "en": "Version"
           }
         }
       ],
@@ -358,6 +358,81 @@
             }
           },
           "minCount": "1",
+          "maxCount": "1"
+        }
+      ]
+    },
+    {
+      "id": "https://data.vlaanderen.be/ns/generiek/Act",
+      "vocabularyLabel": {
+        "en": "Act"
+      },
+      "applicationProfileLabel": {
+        "en": "Act"
+      },
+      "vocabularyDefinition": {
+        "en": "Official document that establishes or records a fact."
+      },
+      "applicationProfileDefinition": {
+        "en": "Official document that establishes or records a fact."
+      },
+      "parents": [
+        {
+          "id": "http://xmlns.com/foaf/0.1/Document",
+          "vocabularyLabel": {
+            "en": "Document"
+          },
+          "applicationProfileLabel": {
+            "en": "Document"
+          }
+        }
+      ],
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+      "properties": [
+        {
+          "id": "https://data.vlaanderen.be/ns/generiek/register",
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://data.vlaanderen.be/ns/generiek/Act",
+          "range": {
+            "id": "https://data.vlaanderen.be/ns/generiek/Register",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "en": "Register"
+            },
+            "applicationProfileLabel": {
+              "en": "Register"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
+          "id": "http://purl.org/dc/terms/issued",
+          "vocabularyLabel": {
+            "en": "date"
+          },
+          "applicationProfileLabel": {
+            "en": "date"
+          },
+          "applicationProfileDefinition": {
+            "en": "Date on which the act was drawn up."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://data.vlaanderen.be/ns/generiek/Act",
+          "range": {
+            "id": "http://www.w3.org/2001/XMLSchema#date",
+            "listedInDocument": false,
+            "vocabularyLabel": {
+              "en": "Date"
+            },
+            "applicationProfileLabel": {
+              "en": "Date"
+            }
+          },
+          "minCount": "0",
           "maxCount": "1"
         }
       ]
@@ -939,6 +1014,17 @@
       ]
     },
     {
+      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Court",
+      "vocabularyLabel": {
+        "en": "Court"
+      },
+      "applicationProfileLabel": {
+        "en": "Court"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
       "id": "https://vocab.belgif.be/ns/person#CredentialSubject",
       "vocabularyLabel": {
         "en": "CredentialSubject"
@@ -1030,6 +1116,24 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
         {
+          "id": "https://vocab.belgif.be/ns/person#uitspraak",
+          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "http://purl.org/vocab/bio/0.1/Death",
+          "range": {
+            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#DeclarationType",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "en": "DeclarationType"
+            },
+            "applicationProfileLabel": {
+              "en": "DeclarationType"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
           "id": "https://vocab.belgif.be/ns/person#bron",
           "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
@@ -1046,8 +1150,37 @@
           },
           "minCount": "0",
           "maxCount": "1"
+        },
+        {
+          "id": "https://vocab.belgif.be/ns/person#uitspraaktype",
+          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "http://purl.org/vocab/bio/0.1/Death",
+          "range": {
+            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#DeclarationType",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "en": "DeclarationType"
+            },
+            "applicationProfileLabel": {
+              "en": "DeclarationType"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
         }
       ]
+    },
+    {
+      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#DeclarationType",
+      "vocabularyLabel": {
+        "en": "DeclarationType"
+      },
+      "applicationProfileLabel": {
+        "en": "DeclarationType"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
       "id": "https://vocab.belgif.be/ns/person#Descent",
@@ -1150,6 +1283,85 @@
           },
           "minCount": "0",
           "maxCount": "1"
+        }
+      ]
+    },
+    {
+      "id": "http://xmlns.com/foaf/0.1/Document",
+      "vocabularyLabel": {
+        "en": "Document"
+      },
+      "applicationProfileLabel": {
+        "en": "Document"
+      },
+      "applicationProfileDefinition": {
+        "en": "Information recorded on a data carrier."
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+      "properties": [
+        {
+          "id": "http://purl.org/dc/elements/1.1/description",
+          "vocabularyLabel": {
+            "en": "beschrijving"
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "http://xmlns.com/foaf/0.1/Document",
+          "range": {
+            "id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+            "listedInDocument": false,
+            "vocabularyLabel": {
+              "en": "LangString"
+            },
+            "applicationProfileLabel": {
+              "en": "LangString"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
+          "id": "http://purl.org/dc/terms/subject",
+          "vocabularyLabel": {
+            "en": "^onderwerp"
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "http://xmlns.com/foaf/0.1/Document",
+          "range": {
+            "id": "http://www.w3.org/2000/01/rdf-schema#Resource",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "en": "Resource"
+            },
+            "applicationProfileLabel": {
+              "en": "Resource"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "*"
+        },
+        {
+          "id": "http://www.w3.org/ns/adms#Identifier",
+          "vocabularyLabel": {
+            "en": "identificator"
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "http://xmlns.com/foaf/0.1/Document",
+          "range": {
+            "id": "http://www.w3.org/ns/adms#Identifier",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "en": "Identifier"
+            },
+            "applicationProfileLabel": {
+              "en": "Identifier"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "*"
         }
       ]
     },
@@ -1951,6 +2163,102 @@
             },
             "applicationProfileLabel": {
               "en": "Location"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        }
+      ]
+    },
+    {
+      "id": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
+      "vocabularyLabel": {
+        "en": "LegalDecisionDocument"
+      },
+      "applicationProfileLabel": {
+        "en": "LegalDecisionDocument"
+      },
+      "vocabularyDefinition": {
+        "en": "Document recording a decision made by a judicial authority."
+      },
+      "applicationProfileDefinition": {
+        "en": "Document recording a decision made by a judicial authority."
+      },
+      "vocabularyUsageNote": {
+        "en": "May take various forms, such as a judgment, an appellate judgment or a court order."
+      },
+      "applicationProfileUsageNote": {
+        "en": "May take various forms, such as a judgment, an appellate judgment or a court order."
+      },
+      "parents": [
+        {
+          "id": "http://xmlns.com/foaf/0.1/Document",
+          "vocabularyLabel": {
+            "en": "Document"
+          },
+          "applicationProfileLabel": {
+            "en": "Document"
+          }
+        }
+      ],
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+      "properties": [
+        {
+          "id": "http://purl.org/dc/terms/date",
+          "vocabularyLabel": {
+            "en": "date"
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
+          "range": {
+            "id": "http://www.w3.org/2001/XMLSchema#date",
+            "listedInDocument": false,
+            "vocabularyLabel": {
+              "en": "Date"
+            },
+            "applicationProfileLabel": {
+              "en": "Date"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
+          "id": "http://purl.org/dc/terms/spatial",
+          "vocabularyLabel": {
+            "en": "place"
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
+          "range": {
+            "id": "http://purl.org/dc/terms/Location",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "en": "Location"
+            },
+            "applicationProfileLabel": {
+              "en": "Location"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
+          "id": "https://data.vlaanderen.be/ns/generiek/court",
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
+          "range": {
+            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Court",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "en": "Court"
+            },
+            "applicationProfileLabel": {
+              "en": "Court"
             }
           },
           "minCount": "0",
@@ -3527,6 +3835,79 @@
       ]
     },
     {
+      "id": "https://data.vlaanderen.be/ns/generiek/Register",
+      "vocabularyLabel": {
+        "en": "Register"
+      },
+      "applicationProfileLabel": {
+        "en": "Register"
+      },
+      "vocabularyDefinition": {
+        "en": "Continuously maintained list of data, persons or things."
+      },
+      "applicationProfileDefinition": {
+        "en": "Continuously maintained list of data, persons or things."
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+      "properties": [
+        {
+          "id": "http://purl.org/dc/terms/date",
+          "vocabularyLabel": {
+            "en": "date"
+          },
+          "applicationProfileLabel": {
+            "en": "date"
+          },
+          "applicationProfileDefinition": {
+            "en": "Date of entry in the register."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://data.vlaanderen.be/ns/generiek/Register",
+          "range": {
+            "id": "http://www.w3.org/2001/XMLSchema#date",
+            "listedInDocument": false,
+            "vocabularyLabel": {
+              "en": "Date"
+            },
+            "applicationProfileLabel": {
+              "en": "Date"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
+          "id": "http://purl.org/dc/terms/type",
+          "vocabularyLabel": {
+            "en": "type"
+          },
+          "applicationProfileLabel": {
+            "en": "type"
+          },
+          "applicationProfileDefinition": {
+            "en": "Nature of the register."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://data.vlaanderen.be/ns/generiek/Register",
+          "range": {
+            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#RegisterType",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "en": "RegisterType"
+            },
+            "applicationProfileLabel": {
+              "en": "RegisterType"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        }
+      ]
+    },
+    {
       "id": "https://vocab.belgif.be/ns/person#RegisteredPerson",
       "vocabularyLabel": {
         "en": "RegisteredPerson"
@@ -4139,6 +4520,73 @@
       },
       "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "id": "https://vocab.belgif.be/ns/person#Transcription",
+      "vocabularyLabel": {
+        "en": "Transcription"
+      },
+      "applicationProfileLabel": {
+        "en": "Transcription"
+      },
+      "vocabularyDefinition": {
+        "en": "Formal registration of a legal document in an official register."
+      },
+      "applicationProfileDefinition": {
+        "en": "Formal registration of a legal document in an official register."
+      },
+      "vocabularyUsageNote": {
+        "en": "In this context, it concerns a legal act or a judgment, for example a divorce judgment issued by a court. The official register referred to is the civil status register."
+      },
+      "applicationProfileUsageNote": {
+        "en": "In this context, it concerns a legal act or a judgment, for example a divorce judgment issued by a court. The official register referred to is the civil status register."
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+      "properties": [
+        {
+          "id": "http://purl.org/dc/terms/date",
+          "vocabularyLabel": {
+            "en": "date"
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://vocab.belgif.be/ns/person#Transcription",
+          "range": {
+            "id": "http://www.w3.org/2001/XMLSchema#date",
+            "listedInDocument": false,
+            "vocabularyLabel": {
+              "en": "Date"
+            },
+            "applicationProfileLabel": {
+              "en": "Date"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
+          "id": "http://purl.org/dc/terms/spatial",
+          "vocabularyLabel": {
+            "en": "place"
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://vocab.belgif.be/ns/person#Transcription",
+          "range": {
+            "id": "http://purl.org/dc/terms/Location",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "en": "Location"
+            },
+            "applicationProfileLabel": {
+              "en": "Location"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        }
+      ]
     },
     {
       "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Version",

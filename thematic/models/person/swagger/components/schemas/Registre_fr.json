@@ -1,0 +1,26 @@
+{
+  "title": "Registre",
+  "type": "object",
+  "description": "Liste de données, de personnes ou de choses tenue à jour en permanence.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Registre)",
+      "pattern": "^Registre$",
+      "default": "Registre"
+    },
+    "date": {
+      "$ref": "#/components/schemas/Registre.date"
+    },
+    "type": {
+      "$ref": "#/components/schemas/RegisterType"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

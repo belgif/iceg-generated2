@@ -141,7 +141,7 @@
     }
   },
   "@id": "https://belgif.github.io/thematic/models/person",
-  "generatedAtTime": "2026-12-10T23:20:31.658Z",
+  "generatedAtTime": "2026-12-11T01:25:02.657Z",
   "packages": [
     {
       "@id": "urn:oslo-toolchain:e78b788da5cd5d1be4b431d37b2562371a32fc9f4b771b54e1eedf37e5f6517c",
@@ -352,6 +352,18 @@
           "@id": "urn:oslo-toolchain:7dd29a07a7ad34ebbe5d3a2baa7a5e375477eccba6821f28ea06b3aff745f743"
         }
       ],
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "@id": "urn:oslo-toolchain:1b14e3afdffc8e7395b90df7494498fd159a25f4d8d0072e954def9a2d01e0ba",
+      "@type": "Class",
+      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#DeclarationType",
+      "diagramLabel": [
+        {
+          "@value": "DeclarationType"
+        }
+      ],
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
@@ -1303,7 +1315,7 @@
       "scope": "https://data.vlaanderen.be/id/concept/scope/External",
       "parent": [
         {
-          "@id": "urn:oslo-toolchain:e8c215480c30b769cc006325528b2f49c4a828ee174eb4d7d20e2e966e05c2a1"
+          "@id": "urn:oslo-toolchain:c1fa4d36f0d59e594dfbcef52246d9400d4cbb320aa94cc742491a34f6f99397"
         }
       ],
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
@@ -2018,6 +2030,244 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
+      "@id": "urn:oslo-toolchain:b569ba52f747c3ef029e9c517a24924600095c2ff40c5277d2d5381c2dc1d8e3",
+      "@type": "Class",
+      "assignedURI": "https://data.vlaanderen.be/ns/generiek/Act",
+      "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "Akte"
+        },
+        {
+          "@language": "en",
+          "@value": "Act"
+        },
+        {
+          "@language": "fr",
+          "@value": "Acte"
+        }
+      ],
+      "diagramLabel": [
+        {
+          "@value": "Act"
+        }
+      ],
+      "vocDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Officieel document dat een feit vaststelt of registreert."
+        },
+        {
+          "@language": "fr",
+          "@value": "Document officiel qui constate ou enregistre un fait."
+        },
+        {
+          "@language": "en",
+          "@value": "Official document that establishes or records a fact."
+        }
+      ],
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "parent": [
+        {
+          "@id": "urn:oslo-toolchain:a496e8b89aec6985708259e41bc32782cb6b98ec8900ca570ebcd8bbf2b7dd72"
+        }
+      ],
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "@id": "urn:oslo-toolchain:a496e8b89aec6985708259e41bc32782cb6b98ec8900ca570ebcd8bbf2b7dd72",
+      "@type": "Class",
+      "assignedURI": "http://xmlns.com/foaf/0.1/Document",
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "Document"
+        },
+        {
+          "@language": "en",
+          "@value": "Document"
+        },
+        {
+          "@language": "fr",
+          "@value": "Document"
+        }
+      ],
+      "diagramLabel": [
+        {
+          "@value": "Document"
+        }
+      ],
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Informatie vastgelegd op een gegevensdrager."
+        },
+        {
+          "@language": "en",
+          "@value": "Information recorded on a data carrier."
+        },
+        {
+          "@language": "fr",
+          "@value": "Information consignée sur un support de données."
+        }
+      ],
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "@id": "urn:oslo-toolchain:7e25de6d094c006d945d7672fcb61cb9f5b312da4f2a9bdadb0540e971a60c13",
+      "@type": "Class",
+      "assignedURI": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
+      "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "JuridischeUitspraakDocument"
+        },
+        {
+          "@language": "fr",
+          "@value": "DocumentDecisionJuridique"
+        },
+        {
+          "@language": "en",
+          "@value": "LegalDecisionDocument"
+        }
+      ],
+      "diagramLabel": [
+        {
+          "@value": "LegalDecisionDocument"
+        }
+      ],
+      "vocDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Document dat de beslissing van een rechterlijke instantie vastlegt."
+        },
+        {
+          "@language": "en",
+          "@value": "Document recording a decision made by a judicial authority."
+        },
+        {
+          "@language": "fr",
+          "@value": "Document consignant la décision d'une autorité judiciaire."
+        }
+      ],
+      "vocUsageNote": [
+        {
+          "@language": "nl",
+          "@value": "Kan verschillende vormen aannemen,bijvoorbeeld een vonnis,arrest,beschikking."
+        },
+        {
+          "@language": "en",
+          "@value": "May take various forms, such as a judgment, an appellate judgment or a court order."
+        },
+        {
+          "@language": "fr",
+          "@value": "Peut prendre différentes formes, notamment un jugement, un arrêt ou une ordonnance."
+        }
+      ],
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "parent": [
+        {
+          "@id": "urn:oslo-toolchain:a496e8b89aec6985708259e41bc32782cb6b98ec8900ca570ebcd8bbf2b7dd72"
+        }
+      ],
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "@id": "urn:oslo-toolchain:74d51a82cbe320e2818cbd59348b8531ac86b9ad9bb0bb21a422bc8305d445c9",
+      "@type": "Class",
+      "assignedURI": "https://data.vlaanderen.be/ns/generiek/Register",
+      "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "Register"
+        },
+        {
+          "@language": "fr",
+          "@value": "Registre"
+        },
+        {
+          "@language": "en",
+          "@value": "Register"
+        }
+      ],
+      "diagramLabel": [
+        {
+          "@value": "Register"
+        }
+      ],
+      "vocDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Doorlopend bijgehouden opsomming van gegevens,personen of zaken."
+        },
+        {
+          "@language": "en",
+          "@value": "Continuously maintained list of data, persons or things."
+        },
+        {
+          "@language": "fr",
+          "@value": "Liste de données, de personnes ou de choses tenue à jour en permanence."
+        }
+      ],
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "@id": "urn:oslo-toolchain:c1ae0cebfa89f3bd7ea89cda14d010cfce7febd37d1d8b28502d161879ae1922",
+      "@type": "Class",
+      "assignedURI": "https://vocab.belgif.be/ns/person#Transcription",
+      "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "Overschrijving"
+        },
+        {
+          "@language": "fr",
+          "@value": "Transcription"
+        },
+        {
+          "@language": "en",
+          "@value": "Transcription"
+        }
+      ],
+      "diagramLabel": [
+        {
+          "@value": "Transcription"
+        }
+      ],
+      "vocDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Formele opname van een juridisch document in een officieel Register."
+        },
+        {
+          "@language": "en",
+          "@value": "Formal registration of a legal document in an official register."
+        },
+        {
+          "@language": "fr",
+          "@value": "Inscription formelle d'un document juridique dans un registre officiel."
+        }
+      ],
+      "vocUsageNote": [
+        {
+          "@language": "nl",
+          "@value": "In deze context van een akte of vonnis. bijvoorbeeld de Uitspraak van de rechtbank bij echtscheiding. Het officieel register waarvan sprake is dan het Register van de Burgerlijke Stand."
+        },
+        {
+          "@language": "en",
+          "@value": "In this context, it concerns a legal act or a judgment, for example a divorce judgment issued by a court. The official register referred to is the civil status register."
+        },
+        {
+          "@language": "fr",
+          "@value": "Dans ce contexte, il s'agit d'un acte ou d'un jugement, par exemple un jugement de divorce prononcé par un tribunal. Le registre officiel auquel il est fait référence est le registre de l'état civil."
+        }
+      ],
+      "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
       "@id": "urn:oslo-toolchain:4fdbe840425f3cad951e5054a7a02fd2476b7278b27c3197ccb4242d294a31f6",
       "@type": "Class",
       "assignedURI": "https://data.vlaanderen.be/ns/persoon#Inwonerschap",
@@ -2063,6 +2313,18 @@
       ],
       "scope": "https://data.vlaanderen.be/id/concept/scope/External",
       "codelist": "http://vocab.belgif.be/auth/be-theme/CivilState",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "@id": "urn:oslo-toolchain:dfbe592729bf461a6948188a2e3118a6cb6b725eb0b4f46e0a9e0e9b576627a3",
+      "@type": "Class",
+      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Court",
+      "diagramLabel": [
+        {
+          "@value": "Court"
+        }
+      ],
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
@@ -4765,6 +5027,228 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
+      "@id": "urn:oslo-toolchain:11439ebe6c48288d3716823bc95d764397e5d7e4a8346dc3450634dbd3446b5e",
+      "@type": "http://www.w3.org/2002/07/owl#DatatypeProperty",
+      "assignedURI": "http://purl.org/dc/terms/issued",
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "datum"
+        },
+        {
+          "@language": "en",
+          "@value": "date"
+        },
+        {
+          "@language": "fr",
+          "@value": "date"
+        }
+      ],
+      "diagramLabel": [
+        {
+          "@value": "date"
+        }
+      ],
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Datum waarop de Akte is verleden."
+        },
+        {
+          "@language": "en",
+          "@value": "Date on which the act was drawn up."
+        },
+        {
+          "@language": "fr",
+          "@value": "Date à laquelle l'acte a été dressé."
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:b569ba52f747c3ef029e9c517a24924600095c2ff40c5277d2d5381c2dc1d8e3"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:474715019"
+      },
+      "minCount": {
+        "@value": "0",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "maxCount": {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "@id": "urn:oslo-toolchain:20ed73c735a96061fcb8b851fe24478f7958c13a1a041fb6c177cdf1c1670eaa",
+      "@type": "http://www.w3.org/2002/07/owl#DatatypeProperty",
+      "assignedURI": "http://purl.org/dc/terms/date",
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "datum"
+        }
+      ],
+      "diagramLabel": [
+        {
+          "@value": "date"
+        }
+      ],
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Datum waarop deJuridischeBeslissing is genomen."
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:7e25de6d094c006d945d7672fcb61cb9f5b312da4f2a9bdadb0540e971a60c13"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:474715019"
+      },
+      "minCount": {
+        "@value": "0",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "maxCount": {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "@id": "urn:oslo-toolchain:2ba2a8865023335fe3648e1c9c6333bfa1ace5a3a60c1bbb0e2aec06add3f5ae",
+      "@type": "http://www.w3.org/2002/07/owl#DatatypeProperty",
+      "assignedURI": "http://purl.org/dc/terms/date",
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "datum"
+        },
+        {
+          "@language": "en",
+          "@value": "date"
+        },
+        {
+          "@language": "fr",
+          "@value": "date"
+        }
+      ],
+      "diagramLabel": [
+        {
+          "@value": "date"
+        }
+      ],
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Datum van opname in het Register."
+        },
+        {
+          "@language": "en",
+          "@value": "Date of entry in the register."
+        },
+        {
+          "@language": "fr",
+          "@value": "Date d'inscription dans le registre."
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:74d51a82cbe320e2818cbd59348b8531ac86b9ad9bb0bb21a422bc8305d445c9"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:474715019"
+      },
+      "minCount": {
+        "@value": "0",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "maxCount": {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "@id": "urn:oslo-toolchain:c3b202374efbd89456a02b66d3058c3889ce6767ddbb177f87aa8167ad7ac270",
+      "@type": "http://www.w3.org/2002/07/owl#DatatypeProperty",
+      "assignedURI": "http://purl.org/dc/terms/date",
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "datum"
+        }
+      ],
+      "diagramLabel": [
+        {
+          "@value": "date"
+        }
+      ],
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Datum waarop de Overschrijving plaatsvindt."
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:c1ae0cebfa89f3bd7ea89cda14d010cfce7febd37d1d8b28502d161879ae1922"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:474715019"
+      },
+      "minCount": {
+        "@value": "0",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "maxCount": {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "@id": "urn:oslo-toolchain:37b8290cb9a3c4327c11fdac6ac2cab6c1b21410ff8b80a1b945c71290089a79",
+      "@type": "http://www.w3.org/2002/07/owl#DatatypeProperty",
+      "assignedURI": "http://purl.org/dc/elements/1.1/description",
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "beschrijving"
+        }
+      ],
+      "diagramLabel": [
+        {
+          "@value": "beschrijving"
+        }
+      ],
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Beschrijving van het Document."
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:a496e8b89aec6985708259e41bc32782cb6b98ec8900ca570ebcd8bbf2b7dd72"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:1727880001"
+      },
+      "minCount": {
+        "@value": "0",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "maxCount": {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
       "@id": "urn:oslo-toolchain:239a79df4c485fb6da6a01d618b5b4650cfc2295fe9e635df7f6bf7c5db140a3",
       "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
       "assignedURI": "http://purl.org/dc/terms/creator",
@@ -6133,6 +6617,44 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
+      "@id": "urn:oslo-toolchain:6f3e9bc482455ead370733855eb8e9adbea84544e9729d29a770181d3e298acc",
+      "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "assignedURI": "https://vocab.belgif.be/ns/person#uitspraak",
+      "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "uitspraak"
+        }
+      ],
+      "diagramLabel": [
+        {
+          "@value": "uitspraak"
+        }
+      ],
+      "vocDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Verwijzing naar de Uitsprak van een rechtbank mbt het Overlijden."
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:60f97ab7283dfe46cf3aa47fe7bb8ed5a5e744a3ac8a82fd1f4e1a2bd80db64d"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:1b14e3afdffc8e7395b90df7494498fd159a25f4d8d0072e954def9a2d01e0ba"
+      },
+      "minCount": {
+        "@value": "0",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "maxCount": {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
       "@id": "urn:oslo-toolchain:940e0d173cea2e2d851ecc939a1364032bc70a52ee318cfbd461060ad35943e5",
       "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
       "assignedURI": "https://vocab.belgif.be/ns/person#bron",
@@ -7115,6 +7637,50 @@
         "@type": "http://www.w3.org/2001/XMLSchema#integer"
       },
       "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "@id": "urn:oslo-toolchain:7c6e1c1271fe5e0fecbcc7bd7d16488414c9b7a706dca4c1170116885f514b91",
+      "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "assignedURI": "https://vocab.belgif.be/ns/person#uitspraaktype",
+      "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "uitspraaktype"
+        }
+      ],
+      "diagramLabel": [
+        {
+          "@value": "uitspraaktype"
+        }
+      ],
+      "vocDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Soort Uitspraak."
+        }
+      ],
+      "vocUsageNote": [
+        {
+          "@language": "nl",
+          "@value": "In deze context of het een Uitspraak betreft die de Persoon overleden verklaart OF een eerdere Uitspraak in die zin ongedaan maakt."
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:60f97ab7283dfe46cf3aa47fe7bb8ed5a5e744a3ac8a82fd1f4e1a2bd80db64d"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:1b14e3afdffc8e7395b90df7494498fd159a25f4d8d0072e954def9a2d01e0ba"
+      },
+      "minCount": {
+        "@value": "0",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "maxCount": {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
@@ -8203,6 +8769,300 @@
         "@type": "http://www.w3.org/2001/XMLSchema#integer"
       },
       "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "@id": "urn:oslo-toolchain:efed0f0927fb0db4bb453e343c63713efc897a74a599b95f9e5f76d38a0ddfac",
+      "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "assignedURI": "https://data.vlaanderen.be/ns/generiek/register",
+      "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "register"
+        }
+      ],
+      "diagramLabel": [
+        {
+          "@value": "register"
+        }
+      ],
+      "vocDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Register waarin de Akte is opgenomen."
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:b569ba52f747c3ef029e9c517a24924600095c2ff40c5277d2d5381c2dc1d8e3"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:74d51a82cbe320e2818cbd59348b8531ac86b9ad9bb0bb21a422bc8305d445c9"
+      },
+      "minCount": {
+        "@value": "0",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "maxCount": {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "@id": "urn:oslo-toolchain:a1d4834621ee8f7cd4b856c10eeb39e9a49217944b38e98c83c0cec9fcfb9a88",
+      "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "assignedURI": "http://purl.org/dc/terms/spatial",
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "plaats"
+        }
+      ],
+      "diagramLabel": [
+        {
+          "@value": "place"
+        }
+      ],
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Plaats waar de Uitspraak plaatsvindt."
+        }
+      ],
+      "apUsageNote": [
+        {
+          "@language": "nl",
+          "@value": "In praktijk de (gemeente van) de rechtbank die de Uitspraak doet."
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:7e25de6d094c006d945d7672fcb61cb9f5b312da4f2a9bdadb0540e971a60c13"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:69cafdd8e0a222e68eaed78f7f63d63aaa49506a6ce462797d7372919c1cad2b"
+      },
+      "minCount": {
+        "@value": "0",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "maxCount": {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "@id": "urn:oslo-toolchain:ac3d279127af37f847a36dba9d38e7d48508a1ac206a08e34e080c5e3976926d",
+      "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "assignedURI": "https://data.vlaanderen.be/ns/generiek/court",
+      "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "rechtbank"
+        }
+      ],
+      "diagramLabel": [
+        {
+          "@value": "court"
+        }
+      ],
+      "vocDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Rechtbank die de Beslissing heeft genomen."
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:7e25de6d094c006d945d7672fcb61cb9f5b312da4f2a9bdadb0540e971a60c13"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:dfbe592729bf461a6948188a2e3118a6cb6b725eb0b4f46e0a9e0e9b576627a3"
+      },
+      "minCount": {
+        "@value": "0",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "maxCount": {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "@id": "urn:oslo-toolchain:f413e266cb88c8ca2b5bb01ef61695c197c2a9eb8c90f2a29aa34b4763d458c4",
+      "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "assignedURI": "http://purl.org/dc/terms/type",
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "type"
+        },
+        {
+          "@language": "en",
+          "@value": "type"
+        },
+        {
+          "@language": "fr",
+          "@value": "type"
+        }
+      ],
+      "diagramLabel": [
+        {
+          "@value": "type"
+        }
+      ],
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Aard van het Register."
+        },
+        {
+          "@language": "en",
+          "@value": "Nature of the register."
+        },
+        {
+          "@language": "fr",
+          "@value": "Nature du registre."
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:74d51a82cbe320e2818cbd59348b8531ac86b9ad9bb0bb21a422bc8305d445c9"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:4da6509f680b0d8a0ce4f7b141064294e002b35d0245cfcc67b3b7c3dafac4ca"
+      },
+      "minCount": {
+        "@value": "0",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "maxCount": {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "@id": "urn:oslo-toolchain:75ea2eed41ded28b7e3229cfe015670255c39c6f100149fe9f8b28bafe0042e9",
+      "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "assignedURI": "http://purl.org/dc/terms/spatial",
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "plaats"
+        }
+      ],
+      "diagramLabel": [
+        {
+          "@value": "place"
+        }
+      ],
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Plaats waar de Overschrijving plaatsvindt."
+        }
+      ],
+      "apUsageNote": [
+        {
+          "@language": "nl",
+          "@value": "In praktijk de gemeente van het Register van de Burgerlijke Stand waarin de Uitspraak wordt overgeschreven."
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:c1ae0cebfa89f3bd7ea89cda14d010cfce7febd37d1d8b28502d161879ae1922"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:69cafdd8e0a222e68eaed78f7f63d63aaa49506a6ce462797d7372919c1cad2b"
+      },
+      "minCount": {
+        "@value": "0",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "maxCount": {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "@id": "urn:oslo-toolchain:9d20887076fb1071eb91496e1d3f57390511e77d3d7f55816ba10a8be1879158",
+      "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "assignedURI": "http://purl.org/dc/terms/subject",
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "onderwerp"
+        }
+      ],
+      "diagramLabel": [
+        {
+          "@value": "^onderwerp"
+        }
+      ],
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Datgene waarop het Document betrekking heeft."
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:a496e8b89aec6985708259e41bc32782cb6b98ec8900ca570ebcd8bbf2b7dd72"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:afba111454f3f017bf59444e49db26820656c211e2b276664f2e10985f4d5b9b"
+      },
+      "minCount": {
+        "@value": "0",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "maxCount": {
+        "@value": "*",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "@id": "urn:oslo-toolchain:4a4cb4bc421d4da29cb3b6ea56e67d2b33c1003d710af32a1d9534b799be1427",
+      "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "assignedURI": "http://www.w3.org/ns/adms#Identifier",
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "identificator"
+        }
+      ],
+      "diagramLabel": [
+        {
+          "@value": "identificator"
+        }
+      ],
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Identificator van het Document."
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:a496e8b89aec6985708259e41bc32782cb6b98ec8900ca570ebcd8bbf2b7dd72"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:6e347737fa078e4b64d2f2b4caf7b5cef4d051d413273fe9aa6fa3f91599040f"
+      },
+      "minCount": {
+        "@value": "0",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "maxCount": {
+        "@value": "*",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
@@ -10167,7 +11027,7 @@
       "@type": "http://www.w3.org/2002/07/owl#Class"
     },
     {
-      "@id": "urn:oslo-toolchain:e8c215480c30b769cc006325528b2f49c4a828ee174eb4d7d20e2e966e05c2a1",
+      "@id": "urn:oslo-toolchain:c1fa4d36f0d59e594dfbcef52246d9400d4cbb320aa94cc742491a34f6f99397",
       "assignedURI": "https://data.vlaanderen.be/ns/generiek#VersieVolgensTransactietijd",
       "apLabel": [
         {
@@ -10177,7 +11037,7 @@
       ],
       "diagramLabel": [
         {
-          "@value": "BELGIF-Generic::Version"
+          "@value": "Version"
         }
       ],
       "apDefinition": [
@@ -10313,6 +11173,12 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
+      "@id": "urn:oslo-toolchain:1b14e3afdffc8e7395b90df7494498fd159a25f4d8d0072e954def9a2d01e0ba",
+      "@type": "Enumeration",
+      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#DeclarationType",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
       "@id": "urn:oslo-toolchain:cee142282e22ca5e4bdc15bffed0f02966e6be87d9e2ea1e4aa2ee3e487a799f",
       "@type": "Enumeration",
       "assignedURI": "http://www.w3.org/2004/02/skos/core#Concept",
@@ -10418,6 +11284,12 @@
       "@id": "urn:oslo-toolchain:04e34be312ecde5301f14ffeb5916540d2a9e0773e3358830df1ba950bb5e8c1",
       "@type": "Enumeration",
       "assignedURI": "http://www.w3.org/2004/02/skos/core#Concept",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "@id": "urn:oslo-toolchain:dfbe592729bf461a6948188a2e3118a6cb6b725eb0b4f46e0a9e0e9b576627a3",
+      "@type": "Enumeration",
+      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Court",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {

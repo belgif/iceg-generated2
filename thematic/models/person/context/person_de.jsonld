@@ -4,9 +4,11 @@
     "AlternativeNameType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#AlternativeNameType",
     "BurialType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#BurialType",
     "CertificateType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CertificateType",
+    "Court": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Court",
     "CredentialType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CredentialType",
     "Date": "http://www.w3.org/2001/XMLSchema#date",
     "DateTime": "http://www.w3.org/2001/XMLSchema#dateTime",
+    "DeclarationType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#DeclarationType",
     "EnterYourTranslationHere": "http://www.w3.org/2004/02/skos/core#Concept",
     "EnterYourTranslationHere.enterYourTranslationHere": {
       "@id": "http://www.w3.org/2006/time#inDateTime",
@@ -33,7 +35,7 @@
       "@type": "@id"
     },
     "enterYourTranslationHere": {
-      "@id": "https://vocab.belgif.be/ns/person#descentType",
+      "@id": "http://purl.org/dc/terms/type",
       "@type": "@id"
     },
     "identity": {

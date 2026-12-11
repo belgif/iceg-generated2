@@ -1,0 +1,14 @@
+{
+  "title": "Court",
+  "type": "object",
+  "description": "Enumeratie van Court",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    }
+  },
+  "required": [
+    "@id"
+  ]
+}

@@ -1,5 +1,6 @@
 {
   "@context": {
+    "Act": "https://data.vlaanderen.be/ns/generiek/Act",
     "AdministrativeStatus": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#AdministrativeStatus",
     "Agent": "http://purl.org/dc/terms/Agent",
     "AlternativeName": "https://vocab.belgif.be/ns/person#AlternativeName",
@@ -23,12 +24,15 @@
     "Cohabitation": "https://vocab.belgif.be/ns/person#Cohabitation",
     "ContactPoint": "https://schema.org/ContactPoint",
     "Contract": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractsContract",
+    "Court": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Court",
     "CredentialSubject": "https://vocab.belgif.be/ns/person#CredentialSubject",
     "CredentialType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CredentialType",
     "Date": "http://www.w3.org/2001/XMLSchema#date",
     "DateTime": "http://www.w3.org/2001/XMLSchema#dateTime",
     "Death": "http://purl.org/vocab/bio/0.1/Death",
+    "DeclarationType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#DeclarationType",
     "Descent": "https://vocab.belgif.be/ns/person#Descent",
+    "Document": "http://xmlns.com/foaf/0.1/Document",
     "Domiciliation": "https://vocab.belgif.be/ns/person#Domiciliation",
     "Filiationtype": "http://www.w3.org/2004/02/skos/core#Concept",
     "ForeignAddress": "https://vocab.belgif.be/ns/person#ForeignAddress",
@@ -56,6 +60,7 @@
     "Instant": "http://www.w3.org/2006/time#Instant",
     "Jurisdiction": "http://purl.org/dc/terms/Jurisdiction",
     "LangString": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+    "LegalDecisionDocument": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
     "LegalStayAddress": "https://vocab.belgif.be/ns/person#LegalStayAddress",
     "LifeEvent": "http://purl.org/vocab/bio/0.1/event",
     "LifeEvent.date": {
@@ -110,6 +115,11 @@
     "PlaceOfResidence": "https://vocab.belgif.be/ns/person#PlaceOfResidence",
     "ProperInterval": "http://www.w3.org/2006/time#ProperInterval",
     "ReferenceAddress": "https://vocab.belgif.be/ns/person#ReferenceAddress",
+    "Register": "https://data.vlaanderen.be/ns/generiek/Register",
+    "Register.date": {
+      "@id": "http://purl.org/dc/terms/date",
+      "@type": "http://www.w3.org/2001/XMLSchema#date"
+    },
     "RegisterType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#RegisterType",
     "RegisteredPerson": "https://vocab.belgif.be/ns/person#RegisteredPerson",
     "RegisteredPerson.credential": {
@@ -152,6 +162,7 @@
       "@type": "@id"
     },
     "TitleType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#TitleType",
+    "Transcription": "https://vocab.belgif.be/ns/person#Transcription",
     "URI": "http://www.w3.org/2001/XMLSchema#anyURI",
     "Version": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Version",
     "Version.reason": {
@@ -400,7 +411,7 @@
       "@type": "http://www.w3.org/2000/01/rdf-schema#Literal"
     },
     "type": {
-      "@id": "http://purl.org/dc/elements/1.1/type",
+      "@id": "http://purl.org/dc/terms/type",
       "@type": "@id"
     },
     "website": {

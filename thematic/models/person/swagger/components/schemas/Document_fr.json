@@ -1,0 +1,20 @@
+{
+  "title": "Document",
+  "type": "object",
+  "description": "Information consignée sur un support de données.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Document)",
+      "pattern": "^Document$",
+      "default": "Document"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

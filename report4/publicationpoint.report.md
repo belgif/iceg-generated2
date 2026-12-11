@@ -1,3 +1,3 @@
 | Execution | Existence | Support |
 | --- | --- | --- |
-| [commit 787291fd1af43b4c47a040a63ee20d8c67e096f7](https://github.com/belgif/iceg-publication2/commit/787291fd1af43b4c47a040a63ee20d8c67e096f7) | [&#9729;](/report4/existence_publicationpoints.report.md)| [&#9728;](/report4/support_publicationpoints.report.md)|
+| [commit 518a89d0cb68e18aa33ab33b48f8e18e8fa356ef](https://github.com/belgif/iceg-publication2/commit/518a89d0cb68e18aa33ab33b48f8e18e8fa356ef) | [&#9729;](/report4/existence_publicationpoints.report.md)| [&#9728;](/report4/support_publicationpoints.report.md)|

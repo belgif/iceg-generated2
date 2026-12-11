@@ -1,0 +1,20 @@
+{
+  "title": "LegalDecisionDocument",
+  "type": "object",
+  "description": "Document recording a decision made by a judicial authority.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse LegalDecisionDocument)",
+      "pattern": "^LegalDecisionDocument$",
+      "default": "LegalDecisionDocument"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

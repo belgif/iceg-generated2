@@ -1,5 +1,6 @@
 {
   "@context": {
+    "Acte": "https://data.vlaanderen.be/ns/generiek/Act",
     "AdministrativeStatus": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#AdministrativeStatus",
     "AdresseBelge": "http://vocab.belgif.be/ns/location#Address",
     "AdresseD'AbsenceTemporaire": "https://vocab.belgif.be/ns/person#TemporaryAbscenceAddress",
@@ -19,16 +20,20 @@
     "Contrat": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractsContract",
     "ContratD’ObsèQues": "https://vocab.belgif.be/ns/person#FuneralContract",
     "CoordonnéS": "https://schema.org/ContactPoint",
+    "Court": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Court",
     "CredentialSubject": "https://vocab.belgif.be/ns/person#CredentialSubject",
     "CredentialType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CredentialType",
     "Date": "http://www.w3.org/2001/XMLSchema#date",
     "DateEtHeureGéNéRalesDescription": "http://www.w3.org/2006/time#GeneralDateTimeDescription",
     "DateTime": "http://www.w3.org/2001/XMLSchema#dateTime",
+    "DeclarationType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#DeclarationType",
     "Descendance": "https://vocab.belgif.be/ns/person#Descent",
     "Descendance.enterYourTranslationHere": {
       "@id": "https://vocab.belgif.be/ns/person#descentType",
       "@type": "@id"
     },
+    "Document": "http://xmlns.com/foaf/0.1/Document",
+    "DocumentDecisionJuridique": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
     "Domicile": "https://vocab.belgif.be/ns/person#Domiciliation",
     "DéClaration": "https://vocab.belgif.be/ns/person#Statement",
     "DéClaration.date": {
@@ -136,6 +141,11 @@
     },
     "PéRiode": "http://www.w3.org/2006/time#ProperInterval",
     "RegisterType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#RegisterType",
+    "Registre": "https://data.vlaanderen.be/ns/generiek/Register",
+    "Registre.date": {
+      "@id": "http://purl.org/dc/terms/date",
+      "@type": "http://www.w3.org/2001/XMLSchema#date"
+    },
     "RelationDeMenage": "https://vocab.belgif.be/ns/person#HouseholdRelation",
     "ResidencyStatus": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#ResidencyStatus",
     "Resource": "http://www.w3.org/2000/01/rdf-schema#Resource",
@@ -153,6 +163,7 @@
       "@id": "http://purl.org/dc/terms/type",
       "@type": "@id"
     },
+    "Transcription": "https://vocab.belgif.be/ns/person#Transcription",
     "URI": "http://www.w3.org/2001/XMLSchema#anyURI",
     "ValeurStructuréE": "https://schema.org/StructuredValue",
     "ValeurStructuréE.nom": {
@@ -420,7 +431,7 @@
       "@type": "@id"
     },
     "type": {
-      "@id": "http://purl.org/dc/elements/1.1/type",
+      "@id": "http://purl.org/dc/terms/type",
       "@type": "@id"
     },
     "téLéPhone": {

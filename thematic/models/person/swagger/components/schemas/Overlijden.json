@@ -13,8 +13,14 @@
       "pattern": "^Overlijden$",
       "default": "Overlijden"
     },
+    "uitspraak": {
+      "$ref": "#/components/schemas/DeclarationType"
+    },
     "brontype": {
       "$ref": "#/components/schemas/SourceType"
+    },
+    "uitspraaktype": {
+      "$ref": "#/components/schemas/DeclarationType"
     },
     "datum": {
       "$ref": "#/components/schemas/Moment"

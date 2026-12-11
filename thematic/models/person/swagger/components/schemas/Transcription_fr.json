@@ -1,0 +1,20 @@
+{
+  "title": "Transcription",
+  "type": "object",
+  "description": "Inscription formelle d'un document juridique dans un registre officiel.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Transcription)",
+      "pattern": "^Transcription$",
+      "default": "Transcription"
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

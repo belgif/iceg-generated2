@@ -119,6 +119,20 @@
           "@id"
         ]
       },
+      "DeclarationType": {
+        "title": "DeclarationType",
+        "type": "object",
+        "description": "Enumeratie van DeclarationType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
       "SourceType": {
         "title": "SourceType",
         "type": "object",
@@ -235,6 +249,20 @@
         "title": "PassportType",
         "type": "object",
         "description": "Enumeratie van PassportType",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "Court": {
+        "title": "Court",
+        "type": "object",
+        "description": "Enumeratie van Court",
         "properties": {
           "@id": {
             "type": "string",
@@ -749,6 +777,127 @@
               "$ref": "#/components/schemas/Nom.nomDeFamille"
             },
             "minItems": 1
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Acte.date": {
+        "title": "Acte.date",
+        "description": "Date à laquelle l'acte a été dressé.",
+        "type": "string",
+        "format": "date"
+      },
+      "Acte": {
+        "title": "Acte",
+        "type": "object",
+        "description": "Document officiel qui constate ou enregistre un fait.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Acte)",
+            "pattern": "^Acte$",
+            "default": "Acte"
+          },
+          "date": {
+            "$ref": "#/components/schemas/Acte.date"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "DocumentDecisionJuridique": {
+        "title": "DocumentDecisionJuridique",
+        "type": "object",
+        "description": "Document consignant la décision d'une autorité judiciaire.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse DocumentDecisionJuridique)",
+            "pattern": "^DocumentDecisionJuridique$",
+            "default": "DocumentDecisionJuridique"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Registre.date": {
+        "title": "Registre.date",
+        "description": "Date d'inscription dans le registre.",
+        "type": "string",
+        "format": "date"
+      },
+      "Registre": {
+        "title": "Registre",
+        "type": "object",
+        "description": "Liste de données, de personnes ou de choses tenue à jour en permanence.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Registre)",
+            "pattern": "^Registre$",
+            "default": "Registre"
+          },
+          "date": {
+            "$ref": "#/components/schemas/Registre.date"
+          },
+          "type": {
+            "$ref": "#/components/schemas/RegisterType"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Transcription": {
+        "title": "Transcription",
+        "type": "object",
+        "description": "Inscription formelle d'un document juridique dans un registre officiel.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Transcription)",
+            "pattern": "^Transcription$",
+            "default": "Transcription"
+          }
+        },
+        "required": [
+          "@type"
+        ]
+      },
+      "Document": {
+        "title": "Document",
+        "type": "object",
+        "description": "Information consignée sur un support de données.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Document)",
+            "pattern": "^Document$",
+            "default": "Document"
           }
         },
         "required": [
@@ -2436,6 +2585,13 @@
           "id": "$response.body#/Contrat.lieu/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Lieu` op te halen."
+      },
+      "Registre.type": {
+        "operationId": "RegistreGET",
+        "parameters": {
+          "id": "$response.body#/Registre.type/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `RegisterType` op te halen."
       },
       "ÉVéNementDeVie.date": {
         "operationId": "ÉVéNementDeVieGET",

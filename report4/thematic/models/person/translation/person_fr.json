@@ -1,6 +1,6 @@
 {
   "@id": "https://belgif.github.io/thematic/models/person",
-  "generatedAtTime": "2026-12-10T23:20:31.658Z",
+  "generatedAtTime": "2026-12-11T01:25:02.657Z",
   "classes": [
     {
       "@id": "urn:oslo-toolchain:d0fac78336bcdf6ae69dc7c5da50ed9cc7b1cd8e969a12b8336142000b6c0cb1",
@@ -147,6 +147,10 @@
           "@value": "Het doodgaan van een Persoon."
         }
       ]
+    },
+    {
+      "@id": "urn:oslo-toolchain:1b14e3afdffc8e7395b90df7494498fd159a25f4d8d0072e954def9a2d01e0ba",
+      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#DeclarationType"
     },
     {
       "@id": "urn:oslo-toolchain:69cafdd8e0a222e68eaed78f7f63d63aaa49506a6ce462797d7372919c1cad2b",
@@ -1319,6 +1323,194 @@
       ]
     },
     {
+      "@id": "urn:oslo-toolchain:b569ba52f747c3ef029e9c517a24924600095c2ff40c5277d2d5381c2dc1d8e3",
+      "assignedURI": "https://data.vlaanderen.be/ns/generiek/Act",
+      "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "Akte"
+        },
+        {
+          "@language": "en",
+          "@value": "Act"
+        },
+        {
+          "@language": "fr",
+          "@value": "Acte"
+        }
+      ],
+      "vocDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Officieel document dat een feit vaststelt of registreert."
+        },
+        {
+          "@language": "fr",
+          "@value": "Document officiel qui constate ou enregistre un fait."
+        },
+        {
+          "@language": "en",
+          "@value": "Official document that establishes or records a fact."
+        }
+      ]
+    },
+    {
+      "@id": "urn:oslo-toolchain:a496e8b89aec6985708259e41bc32782cb6b98ec8900ca570ebcd8bbf2b7dd72",
+      "assignedURI": "http://xmlns.com/foaf/0.1/Document",
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "Document"
+        },
+        {
+          "@language": "en",
+          "@value": "Document"
+        },
+        {
+          "@language": "fr",
+          "@value": "Document"
+        }
+      ],
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Informatie vastgelegd op een gegevensdrager."
+        },
+        {
+          "@language": "en",
+          "@value": "Information recorded on a data carrier."
+        },
+        {
+          "@language": "fr",
+          "@value": "Information consignée sur un support de données."
+        }
+      ]
+    },
+    {
+      "@id": "urn:oslo-toolchain:7e25de6d094c006d945d7672fcb61cb9f5b312da4f2a9bdadb0540e971a60c13",
+      "assignedURI": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
+      "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "JuridischeUitspraakDocument"
+        },
+        {
+          "@language": "fr",
+          "@value": "DocumentDecisionJuridique"
+        },
+        {
+          "@language": "en",
+          "@value": "LegalDecisionDocument"
+        }
+      ],
+      "vocDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Document dat de beslissing van een rechterlijke instantie vastlegt."
+        },
+        {
+          "@language": "en",
+          "@value": "Document recording a decision made by a judicial authority."
+        },
+        {
+          "@language": "fr",
+          "@value": "Document consignant la décision d'une autorité judiciaire."
+        }
+      ],
+      "vocUsageNote": [
+        {
+          "@language": "nl",
+          "@value": "Kan verschillende vormen aannemen,bijvoorbeeld een vonnis,arrest,beschikking."
+        },
+        {
+          "@language": "en",
+          "@value": "May take various forms, such as a judgment, an appellate judgment or a court order."
+        },
+        {
+          "@language": "fr",
+          "@value": "Peut prendre différentes formes, notamment un jugement, un arrêt ou une ordonnance."
+        }
+      ]
+    },
+    {
+      "@id": "urn:oslo-toolchain:74d51a82cbe320e2818cbd59348b8531ac86b9ad9bb0bb21a422bc8305d445c9",
+      "assignedURI": "https://data.vlaanderen.be/ns/generiek/Register",
+      "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "Register"
+        },
+        {
+          "@language": "fr",
+          "@value": "Registre"
+        },
+        {
+          "@language": "en",
+          "@value": "Register"
+        }
+      ],
+      "vocDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Doorlopend bijgehouden opsomming van gegevens,personen of zaken."
+        },
+        {
+          "@language": "en",
+          "@value": "Continuously maintained list of data, persons or things."
+        },
+        {
+          "@language": "fr",
+          "@value": "Liste de données, de personnes ou de choses tenue à jour en permanence."
+        }
+      ]
+    },
+    {
+      "@id": "urn:oslo-toolchain:c1ae0cebfa89f3bd7ea89cda14d010cfce7febd37d1d8b28502d161879ae1922",
+      "assignedURI": "https://vocab.belgif.be/ns/person#Transcription",
+      "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "Overschrijving"
+        },
+        {
+          "@language": "fr",
+          "@value": "Transcription"
+        },
+        {
+          "@language": "en",
+          "@value": "Transcription"
+        }
+      ],
+      "vocDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Formele opname van een juridisch document in een officieel Register."
+        },
+        {
+          "@language": "en",
+          "@value": "Formal registration of a legal document in an official register."
+        },
+        {
+          "@language": "fr",
+          "@value": "Inscription formelle d'un document juridique dans un registre officiel."
+        }
+      ],
+      "vocUsageNote": [
+        {
+          "@language": "nl",
+          "@value": "In deze context van een akte of vonnis. bijvoorbeeld de Uitspraak van de rechtbank bij echtscheiding. Het officieel register waarvan sprake is dan het Register van de Burgerlijke Stand."
+        },
+        {
+          "@language": "en",
+          "@value": "In this context, it concerns a legal act or a judgment, for example a divorce judgment issued by a court. The official register referred to is the civil status register."
+        },
+        {
+          "@language": "fr",
+          "@value": "Dans ce contexte, il s'agit d'un acte ou d'un jugement, par exemple un jugement de divorce prononcé par un tribunal. Le registre officiel auquel il est fait référence est le registre de l'état civil."
+        }
+      ]
+    },
+    {
       "@id": "urn:oslo-toolchain:4fdbe840425f3cad951e5054a7a02fd2476b7278b27c3197ccb4242d294a31f6",
       "assignedURI": "https://data.vlaanderen.be/ns/persoon#Inwonerschap",
       "apLabel": [
@@ -1355,6 +1547,10 @@
           "@value": "Enter your translation here"
         }
       ]
+    },
+    {
+      "@id": "urn:oslo-toolchain:dfbe592729bf461a6948188a2e3118a6cb6b725eb0b4f46e0a9e0e9b576627a3",
+      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Court"
     },
     {
       "@id": "urn:oslo-toolchain:ab222e45ac119a6bd697e87b88540dbe9511e9531afe6de39dbd0c2e19bc0f68",
@@ -3095,6 +3291,142 @@
       ]
     },
     {
+      "@id": "urn:oslo-toolchain:11439ebe6c48288d3716823bc95d764397e5d7e4a8346dc3450634dbd3446b5e",
+      "assignedURI": "http://purl.org/dc/terms/issued",
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "datum"
+        },
+        {
+          "@language": "en",
+          "@value": "date"
+        },
+        {
+          "@language": "fr",
+          "@value": "date"
+        }
+      ],
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Datum waarop de Akte is verleden."
+        },
+        {
+          "@language": "en",
+          "@value": "Date on which the act was drawn up."
+        },
+        {
+          "@language": "fr",
+          "@value": "Date à laquelle l'acte a été dressé."
+        }
+      ]
+    },
+    {
+      "@id": "urn:oslo-toolchain:20ed73c735a96061fcb8b851fe24478f7958c13a1a041fb6c177cdf1c1670eaa",
+      "assignedURI": "http://purl.org/dc/terms/date",
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "datum"
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
+        }
+      ],
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Datum waarop deJuridischeBeslissing is genomen."
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
+        }
+      ]
+    },
+    {
+      "@id": "urn:oslo-toolchain:2ba2a8865023335fe3648e1c9c6333bfa1ace5a3a60c1bbb0e2aec06add3f5ae",
+      "assignedURI": "http://purl.org/dc/terms/date",
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "datum"
+        },
+        {
+          "@language": "en",
+          "@value": "date"
+        },
+        {
+          "@language": "fr",
+          "@value": "date"
+        }
+      ],
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Datum van opname in het Register."
+        },
+        {
+          "@language": "en",
+          "@value": "Date of entry in the register."
+        },
+        {
+          "@language": "fr",
+          "@value": "Date d'inscription dans le registre."
+        }
+      ]
+    },
+    {
+      "@id": "urn:oslo-toolchain:c3b202374efbd89456a02b66d3058c3889ce6767ddbb177f87aa8167ad7ac270",
+      "assignedURI": "http://purl.org/dc/terms/date",
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "datum"
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
+        }
+      ],
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Datum waarop de Overschrijving plaatsvindt."
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
+        }
+      ]
+    },
+    {
+      "@id": "urn:oslo-toolchain:37b8290cb9a3c4327c11fdac6ac2cab6c1b21410ff8b80a1b945c71290089a79",
+      "assignedURI": "http://purl.org/dc/elements/1.1/description",
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "beschrijving"
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
+        }
+      ],
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Beschrijving van het Document."
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
+        }
+      ]
+    },
+    {
       "@id": "urn:oslo-toolchain:239a79df4c485fb6da6a01d618b5b4650cfc2295fe9e635df7f6bf7c5db140a3",
       "assignedURI": "http://purl.org/dc/terms/creator",
       "apLabel": [
@@ -3921,6 +4253,30 @@
       ]
     },
     {
+      "@id": "urn:oslo-toolchain:6f3e9bc482455ead370733855eb8e9adbea84544e9729d29a770181d3e298acc",
+      "assignedURI": "https://vocab.belgif.be/ns/person#uitspraak",
+      "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "uitspraak"
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
+        }
+      ],
+      "vocDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Verwijzing naar de Uitsprak van een rechtbank mbt het Overlijden."
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
+        }
+      ]
+    },
+    {
       "@id": "urn:oslo-toolchain:940e0d173cea2e2d851ecc939a1364032bc70a52ee318cfbd461060ad35943e5",
       "assignedURI": "https://vocab.belgif.be/ns/person#bron",
       "vocLabel": [
@@ -4515,6 +4871,40 @@
         {
           "@language": "fr",
           "@value": "Fin d’une époque."
+        }
+      ]
+    },
+    {
+      "@id": "urn:oslo-toolchain:7c6e1c1271fe5e0fecbcc7bd7d16488414c9b7a706dca4c1170116885f514b91",
+      "assignedURI": "https://vocab.belgif.be/ns/person#uitspraaktype",
+      "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "uitspraaktype"
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
+        }
+      ],
+      "vocDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Soort Uitspraak."
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
+        }
+      ],
+      "vocUsageNote": [
+        {
+          "@language": "nl",
+          "@value": "In deze context of het een Uitspraak betreft die de Persoon overleden verklaart OF een eerdere Uitspraak in die zin ongedaan maakt."
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
         }
       ]
     },
@@ -5177,6 +5567,202 @@
         {
           "@language": "nl",
           "@value": "Bijvoorbeeld: geadopteerd, kind uit huwelijk, erkend door de vader, etc."
+        }
+      ]
+    },
+    {
+      "@id": "urn:oslo-toolchain:efed0f0927fb0db4bb453e343c63713efc897a74a599b95f9e5f76d38a0ddfac",
+      "assignedURI": "https://data.vlaanderen.be/ns/generiek/register",
+      "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "register"
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
+        }
+      ],
+      "vocDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Register waarin de Akte is opgenomen."
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
+        }
+      ]
+    },
+    {
+      "@id": "urn:oslo-toolchain:a1d4834621ee8f7cd4b856c10eeb39e9a49217944b38e98c83c0cec9fcfb9a88",
+      "assignedURI": "http://purl.org/dc/terms/spatial",
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "plaats"
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
+        }
+      ],
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Plaats waar de Uitspraak plaatsvindt."
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
+        }
+      ],
+      "apUsageNote": [
+        {
+          "@language": "nl",
+          "@value": "In praktijk de (gemeente van) de rechtbank die de Uitspraak doet."
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
+        }
+      ]
+    },
+    {
+      "@id": "urn:oslo-toolchain:ac3d279127af37f847a36dba9d38e7d48508a1ac206a08e34e080c5e3976926d",
+      "assignedURI": "https://data.vlaanderen.be/ns/generiek/court",
+      "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "rechtbank"
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
+        }
+      ],
+      "vocDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Rechtbank die de Beslissing heeft genomen."
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
+        }
+      ]
+    },
+    {
+      "@id": "urn:oslo-toolchain:f413e266cb88c8ca2b5bb01ef61695c197c2a9eb8c90f2a29aa34b4763d458c4",
+      "assignedURI": "http://purl.org/dc/terms/type",
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "type"
+        },
+        {
+          "@language": "en",
+          "@value": "type"
+        },
+        {
+          "@language": "fr",
+          "@value": "type"
+        }
+      ],
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Aard van het Register."
+        },
+        {
+          "@language": "en",
+          "@value": "Nature of the register."
+        },
+        {
+          "@language": "fr",
+          "@value": "Nature du registre."
+        }
+      ]
+    },
+    {
+      "@id": "urn:oslo-toolchain:75ea2eed41ded28b7e3229cfe015670255c39c6f100149fe9f8b28bafe0042e9",
+      "assignedURI": "http://purl.org/dc/terms/spatial",
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "plaats"
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
+        }
+      ],
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Plaats waar de Overschrijving plaatsvindt."
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
+        }
+      ],
+      "apUsageNote": [
+        {
+          "@language": "nl",
+          "@value": "In praktijk de gemeente van het Register van de Burgerlijke Stand waarin de Uitspraak wordt overgeschreven."
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
+        }
+      ]
+    },
+    {
+      "@id": "urn:oslo-toolchain:9d20887076fb1071eb91496e1d3f57390511e77d3d7f55816ba10a8be1879158",
+      "assignedURI": "http://purl.org/dc/terms/subject",
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "onderwerp"
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
+        }
+      ],
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Datgene waarop het Document betrekking heeft."
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
+        }
+      ]
+    },
+    {
+      "@id": "urn:oslo-toolchain:4a4cb4bc421d4da29cb3b6ea56e67d2b33c1003d710af32a1d9534b799be1427",
+      "assignedURI": "http://www.w3.org/ns/adms#Identifier",
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "identificator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
+        }
+      ],
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Identificator van het Document."
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
         }
       ]
     },
@@ -6469,7 +7055,7 @@
       "@id": "urn:oslo-toolchain:b44e56e6bf8b9dc33ce34578d9ef4e4db6a4e0bf1ca1a4783ae6bd218bcb1152"
     },
     {
-      "@id": "urn:oslo-toolchain:e8c215480c30b769cc006325528b2f49c4a828ee174eb4d7d20e2e966e05c2a1",
+      "@id": "urn:oslo-toolchain:c1fa4d36f0d59e594dfbcef52246d9400d4cbb320aa94cc742491a34f6f99397",
       "assignedURI": "https://data.vlaanderen.be/ns/generiek#VersieVolgensTransactietijd",
       "apLabel": [
         {
