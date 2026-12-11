@@ -1,0 +1,76 @@
+{
+  "title": "Residency",
+  "type": "object",
+  "description": "The fact that a person resides in a particular place or country.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Residency)",
+      "pattern": "^Residency$",
+      "default": "Residency"
+    },
+    "status": {
+      "$ref": "#/components/schemas/ResidencyStatus"
+    },
+    "person": {
+      "oneOf": [
+        {
+          "$ref": "#/components/schemas/Person"
+        },
+        {
+          "$ref": "#/components/schemas/RegisteredPerson"
+        }
+      ],
+      "discriminator": {
+        "propertyName": "@type",
+        "mapping": {
+          "Person": "#/components/schemas/Person",
+          "RegisteredPerson": "#/components/schemas/RegisteredPerson"
+        }
+      }
+    },
+    "jurisdiction": {
+      "$ref": "#/components/schemas/Jurisdiction"
+    },
+    "hasPlaceOfResidence": {
+      "type": "array",
+      "description": "Place where a person stays. Lijst van PlaceOfResidence items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Domiciliation"
+          },
+          {
+            "$ref": "#/components/schemas/ForeignAddress"
+          },
+          {
+            "$ref": "#/components/schemas/TemporaryAbscenceAddress"
+          },
+          {
+            "$ref": "#/components/schemas/LegalStayAddress"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Domiciliation": "#/components/schemas/Domiciliation",
+            "ForeignAddress": "#/components/schemas/ForeignAddress",
+            "TemporaryAbscenceAddress": "#/components/schemas/TemporaryAbscenceAddress",
+            "LegalStayAddress": "#/components/schemas/LegalStayAddress"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type",
+    "status",
+    "person",
+    "jurisdiction"
+  ]
+}

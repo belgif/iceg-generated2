@@ -406,6 +406,32 @@
             },
             "minItems": 1
           },
+          "credential": {
+            "type": "array",
+            "description": "Reference to the credential of the Person. Lijst van Credential items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/IdentityProve"
+                },
+                {
+                  "$ref": "#/components/schemas/Certificate"
+                },
+                {
+                  "$ref": "#/components/schemas/Passport"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "IdentityProve": "#/components/schemas/IdentityProve",
+                  "Certificate": "#/components/schemas/Certificate",
+                  "Passport": "#/components/schemas/Passport"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "hasDeath": {
             "$ref": "#/components/schemas/Death"
           },
@@ -431,6 +457,44 @@
             "description": "Nationalities of the person. Lijst van Nationality items.",
             "items": {
               "$ref": "#/components/schemas/Nationality"
+            },
+            "minItems": 1
+          },
+          "hasResidency": {
+            "type": "array",
+            "description": "Residency of the person. Lijst van Residency items.",
+            "items": {
+              "$ref": "#/components/schemas/Residency"
+            },
+            "minItems": 1
+          },
+          "hasInterpersonalRelationship": {
+            "type": "array",
+            "description": "Interpersonal relationship of the person. Lijst van InterpersonalRelationship items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/HouseholdRelation"
+                },
+                {
+                  "$ref": "#/components/schemas/Marriage"
+                },
+                {
+                  "$ref": "#/components/schemas/Cohabitation"
+                },
+                {
+                  "$ref": "#/components/schemas/Descent"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "HouseholdRelation": "#/components/schemas/HouseholdRelation",
+                  "Marriage": "#/components/schemas/Marriage",
+                  "Cohabitation": "#/components/schemas/Cohabitation",
+                  "Descent": "#/components/schemas/Descent"
+                }
+              }
             },
             "minItems": 1
           },
@@ -579,10 +643,46 @@
             "description": "Object type (klasse HouseholdRelation)",
             "pattern": "^HouseholdRelation$",
             "default": "HouseholdRelation"
+          },
+          "fromPerson": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Person"
+              },
+              {
+                "$ref": "#/components/schemas/RegisteredPerson"
+              }
+            ],
+            "discriminator": {
+              "propertyName": "@type",
+              "mapping": {
+                "Person": "#/components/schemas/Person",
+                "RegisteredPerson": "#/components/schemas/RegisteredPerson"
+              }
+            }
+          },
+          "withPerson": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Person"
+              },
+              {
+                "$ref": "#/components/schemas/RegisteredPerson"
+              }
+            ],
+            "discriminator": {
+              "propertyName": "@type",
+              "mapping": {
+                "Person": "#/components/schemas/Person",
+                "RegisteredPerson": "#/components/schemas/RegisteredPerson"
+              }
+            }
           }
         },
         "required": [
-          "@type"
+          "@type",
+          "fromPerson",
+          "withPerson"
         ]
       },
       "Title": {
@@ -1056,10 +1156,46 @@
             "description": "Object type (klasse Marriage)",
             "pattern": "^Marriage$",
             "default": "Marriage"
+          },
+          "fromPerson": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Person"
+              },
+              {
+                "$ref": "#/components/schemas/RegisteredPerson"
+              }
+            ],
+            "discriminator": {
+              "propertyName": "@type",
+              "mapping": {
+                "Person": "#/components/schemas/Person",
+                "RegisteredPerson": "#/components/schemas/RegisteredPerson"
+              }
+            }
+          },
+          "withPerson": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Person"
+              },
+              {
+                "$ref": "#/components/schemas/RegisteredPerson"
+              }
+            ],
+            "discriminator": {
+              "propertyName": "@type",
+              "mapping": {
+                "Person": "#/components/schemas/Person",
+                "RegisteredPerson": "#/components/schemas/RegisteredPerson"
+              }
+            }
           }
         },
         "required": [
-          "@type"
+          "@type",
+          "fromPerson",
+          "withPerson"
         ]
       },
       "IdentityProve.issuanceDate": {
@@ -1540,6 +1676,24 @@
         "type": "string",
         "format": "date"
       },
+      "Act.description": {
+        "title": "Act.description",
+        "description": "undefined",
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@language": {
+            "type": "string",
+            "pattern": "^nl$"
+          }
+        },
+        "required": [
+          "@value",
+          "@language"
+        ]
+      },
       "Act": {
         "title": "Act",
         "type": "object",
@@ -1557,10 +1711,31 @@
           },
           "date": {
             "$ref": "#/components/schemas/Act.date"
+          },
+          "description": {
+            "$ref": "#/components/schemas/Act.description"
           }
         },
         "required": [
           "@type"
+        ]
+      },
+      "Document.description": {
+        "title": "Document.description",
+        "description": "undefined",
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@language": {
+            "type": "string",
+            "pattern": "^nl$"
+          }
+        },
+        "required": [
+          "@value",
+          "@language"
         ]
       },
       "Document": {
@@ -1577,10 +1752,37 @@
             "description": "Object type (klasse Document)",
             "pattern": "^Document$",
             "default": "Document"
+          },
+          "description": {
+            "$ref": "#/components/schemas/Document.description"
           }
         },
         "required": [
           "@type"
+        ]
+      },
+      "LegalDecisionDocument.date": {
+        "title": "LegalDecisionDocument.date",
+        "description": "Date on which the judicial decision was rendered.",
+        "type": "string",
+        "format": "date"
+      },
+      "LegalDecisionDocument.description": {
+        "title": "LegalDecisionDocument.description",
+        "description": "undefined",
+        "type": "object",
+        "properties": {
+          "@value": {
+            "type": "string"
+          },
+          "@language": {
+            "type": "string",
+            "pattern": "^nl$"
+          }
+        },
+        "required": [
+          "@value",
+          "@language"
         ]
       },
       "LegalDecisionDocument": {
@@ -1597,6 +1799,15 @@
             "description": "Object type (klasse LegalDecisionDocument)",
             "pattern": "^LegalDecisionDocument$",
             "default": "LegalDecisionDocument"
+          },
+          "date": {
+            "$ref": "#/components/schemas/LegalDecisionDocument.date"
+          },
+          "court": {
+            "$ref": "#/components/schemas/Court"
+          },
+          "description": {
+            "$ref": "#/components/schemas/LegalDecisionDocument.description"
           }
         },
         "required": [
@@ -1635,6 +1846,12 @@
           "@type"
         ]
       },
+      "Transcription.date": {
+        "title": "Transcription.date",
+        "description": "Date on which the transcription takes place.",
+        "type": "string",
+        "format": "date"
+      },
       "Transcription": {
         "title": "Transcription",
         "type": "object",
@@ -1649,10 +1866,89 @@
             "description": "Object type (klasse Transcription)",
             "pattern": "^Transcription$",
             "default": "Transcription"
+          },
+          "date": {
+            "$ref": "#/components/schemas/Transcription.date"
           }
         },
         "required": [
           "@type"
+        ]
+      },
+      "Residency": {
+        "title": "Residency",
+        "type": "object",
+        "description": "The fact that a person resides in a particular place or country.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Residency)",
+            "pattern": "^Residency$",
+            "default": "Residency"
+          },
+          "status": {
+            "$ref": "#/components/schemas/ResidencyStatus"
+          },
+          "person": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Person"
+              },
+              {
+                "$ref": "#/components/schemas/RegisteredPerson"
+              }
+            ],
+            "discriminator": {
+              "propertyName": "@type",
+              "mapping": {
+                "Person": "#/components/schemas/Person",
+                "RegisteredPerson": "#/components/schemas/RegisteredPerson"
+              }
+            }
+          },
+          "jurisdiction": {
+            "$ref": "#/components/schemas/Jurisdiction"
+          },
+          "hasPlaceOfResidence": {
+            "type": "array",
+            "description": "Place where a person stays. Lijst van PlaceOfResidence items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/Domiciliation"
+                },
+                {
+                  "$ref": "#/components/schemas/ForeignAddress"
+                },
+                {
+                  "$ref": "#/components/schemas/TemporaryAbscenceAddress"
+                },
+                {
+                  "$ref": "#/components/schemas/LegalStayAddress"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "Domiciliation": "#/components/schemas/Domiciliation",
+                  "ForeignAddress": "#/components/schemas/ForeignAddress",
+                  "TemporaryAbscenceAddress": "#/components/schemas/TemporaryAbscenceAddress",
+                  "LegalStayAddress": "#/components/schemas/LegalStayAddress"
+                }
+              }
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "@type",
+          "status",
+          "person",
+          "jurisdiction"
         ]
       },
       "Cohabitation": {
@@ -1669,10 +1965,46 @@
             "description": "Object type (klasse Cohabitation)",
             "pattern": "^Cohabitation$",
             "default": "Cohabitation"
+          },
+          "fromPerson": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Person"
+              },
+              {
+                "$ref": "#/components/schemas/RegisteredPerson"
+              }
+            ],
+            "discriminator": {
+              "propertyName": "@type",
+              "mapping": {
+                "Person": "#/components/schemas/Person",
+                "RegisteredPerson": "#/components/schemas/RegisteredPerson"
+              }
+            }
+          },
+          "withPerson": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Person"
+              },
+              {
+                "$ref": "#/components/schemas/RegisteredPerson"
+              }
+            ],
+            "discriminator": {
+              "propertyName": "@type",
+              "mapping": {
+                "Person": "#/components/schemas/Person",
+                "RegisteredPerson": "#/components/schemas/RegisteredPerson"
+              }
+            }
           }
         },
         "required": [
-          "@type"
+          "@type",
+          "fromPerson",
+          "withPerson"
         ]
       },
       "RegisteredPerson.givenNames": {
@@ -1715,6 +2047,32 @@
             "description": "Identification code of the Person in the register. Lijst van Identifier items.",
             "items": {
               "$ref": "#/components/schemas/Identifier"
+            },
+            "minItems": 1
+          },
+          "credential": {
+            "type": "array",
+            "description": "Reference to the credential of the Person. Lijst van Credential items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/IdentityProve"
+                },
+                {
+                  "$ref": "#/components/schemas/Certificate"
+                },
+                {
+                  "$ref": "#/components/schemas/Passport"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "IdentityProve": "#/components/schemas/IdentityProve",
+                  "Certificate": "#/components/schemas/Certificate",
+                  "Passport": "#/components/schemas/Passport"
+                }
+              }
             },
             "minItems": 1
           },
@@ -1792,6 +2150,44 @@
             },
             "minItems": 1
           },
+          "hasResidency": {
+            "type": "array",
+            "description": "Residency of the person. Lijst van Residency items.",
+            "items": {
+              "$ref": "#/components/schemas/Residency"
+            },
+            "minItems": 1
+          },
+          "hasInterpersonalRelationship": {
+            "type": "array",
+            "description": "Interpersonal relationship of the person. Lijst van InterpersonalRelationship items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/HouseholdRelation"
+                },
+                {
+                  "$ref": "#/components/schemas/Marriage"
+                },
+                {
+                  "$ref": "#/components/schemas/Cohabitation"
+                },
+                {
+                  "$ref": "#/components/schemas/Descent"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "HouseholdRelation": "#/components/schemas/HouseholdRelation",
+                  "Marriage": "#/components/schemas/Marriage",
+                  "Cohabitation": "#/components/schemas/Cohabitation",
+                  "Descent": "#/components/schemas/Descent"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "memberOf": {
             "type": "array",
             "description": "Indicates that a person is a member of the Organization with no indication of the nature of that membership or the role played. Lijst van Household items.",
@@ -1811,7 +2207,8 @@
         },
         "required": [
           "@type",
-          "registration"
+          "registration",
+          "credential"
         ]
       },
       "Descent": {
@@ -1834,10 +2231,46 @@
           },
           "dateOfDescent": {
             "$ref": "#/components/schemas/Instant"
+          },
+          "fromPerson": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Person"
+              },
+              {
+                "$ref": "#/components/schemas/RegisteredPerson"
+              }
+            ],
+            "discriminator": {
+              "propertyName": "@type",
+              "mapping": {
+                "Person": "#/components/schemas/Person",
+                "RegisteredPerson": "#/components/schemas/RegisteredPerson"
+              }
+            }
+          },
+          "withPerson": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Person"
+              },
+              {
+                "$ref": "#/components/schemas/RegisteredPerson"
+              }
+            ],
+            "discriminator": {
+              "propertyName": "@type",
+              "mapping": {
+                "Person": "#/components/schemas/Person",
+                "RegisteredPerson": "#/components/schemas/RegisteredPerson"
+              }
+            }
           }
         },
         "required": [
-          "@type"
+          "@type",
+          "fromPerson",
+          "withPerson"
         ]
       },
       "BelgianAddress": {
@@ -2436,6 +2869,13 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Sex` op te halen."
       },
+      "Person.credential": {
+        "operationId": "PersonGET",
+        "parameters": {
+          "id": "$response.body#/Person.credential/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Credential` op te halen."
+      },
       "Person.hasDeath": {
         "operationId": "PersonGET",
         "parameters": {
@@ -2492,6 +2932,20 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Title` op te halen."
       },
+      "Person.hasResidency": {
+        "operationId": "PersonGET",
+        "parameters": {
+          "id": "$response.body#/Person.hasResidency/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Residency` op te halen."
+      },
+      "Person.hasInterpersonalRelationship": {
+        "operationId": "PersonGET",
+        "parameters": {
+          "id": "$response.body#/Person.hasInterpersonalRelationship/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `InterpersonalRelationship` op te halen."
+      },
       "Person.memberOf": {
         "operationId": "PersonGET",
         "parameters": {
@@ -2540,6 +2994,20 @@
           "id": "$response.body#/Location.identifier/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identifier` op te halen."
+      },
+      "HouseholdRelation.fromPerson": {
+        "operationId": "HouseholdRelationGET",
+        "parameters": {
+          "id": "$response.body#/HouseholdRelation.fromPerson/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Person` op te halen."
+      },
+      "HouseholdRelation.withPerson": {
+        "operationId": "HouseholdRelationGET",
+        "parameters": {
+          "id": "$response.body#/HouseholdRelation.withPerson/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Person` op te halen."
       },
       "Title.type": {
         "operationId": "TitleGET",
@@ -2652,6 +3120,20 @@
           "id": "$response.body#/CredentialSubject.identifier/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identifier` op te halen."
+      },
+      "Marriage.fromPerson": {
+        "operationId": "MarriageGET",
+        "parameters": {
+          "id": "$response.body#/Marriage.fromPerson/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Person` op te halen."
+      },
+      "Marriage.withPerson": {
+        "operationId": "MarriageGET",
+        "parameters": {
+          "id": "$response.body#/Marriage.withPerson/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Person` op te halen."
       },
       "IdentityProve.type": {
         "operationId": "IdentityProveGET",
@@ -2919,6 +3401,13 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Filiationtype` op te halen."
       },
+      "LegalDecisionDocument.court": {
+        "operationId": "LegalDecisionDocumentGET",
+        "parameters": {
+          "id": "$response.body#/LegalDecisionDocument.court/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Court` op te halen."
+      },
       "Register.type": {
         "operationId": "RegisterGET",
         "parameters": {
@@ -2926,12 +3415,61 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `RegisterType` op te halen."
       },
+      "Residency.status": {
+        "operationId": "ResidencyGET",
+        "parameters": {
+          "id": "$response.body#/Residency.status/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `ResidencyStatus` op te halen."
+      },
+      "Residency.person": {
+        "operationId": "ResidencyGET",
+        "parameters": {
+          "id": "$response.body#/Residency.person/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Person` op te halen."
+      },
+      "Residency.jurisdiction": {
+        "operationId": "ResidencyGET",
+        "parameters": {
+          "id": "$response.body#/Residency.jurisdiction/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Jurisdiction` op te halen."
+      },
+      "Residency.hasPlaceOfResidence": {
+        "operationId": "ResidencyGET",
+        "parameters": {
+          "id": "$response.body#/Residency.hasPlaceOfResidence/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `PlaceOfResidence` op te halen."
+      },
+      "Cohabitation.fromPerson": {
+        "operationId": "CohabitationGET",
+        "parameters": {
+          "id": "$response.body#/Cohabitation.fromPerson/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Person` op te halen."
+      },
+      "Cohabitation.withPerson": {
+        "operationId": "CohabitationGET",
+        "parameters": {
+          "id": "$response.body#/Cohabitation.withPerson/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Person` op te halen."
+      },
       "RegisteredPerson.registration": {
         "operationId": "RegisteredPersonGET",
         "parameters": {
           "id": "$response.body#/RegisteredPerson.registration/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identifier` op te halen."
+      },
+      "RegisteredPerson.credential": {
+        "operationId": "RegisteredPersonGET",
+        "parameters": {
+          "id": "$response.body#/RegisteredPerson.credential/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Credential` op te halen."
       },
       "RegisteredPerson.registrationdetail": {
         "operationId": "RegisteredPersonGET",
@@ -3017,6 +3555,20 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Title` op te halen."
       },
+      "RegisteredPerson.hasResidency": {
+        "operationId": "RegisteredPersonGET",
+        "parameters": {
+          "id": "$response.body#/RegisteredPerson.hasResidency/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Residency` op te halen."
+      },
+      "RegisteredPerson.hasInterpersonalRelationship": {
+        "operationId": "RegisteredPersonGET",
+        "parameters": {
+          "id": "$response.body#/RegisteredPerson.hasInterpersonalRelationship/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `InterpersonalRelationship` op te halen."
+      },
       "RegisteredPerson.memberOf": {
         "operationId": "RegisteredPersonGET",
         "parameters": {
@@ -3044,6 +3596,20 @@
           "id": "$response.body#/Descent.dateOfDescent/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Instant` op te halen."
+      },
+      "Descent.fromPerson": {
+        "operationId": "DescentGET",
+        "parameters": {
+          "id": "$response.body#/Descent.fromPerson/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Person` op te halen."
+      },
+      "Descent.withPerson": {
+        "operationId": "DescentGET",
+        "parameters": {
+          "id": "$response.body#/Descent.withPerson/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Person` op te halen."
       },
       "Jurisdiction.place": {
         "operationId": "JurisdictionGET",

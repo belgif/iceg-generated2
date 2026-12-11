@@ -12,6 +12,15 @@
       "description": "Object type (klasse DocumentDecisionJuridique)",
       "pattern": "^DocumentDecisionJuridique$",
       "default": "DocumentDecisionJuridique"
+    },
+    "date": {
+      "$ref": "#/components/schemas/DocumentDecisionJuridique.date"
+    },
+    "tribunal": {
+      "$ref": "#/components/schemas/Court"
+    },
+    "description": {
+      "$ref": "#/components/schemas/DocumentDecisionJuridique.description"
     }
   },
   "required": [

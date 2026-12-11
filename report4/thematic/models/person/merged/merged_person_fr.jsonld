@@ -143,7 +143,7 @@
   "@id": "https://belgif.github.io/thematic/models/person",
   "abstractClasses": [
     {
-      "@id": "urn:oslo-toolchain:151597bbe6b3c20da842878e140f7c877c1e736533d8ed10fd6dcaeaf43efc97",
+      "@id": "urn:oslo-toolchain:4e8cf73f27ac0594e0e23937cef7bb37664c7e2c8c044839274c2d95ebe41294",
       "@type": "AbstractClass"
     },
     {
@@ -2764,12 +2764,36 @@
         {
           "@language": "nl",
           "@value": "Datum waarop deJuridischeBeslissing is genomen."
+        },
+        {
+          "@language": "en",
+          "@value": "Date on which the judicial decision was rendered."
+        },
+        {
+          "@language": "fr",
+          "@value": "Date à laquelle la décision judiciaire a été rendue."
+        },
+        {
+          "@language": "fr",
+          "@value": "Date à laquelle la décision judiciaire a été rendue."
         }
       ],
       "apLabel": [
         {
           "@language": "nl",
           "@value": "datum"
+        },
+        {
+          "@language": "en",
+          "@value": "date"
+        },
+        {
+          "@language": "fr",
+          "@value": "date"
+        },
+        {
+          "@language": "fr",
+          "@value": "date"
         }
       ],
       "assignedURI": "http://purl.org/dc/terms/date",
@@ -2864,12 +2888,36 @@
         {
           "@language": "nl",
           "@value": "Datum waarop de Overschrijving plaatsvindt."
+        },
+        {
+          "@language": "en",
+          "@value": "Date on which the transcription takes place."
+        },
+        {
+          "@language": "fr",
+          "@value": "Date à laquelle la transcription a lieu."
+        },
+        {
+          "@language": "fr",
+          "@value": "Date à laquelle la transcription a lieu."
         }
       ],
       "apLabel": [
         {
           "@language": "nl",
           "@value": "datum"
+        },
+        {
+          "@language": "en",
+          "@value": "date"
+        },
+        {
+          "@language": "fr",
+          "@value": "date"
+        },
+        {
+          "@language": "fr",
+          "@value": "date"
         }
       ],
       "assignedURI": "http://purl.org/dc/terms/date",
@@ -2902,12 +2950,28 @@
         {
           "@language": "nl",
           "@value": "Beschrijving van het Document."
+        },
+        {
+          "@language": "fr",
+          "@value": "Description of the document."
         }
       ],
       "apLabel": [
         {
           "@language": "nl",
           "@value": "beschrijving"
+        },
+        {
+          "@language": "fr",
+          "@value": "description"
+        },
+        {
+          "@language": "en",
+          "@value": "description"
+        },
+        {
+          "@language": "fr",
+          "@value": "description"
         }
       ],
       "assignedURI": "http://purl.org/dc/elements/1.1/description",
@@ -7661,12 +7725,36 @@
         {
           "@language": "nl",
           "@value": "Rechtbank die de Beslissing heeft genomen."
+        },
+        {
+          "@language": "en",
+          "@value": "Court that issued the decision."
+        },
+        {
+          "@language": "fr",
+          "@value": "Tribunal ayant rendu la décision."
+        },
+        {
+          "@language": "fr",
+          "@value": "Tribunal ayant rendu la décision."
         }
       ],
       "vocLabel": [
         {
           "@language": "nl",
           "@value": "rechtbank"
+        },
+        {
+          "@language": "fr",
+          "@value": "tribunal"
+        },
+        {
+          "@language": "en",
+          "@value": "court"
+        },
+        {
+          "@language": "fr",
+          "@value": "tribunal"
         }
       ]
     },
@@ -8731,17 +8819,41 @@
       "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
       "apDefinition": [
         {
+          "@language": "fr",
+          "@value": "Personne dont la résidence relève de la juridiction indiquée."
+        },
+        {
+          "@language": "en",
+          "@value": "Person whose residency falls within the specified jurisdiction."
+        },
+        {
           "@language": "nl",
           "@value": "De persoon waarvan het inwonerschap binnen de opgegeven Jurisdictie valt."
+        },
+        {
+          "@language": "fr",
+          "@value": "Personne dont la résidence relève de la juridiction indiquée."
         }
       ],
       "apLabel": [
         {
+          "@language": "en",
+          "@value": "person"
+        },
+        {
           "@language": "nl",
           "@value": "persoon"
+        },
+        {
+          "@language": "fr",
+          "@value": "personne"
+        },
+        {
+          "@language": "fr",
+          "@value": "personne"
         }
       ],
-      "assignedURI": "https://data.vlaanderen.be/ns/persoon#Inwonerschap.persoon",
+      "assignedURI": "http://todo.com/Residency.Person",
       "diagramLabel": [
         {
           "@value": "Residency.Person"
@@ -8771,15 +8883,39 @@
         {
           "@language": "nl",
           "@value": "Jurisdictie waarbinnen het inwonerschap (van een persoon) is gedefineerd."
+        },
+        {
+          "@language": "en",
+          "@value": "Jurisdiction within which a person's residency is defined."
+        },
+        {
+          "@language": "fr",
+          "@value": "Juridiction dans laquelle la résidence d'une personne est définie."
+        },
+        {
+          "@language": "fr",
+          "@value": "Juridiction dans laquelle la résidence d'une personne est définie."
         }
       ],
       "apLabel": [
         {
           "@language": "nl",
           "@value": "jurisdictie"
+        },
+        {
+          "@language": "en",
+          "@value": "jurisdiction"
+        },
+        {
+          "@language": "fr",
+          "@value": "juridiction"
+        },
+        {
+          "@language": "fr",
+          "@value": "juridiction"
         }
       ],
-      "assignedURI": "https://data.vlaanderen.be/ns/persoon#Inwonerschap.binnenJurisdictie",
+      "assignedURI": "http://todo.com/Residency.Jurisdiction",
       "diagramLabel": [
         {
           "@value": "Residency.Jurisdiction"
@@ -8805,7 +8941,7 @@
     {
       "@id": "urn:oslo-toolchain:04fba4f4b15fa88a025adcd489d750eaa31b4fe0ea7cca9eea7adf5e01ce2fe7",
       "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
-      "assignedURI": "https://data.vlaanderen.be/ns/persoon#heeftInwonerschap",
+      "assignedURI": "https://vocab.belgif.be/ns/person#heeftInwonerschap",
       "diagramLabel": [
         {
           "@value": "Person.Residency"
@@ -8825,18 +8961,42 @@
       "range": {
         "@id": "urn:oslo-toolchain:4fdbe840425f3cad951e5054a7a02fd2476b7278b27c3197ccb4242d294a31f6"
       },
-      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "vocDefinition": [
         {
           "@language": "nl",
           "@value": "Inwonerschap van de persoon."
+        },
+        {
+          "@language": "en",
+          "@value": "Residency of the person."
+        },
+        {
+          "@language": "fr",
+          "@value": "Résidence de la personne."
+        },
+        {
+          "@language": "fr",
+          "@value": "Résidence de la personne."
         }
       ],
       "vocLabel": [
         {
           "@language": "nl",
           "@value": "heeftInwonerschap"
+        },
+        {
+          "@language": "en",
+          "@value": "hasResidency"
+        },
+        {
+          "@language": "fr",
+          "@value": "aResidence"
+        },
+        {
+          "@language": "fr",
+          "@value": "aResidence"
         }
       ]
     },
@@ -8925,14 +9085,38 @@
       "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
       "apDefinition": [
         {
+          "@language": "en",
+          "@value": "Person involved in the interpersonal relationship."
+        },
+        {
+          "@language": "fr",
+          "@value": "Personne impliquée dans la relation interpersonnelle."
+        },
+        {
           "@language": "nl",
-          "@value": "Persoon die een persoonsrelatie heeft."
+          "@value": "Persoon die betrokken is bij de persoonsrelatie."
+        },
+        {
+          "@language": "fr",
+          "@value": "Personne impliquée dans la relation interpersonnelle."
         }
       ],
       "apLabel": [
         {
+          "@language": "fr",
+          "@value": "dePersonne"
+        },
+        {
+          "@language": "en",
+          "@value": "fromPerson"
+        },
+        {
           "@language": "nl",
           "@value": "vanPersoon"
+        },
+        {
+          "@language": "fr",
+          "@value": "dePersonne"
         }
       ],
       "assignedURI": "http://vocab.belgif.be/ns/person#person1",
@@ -8942,7 +9126,7 @@
         }
       ],
       "domain": {
-        "@id": "urn:oslo-toolchain:151597bbe6b3c20da842878e140f7c877c1e736533d8ed10fd6dcaeaf43efc97"
+        "@id": "urn:oslo-toolchain:4e8cf73f27ac0594e0e23937cef7bb37664c7e2c8c044839274c2d95ebe41294"
       },
       "maxCount": {
         "@type": "http://www.w3.org/2001/XMLSchema#integer",
@@ -8963,14 +9147,34 @@
       "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
       "apDefinition": [
         {
+          "@language": "fr",
+          "@value": "Personne avec laquelle la personne est en relation."
+        },
+        {
+          "@language": "en",
+          "@value": "Person with whom the person has a relationship."
+        },
+        {
           "@language": "nl",
           "@value": "De persoon waarmee de persoon een relatie heeft."
+        },
+        {
+          "@language": "fr",
+          "@value": "Personne avec laquelle la personne est en relation."
         }
       ],
       "apLabel": [
         {
+          "@language": "en",
+          "@value": "withPerson"
+        },
+        {
           "@language": "nl",
           "@value": "metPersoon"
+        },
+        {
+          "@language": "fr",
+          "@value": "Enter your translation here"
         }
       ],
       "assignedURI": "http://vocab.belgif.be/ns/person#person2",
@@ -8980,7 +9184,7 @@
         }
       ],
       "domain": {
-        "@id": "urn:oslo-toolchain:151597bbe6b3c20da842878e140f7c877c1e736533d8ed10fd6dcaeaf43efc97"
+        "@id": "urn:oslo-toolchain:4e8cf73f27ac0594e0e23937cef7bb37664c7e2c8c044839274c2d95ebe41294"
       },
       "maxCount": {
         "@type": "http://www.w3.org/2001/XMLSchema#integer",
@@ -8997,12 +9201,12 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
-      "@id": "urn:oslo-toolchain:89859d8d95d9deabcc9ccc456dc653bb4f7d66b71ad96feeaec2f8c121740587",
+      "@id": "urn:oslo-toolchain:7e64b00f1534cce8ed1506f7f6dcc77d25cc2b7c09a45c74075173dc574925c0",
       "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
       "assignedURI": "http://vocab.belgif.be/ns/person#hasPersonRelation",
       "diagramLabel": [
         {
-          "@value": "Person.PersonRelation"
+          "@value": "Person.InterpersonalRelationship"
         }
       ],
       "domain": {
@@ -9017,20 +9221,44 @@
         "@value": "0"
       },
       "range": {
-        "@id": "urn:oslo-toolchain:151597bbe6b3c20da842878e140f7c877c1e736533d8ed10fd6dcaeaf43efc97"
+        "@id": "urn:oslo-toolchain:4e8cf73f27ac0594e0e23937cef7bb37664c7e2c8c044839274c2d95ebe41294"
       },
       "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "vocDefinition": [
         {
+          "@language": "fr",
+          "@value": "Relation interpersonnelle de la personne."
+        },
+        {
+          "@language": "en",
+          "@value": "Interpersonal relationship of the person."
+        },
+        {
           "@language": "nl",
           "@value": "Persoonsrelatie van de persoon."
+        },
+        {
+          "@language": "fr",
+          "@value": "Relation interpersonnelle de la personne."
         }
       ],
       "vocLabel": [
         {
+          "@language": "fr",
+          "@value": "aRelationInterpersonnelle"
+        },
+        {
+          "@language": "en",
+          "@value": "hasInterpersonalRelationship"
+        },
+        {
           "@language": "nl",
           "@value": "heeftPersoonsrelatie"
+        },
+        {
+          "@language": "fr",
+          "@value": "aRelationInterpersonnelle"
         }
       ]
     },
@@ -9729,7 +9957,7 @@
       ],
       "parent": [
         {
-          "@id": "urn:oslo-toolchain:151597bbe6b3c20da842878e140f7c877c1e736533d8ed10fd6dcaeaf43efc97"
+          "@id": "urn:oslo-toolchain:4e8cf73f27ac0594e0e23937cef7bb37664c7e2c8c044839274c2d95ebe41294"
         }
       ],
       "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
@@ -9790,24 +10018,48 @@
       ]
     },
     {
-      "@id": "urn:oslo-toolchain:151597bbe6b3c20da842878e140f7c877c1e736533d8ed10fd6dcaeaf43efc97",
+      "@id": "urn:oslo-toolchain:4e8cf73f27ac0594e0e23937cef7bb37664c7e2c8c044839274c2d95ebe41294",
       "@type": "Class",
       "apDefinition": [
         {
           "@language": "nl",
           "@value": "Relatie tussen twee of meer personen."
+        },
+        {
+          "@language": "en",
+          "@value": "Relationship between two or more persons."
+        },
+        {
+          "@language": "fr",
+          "@value": "Relation entre deux ou plusieurs personnes."
+        },
+        {
+          "@language": "fr",
+          "@value": "Relation entre deux ou plusieurs personnes."
         }
       ],
       "apLabel": [
         {
+          "@language": "en",
+          "@value": "InterpersonalRelationship"
+        },
+        {
           "@language": "nl",
           "@value": "Persoonsrelatie"
+        },
+        {
+          "@language": "fr",
+          "@value": "RelationInterpersonnelle"
+        },
+        {
+          "@language": "fr",
+          "@value": "RelationInterpersonnelle"
         }
       ],
       "assignedURI": "http://vocab.belgif.be/ns/person#PersonRelation",
       "diagramLabel": [
         {
-          "@value": "PersonRelation"
+          "@value": "InterpersonalRelationship"
         }
       ],
       "parent": [
@@ -10406,12 +10658,12 @@
       ],
       "vocLabel": [
         {
-          "@language": "nl",
-          "@value": "Verblijfplaats"
-        },
-        {
           "@language": "fr",
           "@value": "Résidence"
+        },
+        {
+          "@language": "nl",
+          "@value": "Verblijfplaats"
         },
         {
           "@language": "en",
@@ -10743,14 +10995,38 @@
       "@type": "Class",
       "apDefinition": [
         {
+          "@language": "en",
+          "@value": "A set of claims about a subject made by an issuer."
+        },
+        {
+          "@language": "fr",
+          "@value": "Un ensemble d'affirmations concernant un sujet, émises par un émetteur."
+        },
+        {
           "@language": "nl",
           "@value": "Een geheel van claims over een subject die door een uitgever worden verstrekt."
+        },
+        {
+          "@language": "fr",
+          "@value": "Un ensemble d'affirmations concernant un sujet, émises par un émetteur."
         }
       ],
       "apLabel": [
         {
+          "@language": "fr",
+          "@value": "Attestation"
+        },
+        {
+          "@language": "en",
+          "@value": "Credential"
+        },
+        {
           "@language": "nl",
           "@value": "Credential"
+        },
+        {
+          "@language": "fr",
+          "@value": "Attestation"
         }
       ],
       "assignedURI": "https://www.w3.org/2018/credentials#VerifiableCredential",
@@ -10868,7 +11144,7 @@
       ],
       "parent": [
         {
-          "@id": "urn:oslo-toolchain:151597bbe6b3c20da842878e140f7c877c1e736533d8ed10fd6dcaeaf43efc97"
+          "@id": "urn:oslo-toolchain:4e8cf73f27ac0594e0e23937cef7bb37664c7e2c8c044839274c2d95ebe41294"
         }
       ],
       "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
@@ -11887,17 +12163,41 @@
       "@type": "Class",
       "apDefinition": [
         {
+          "@language": "en",
+          "@value": "The fact that a person resides in a particular place or country."
+        },
+        {
           "@language": "nl",
           "@value": "Het feit dat een Persoon verblijf houdt in een plaats of land."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le fait qu'une personne réside dans un lieu ou un pays donné."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le fait qu'une personne réside dans un lieu ou un pays donné."
         }
       ],
       "apLabel": [
         {
+          "@language": "fr",
+          "@value": "Résidence"
+        },
+        {
+          "@language": "en",
+          "@value": "Residency"
+        },
+        {
           "@language": "nl",
           "@value": "Inwonerschap"
+        },
+        {
+          "@language": "fr",
+          "@value": "Résidence"
         }
       ],
-      "assignedURI": "https://data.vlaanderen.be/ns/persoon#Inwonerschap",
+      "assignedURI": "https://vocab.belgif.be/ns/person#Residency",
       "diagramLabel": [
         {
           "@value": "Residency"
@@ -11908,7 +12208,7 @@
           "@id": "urn:oslo-toolchain:2f169093af681d4e241aedb2a15f8bd8f5f71f7994cce8beb9928ed788d7c460"
         }
       ],
-      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
@@ -11957,7 +12257,7 @@
       ],
       "parent": [
         {
-          "@id": "urn:oslo-toolchain:151597bbe6b3c20da842878e140f7c877c1e736533d8ed10fd6dcaeaf43efc97"
+          "@id": "urn:oslo-toolchain:4e8cf73f27ac0594e0e23937cef7bb37664c7e2c8c044839274c2d95ebe41294"
         }
       ],
       "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
@@ -12102,7 +12402,7 @@
       ],
       "parent": [
         {
-          "@id": "urn:oslo-toolchain:151597bbe6b3c20da842878e140f7c877c1e736533d8ed10fd6dcaeaf43efc97"
+          "@id": "urn:oslo-toolchain:4e8cf73f27ac0594e0e23937cef7bb37664c7e2c8c044839274c2d95ebe41294"
         }
       ],
       "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
@@ -13207,8 +13507,8 @@
     }
   ],
   "diagram": "ICEG-Person-IM-withEnumerations",
-  "documentcommit": "2afd53422b0115ef8d8cbb1d5fb4030dcd9a6a74",
-  "dummy": "010",
+  "documentcommit": "74c0183ed52b256348067086a5843949d534a5ed",
+  "dummy": "011",
   "eap": "person-ap.eap",
   "enumerations": [
     {
@@ -13346,7 +13646,7 @@
   ],
   "feedbackurl": "https://github.com/belgif/thematic/issues",
   "filename": "config/person-ap.json",
-  "generatedAtTime": "2026-12-11T01:42:43.325Z",
+  "generatedAtTime": "2026-12-11T02:40:58.464Z",
   "hostname": "https://belgif.github.io/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "name": "person",
@@ -13430,7 +13730,7 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
-      "@id": "urn:oslo-toolchain:151597bbe6b3c20da842878e140f7c877c1e736533d8ed10fd6dcaeaf43efc97",
+      "@id": "urn:oslo-toolchain:4e8cf73f27ac0594e0e23937cef7bb37664c7e2c8c044839274c2d95ebe41294",
       "@type": "http://www.w3.org/2002/07/owl#Class"
     },
     {
@@ -13527,7 +13827,7 @@
   ],
   "template": "person.j2",
   "title": "Person",
-  "toolchaincommit": "3f0034b51e6e13a8feabbd7377265f82070b079b",
+  "toolchaincommit": "0b55263b351b13e5ddff9cc51eeb544b46c6bd68",
   "translation": [
     {
       "language": "en",

@@ -2,9 +2,92 @@
   "baseURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#",
   "classes": [
     {
+      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#AdministrativeStatus",
+      "vocabularyLabel": {
+        "de": "AdministrativeStatus"
+      },
+      "applicationProfileLabel": {
+        "de": "AdministrativeStatus"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#AlternativeNameType",
+      "vocabularyLabel": {
+        "de": "AlternativeNameType"
+      },
+      "applicationProfileLabel": {
+        "de": "AlternativeNameType"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#BurialType",
+      "vocabularyLabel": {
+        "de": "BurialType"
+      },
+      "applicationProfileLabel": {
+        "de": "BurialType"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CertificateType",
+      "vocabularyLabel": {
+        "de": "CertificateType"
+      },
+      "applicationProfileLabel": {
+        "de": "CertificateType"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Court",
+      "vocabularyLabel": {
+        "de": "Court"
+      },
+      "applicationProfileLabel": {
+        "de": "Court"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CredentialType",
+      "vocabularyLabel": {
+        "de": "CredentialType"
+      },
+      "applicationProfileLabel": {
+        "de": "CredentialType"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#DeclarationType",
+      "vocabularyLabel": {
+        "de": "DeclarationType"
+      },
+      "applicationProfileLabel": {
+        "de": "DeclarationType"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
       "id": "http://vocab.belgif.be/ns/person#PersonRelation",
       "vocabularyLabel": {
-        "de": "PersonRelation"
+        "de": "InterpersonalRelationship"
+      },
+      "applicationProfileLabel": {
+        "de": "Enter your translation here"
+      },
+      "applicationProfileDefinition": {
+        "de": "Enter your translation here"
       },
       "parents": [
         {
@@ -24,6 +107,12 @@
           "id": "http://vocab.belgif.be/ns/person#person1",
           "vocabularyLabel": {
             "de": "Person (source)"
+          },
+          "applicationProfileLabel": {
+            "de": "Enter your translation here"
+          },
+          "applicationProfileDefinition": {
+            "de": "Enter your translation here"
           },
           "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
@@ -46,6 +135,12 @@
           "vocabularyLabel": {
             "de": "Person (target)"
           },
+          "applicationProfileLabel": {
+            "de": "Enter your translation here"
+          },
+          "applicationProfileDefinition": {
+            "de": "Enter your translation here"
+          },
           "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "http://vocab.belgif.be/ns/person#PersonRelation",
@@ -65,9 +160,61 @@
       ]
     },
     {
+      "id": "https://vocab.belgif.be/ns/person#PlaceOfResidence",
+      "vocabularyLabel": {
+        "de": "Enter your translation here"
+      },
+      "applicationProfileLabel": {
+        "de": "Enter your translation here"
+      },
+      "vocabularyDefinition": {
+        "de": "Enter your translation here"
+      },
+      "applicationProfileDefinition": {
+        "de": "Enter your translation here"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+      "properties": [
+        {
+          "id": "https://vocab.belgif.be/ns/person#residenceAddress",
+          "vocabularyLabel": {
+            "de": "Enter your translation here"
+          },
+          "applicationProfileLabel": {
+            "de": "Enter your translation here"
+          },
+          "vocabularyDefinition": {
+            "de": "Enter your translation here"
+          },
+          "applicationProfileDefinition": {
+            "de": "Enter your translation here"
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://vocab.belgif.be/ns/person#PlaceOfResidence",
+          "range": {
+            "id": "http://www.w3.org/ns/locn#Address",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "de": "Address"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        }
+      ]
+    },
+    {
       "id": "https://www.w3.org/2018/credentials#VerifiableCredential",
       "vocabularyLabel": {
         "de": "Credential"
+      },
+      "applicationProfileLabel": {
+        "de": "Enter your translation here"
+      },
+      "applicationProfileDefinition": {
+        "de": "Enter your translation here"
       },
       "parents": [
         {
@@ -266,249 +413,6 @@
               "de": "Enter your translation here"
             }
           }
-        }
-      ]
-    },
-    {
-      "id": "https://data.vlaanderen.be/ns/persoon#Inwonerschap",
-      "vocabularyLabel": {
-        "de": "Residency"
-      },
-      "parents": [
-        {
-          "id": "http://todo.com/Version",
-          "vocabularyLabel": {
-            "de": "Version"
-          },
-          "applicationProfileLabel": {
-            "de": "Version"
-          }
-        }
-      ],
-      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-      "properties": [
-        {
-          "id": "https://data.vlaanderen.be/ns/persoon#Inwonerschap.persoon",
-          "vocabularyLabel": {
-            "de": "Residency.Person"
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://data.vlaanderen.be/ns/persoon#Inwonerschap",
-          "range": {
-            "id": "http://www.w3.org/ns/person#Person",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "de": "Person"
-            },
-            "applicationProfileLabel": {
-              "de": "Enter your translation here"
-            }
-          },
-          "minCount": "1",
-          "maxCount": "1"
-        },
-        {
-          "id": "https://data.vlaanderen.be/ns/persoon#Inwonerschap.binnenJurisdictie",
-          "vocabularyLabel": {
-            "de": "Residency.Jurisdiction"
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://data.vlaanderen.be/ns/persoon#Inwonerschap",
-          "range": {
-            "id": "http://purl.org/dc/terms/Jurisdiction",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "de": "Jurisdiction"
-            },
-            "applicationProfileLabel": {
-              "de": "Enter your translation here"
-            }
-          },
-          "minCount": "1",
-          "maxCount": "1"
-        },
-        {
-          "id": "http://www.w3.org/ns/adms#status",
-          "vocabularyLabel": {
-            "de": "status"
-          },
-          "applicationProfileLabel": {
-            "de": "Enter your translation here"
-          },
-          "applicationProfileDefinition": {
-            "de": "Enter your translation here"
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://data.vlaanderen.be/ns/persoon#Inwonerschap",
-          "range": {
-            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#ResidencyStatus",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "de": "ResidencyStatus"
-            },
-            "applicationProfileLabel": {
-              "de": "ResidencyStatus"
-            }
-          },
-          "minCount": "1",
-          "maxCount": "1"
-        },
-        {
-          "id": "https://vocab.belgif.be/ns/person#hasPlaceOfResidence",
-          "vocabularyLabel": {
-            "de": "Enter your translation here"
-          },
-          "applicationProfileLabel": {
-            "de": "Enter your translation here"
-          },
-          "vocabularyDefinition": {
-            "de": "Enter your translation here"
-          },
-          "applicationProfileDefinition": {
-            "de": "Enter your translation here"
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://data.vlaanderen.be/ns/persoon#Inwonerschap",
-          "range": {
-            "id": "https://vocab.belgif.be/ns/person#PlaceOfResidence",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "de": "Enter your translation here"
-            },
-            "applicationProfileLabel": {
-              "de": "Enter your translation here"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "*"
-        }
-      ]
-    },
-    {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#AdministrativeStatus",
-      "vocabularyLabel": {
-        "de": "AdministrativeStatus"
-      },
-      "applicationProfileLabel": {
-        "de": "AdministrativeStatus"
-      },
-      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
-      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
-    },
-    {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#AlternativeNameType",
-      "vocabularyLabel": {
-        "de": "AlternativeNameType"
-      },
-      "applicationProfileLabel": {
-        "de": "AlternativeNameType"
-      },
-      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
-      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
-    },
-    {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#BurialType",
-      "vocabularyLabel": {
-        "de": "BurialType"
-      },
-      "applicationProfileLabel": {
-        "de": "BurialType"
-      },
-      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
-      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
-    },
-    {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CertificateType",
-      "vocabularyLabel": {
-        "de": "CertificateType"
-      },
-      "applicationProfileLabel": {
-        "de": "CertificateType"
-      },
-      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
-      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
-    },
-    {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Court",
-      "vocabularyLabel": {
-        "de": "Court"
-      },
-      "applicationProfileLabel": {
-        "de": "Court"
-      },
-      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
-      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
-    },
-    {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CredentialType",
-      "vocabularyLabel": {
-        "de": "CredentialType"
-      },
-      "applicationProfileLabel": {
-        "de": "CredentialType"
-      },
-      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
-      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
-    },
-    {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#DeclarationType",
-      "vocabularyLabel": {
-        "de": "DeclarationType"
-      },
-      "applicationProfileLabel": {
-        "de": "DeclarationType"
-      },
-      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
-      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
-    },
-    {
-      "id": "https://vocab.belgif.be/ns/person#PlaceOfResidence",
-      "vocabularyLabel": {
-        "de": "Enter your translation here"
-      },
-      "applicationProfileLabel": {
-        "de": "Enter your translation here"
-      },
-      "vocabularyDefinition": {
-        "de": "Enter your translation here"
-      },
-      "applicationProfileDefinition": {
-        "de": "Enter your translation here"
-      },
-      "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
-      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-      "properties": [
-        {
-          "id": "https://vocab.belgif.be/ns/person#residenceAddress",
-          "vocabularyLabel": {
-            "de": "Enter your translation here"
-          },
-          "applicationProfileLabel": {
-            "de": "Enter your translation here"
-          },
-          "vocabularyDefinition": {
-            "de": "Enter your translation here"
-          },
-          "applicationProfileDefinition": {
-            "de": "Enter your translation here"
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://vocab.belgif.be/ns/person#PlaceOfResidence",
-          "range": {
-            "id": "http://www.w3.org/ns/locn#Address",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "de": "Address"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "1"
         }
       ]
     },
@@ -1100,36 +1004,6 @@
           "maxCount": "*"
         },
         {
-          "id": "https://data.vlaanderen.be/ns/persoon#heeftInwonerschap",
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "http://www.w3.org/ns/person#Person",
-          "range": {
-            "id": "https://data.vlaanderen.be/ns/persoon#Inwonerschap",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "de": "Residency"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "*"
-        },
-        {
-          "id": "http://vocab.belgif.be/ns/person#hasPersonRelation",
-          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "http://www.w3.org/ns/person#Person",
-          "range": {
-            "id": "http://vocab.belgif.be/ns/person#PersonRelation",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "de": "PersonRelation"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "*"
-        },
-        {
           "id": "http://vocab.belgif.be/ns/person#givenNames",
           "vocabularyLabel": {
             "de": "Enter your translation here"
@@ -1353,6 +1227,9 @@
             "listedInDocument": true,
             "vocabularyLabel": {
               "de": "Credential"
+            },
+            "applicationProfileLabel": {
+              "de": "Enter your translation here"
             }
           },
           "minCount": "0",
@@ -1640,6 +1517,66 @@
             },
             "applicationProfileLabel": {
               "de": "Sex"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "*"
+        },
+        {
+          "id": "https://vocab.belgif.be/ns/person#heeftInwonerschap",
+          "vocabularyLabel": {
+            "de": "Enter your translation here"
+          },
+          "applicationProfileLabel": {
+            "de": "Enter your translation here"
+          },
+          "vocabularyDefinition": {
+            "de": "Enter your translation here"
+          },
+          "applicationProfileDefinition": {
+            "de": "Enter your translation here"
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "http://www.w3.org/ns/person#Person",
+          "range": {
+            "id": "https://vocab.belgif.be/ns/person#Residency",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "de": "Residency"
+            },
+            "applicationProfileLabel": {
+              "de": "Enter your translation here"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "*"
+        },
+        {
+          "id": "http://vocab.belgif.be/ns/person#hasPersonRelation",
+          "vocabularyLabel": {
+            "de": "Enter your translation here"
+          },
+          "applicationProfileLabel": {
+            "de": "Enter your translation here"
+          },
+          "vocabularyDefinition": {
+            "de": "Enter your translation here"
+          },
+          "applicationProfileDefinition": {
+            "de": "Enter your translation here"
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "http://www.w3.org/ns/person#Person",
+          "range": {
+            "id": "http://vocab.belgif.be/ns/person#PersonRelation",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "de": "InterpersonalRelationship"
+            },
+            "applicationProfileLabel": {
+              "de": "Enter your translation here"
             }
           },
           "minCount": "0",
@@ -2145,27 +2082,6 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
         {
-          "id": "http://purl.org/dc/terms/date",
-          "vocabularyLabel": {
-            "de": "date"
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
-          "range": {
-            "id": "http://www.w3.org/2001/XMLSchema#date",
-            "listedInDocument": false,
-            "vocabularyLabel": {
-              "de": "Date"
-            },
-            "applicationProfileLabel": {
-              "de": "Date"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "1"
-        },
-        {
           "id": "http://purl.org/dc/terms/spatial",
           "vocabularyLabel": {
             "de": "place"
@@ -2187,7 +2103,46 @@
           "maxCount": "1"
         },
         {
+          "id": "http://purl.org/dc/terms/date",
+          "vocabularyLabel": {
+            "de": "date"
+          },
+          "applicationProfileLabel": {
+            "de": "Enter your translation here"
+          },
+          "applicationProfileDefinition": {
+            "de": "Enter your translation here"
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
+          "range": {
+            "id": "http://www.w3.org/2001/XMLSchema#date",
+            "listedInDocument": false,
+            "vocabularyLabel": {
+              "de": "Date"
+            },
+            "applicationProfileLabel": {
+              "de": "Date"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
           "id": "https://data.vlaanderen.be/ns/generiek/court",
+          "vocabularyLabel": {
+            "de": "Enter your translation here"
+          },
+          "applicationProfileLabel": {
+            "de": "Enter your translation here"
+          },
+          "vocabularyDefinition": {
+            "de": "Enter your translation here"
+          },
+          "applicationProfileDefinition": {
+            "de": "Enter your translation here"
+          },
           "scope": "https://data.vlaanderen.be/id/concept/scope/External",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
@@ -2303,27 +2258,6 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
         {
-          "id": "http://purl.org/dc/terms/date",
-          "vocabularyLabel": {
-            "de": "date"
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://vocab.belgif.be/ns/person#Transcription",
-          "range": {
-            "id": "http://www.w3.org/2001/XMLSchema#date",
-            "listedInDocument": false,
-            "vocabularyLabel": {
-              "de": "Date"
-            },
-            "applicationProfileLabel": {
-              "de": "Date"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "1"
-        },
-        {
           "id": "http://purl.org/dc/terms/references",
           "vocabularyLabel": {
             "de": "transcriptionOf"
@@ -2364,6 +2298,33 @@
           },
           "minCount": "0",
           "maxCount": "1"
+        },
+        {
+          "id": "http://purl.org/dc/terms/date",
+          "vocabularyLabel": {
+            "de": "date"
+          },
+          "applicationProfileLabel": {
+            "de": "Enter your translation here"
+          },
+          "applicationProfileDefinition": {
+            "de": "Enter your translation here"
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://vocab.belgif.be/ns/person#Transcription",
+          "range": {
+            "id": "http://www.w3.org/2001/XMLSchema#date",
+            "listedInDocument": false,
+            "vocabularyLabel": {
+              "de": "Date"
+            },
+            "applicationProfileLabel": {
+              "de": "Date"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
         }
       ]
     },
@@ -2381,27 +2342,6 @@
       "scope": "https://data.vlaanderen.be/id/concept/scope/External",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
-        {
-          "id": "http://purl.org/dc/elements/1.1/description",
-          "vocabularyLabel": {
-            "de": "beschrijving"
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "http://xmlns.com/foaf/0.1/Document",
-          "range": {
-            "id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
-            "listedInDocument": false,
-            "vocabularyLabel": {
-              "de": "LangString"
-            },
-            "applicationProfileLabel": {
-              "de": "LangString"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "1"
-        },
         {
           "id": "http://purl.org/dc/terms/subject",
           "vocabularyLabel": {
@@ -2443,6 +2383,30 @@
           },
           "minCount": "0",
           "maxCount": "*"
+        },
+        {
+          "id": "http://purl.org/dc/elements/1.1/description",
+          "vocabularyLabel": {
+            "de": "beschrijving"
+          },
+          "applicationProfileLabel": {
+            "de": "Enter your translation here"
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "http://xmlns.com/foaf/0.1/Document",
+          "range": {
+            "id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+            "listedInDocument": false,
+            "vocabularyLabel": {
+              "de": "LangString"
+            },
+            "applicationProfileLabel": {
+              "de": "LangString"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
         }
       ]
     },
@@ -2521,6 +2485,144 @@
           },
           "minCount": "0",
           "maxCount": "1"
+        }
+      ]
+    },
+    {
+      "id": "https://vocab.belgif.be/ns/person#Residency",
+      "vocabularyLabel": {
+        "de": "Residency"
+      },
+      "applicationProfileLabel": {
+        "de": "Enter your translation here"
+      },
+      "applicationProfileDefinition": {
+        "de": "Enter your translation here"
+      },
+      "parents": [
+        {
+          "id": "http://todo.com/Version",
+          "vocabularyLabel": {
+            "de": "Version"
+          },
+          "applicationProfileLabel": {
+            "de": "Version"
+          }
+        }
+      ],
+      "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+      "properties": [
+        {
+          "id": "http://www.w3.org/ns/adms#status",
+          "vocabularyLabel": {
+            "de": "status"
+          },
+          "applicationProfileLabel": {
+            "de": "Enter your translation here"
+          },
+          "applicationProfileDefinition": {
+            "de": "Enter your translation here"
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://vocab.belgif.be/ns/person#Residency",
+          "range": {
+            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#ResidencyStatus",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "de": "ResidencyStatus"
+            },
+            "applicationProfileLabel": {
+              "de": "ResidencyStatus"
+            }
+          },
+          "minCount": "1",
+          "maxCount": "1"
+        },
+        {
+          "id": "http://todo.com/Residency.Person",
+          "vocabularyLabel": {
+            "de": "Residency.Person"
+          },
+          "applicationProfileLabel": {
+            "de": "Enter your translation here"
+          },
+          "applicationProfileDefinition": {
+            "de": "Enter your translation here"
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://vocab.belgif.be/ns/person#Residency",
+          "range": {
+            "id": "http://www.w3.org/ns/person#Person",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "de": "Person"
+            },
+            "applicationProfileLabel": {
+              "de": "Enter your translation here"
+            }
+          },
+          "minCount": "1",
+          "maxCount": "1"
+        },
+        {
+          "id": "http://todo.com/Residency.Jurisdiction",
+          "vocabularyLabel": {
+            "de": "Residency.Jurisdiction"
+          },
+          "applicationProfileLabel": {
+            "de": "Enter your translation here"
+          },
+          "applicationProfileDefinition": {
+            "de": "Enter your translation here"
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://vocab.belgif.be/ns/person#Residency",
+          "range": {
+            "id": "http://purl.org/dc/terms/Jurisdiction",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "de": "Jurisdiction"
+            },
+            "applicationProfileLabel": {
+              "de": "Enter your translation here"
+            }
+          },
+          "minCount": "1",
+          "maxCount": "1"
+        },
+        {
+          "id": "https://vocab.belgif.be/ns/person#hasPlaceOfResidence",
+          "vocabularyLabel": {
+            "de": "Enter your translation here"
+          },
+          "applicationProfileLabel": {
+            "de": "Enter your translation here"
+          },
+          "vocabularyDefinition": {
+            "de": "Enter your translation here"
+          },
+          "applicationProfileDefinition": {
+            "de": "Enter your translation here"
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://vocab.belgif.be/ns/person#Residency",
+          "range": {
+            "id": "https://vocab.belgif.be/ns/person#PlaceOfResidence",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "de": "Enter your translation here"
+            },
+            "applicationProfileLabel": {
+              "de": "Enter your translation here"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "*"
         }
       ]
     },
@@ -2984,6 +3086,9 @@
             "listedInDocument": true,
             "vocabularyLabel": {
               "de": "Credential"
+            },
+            "applicationProfileLabel": {
+              "de": "Enter your translation here"
             }
           },
           "minCount": "1",
@@ -3295,7 +3400,10 @@
         {
           "id": "http://vocab.belgif.be/ns/person#PersonRelation",
           "vocabularyLabel": {
-            "de": "PersonRelation"
+            "de": "InterpersonalRelationship"
+          },
+          "applicationProfileLabel": {
+            "de": "Enter your translation here"
           }
         }
       ],
@@ -3785,6 +3893,9 @@
           "id": "https://www.w3.org/2018/credentials#VerifiableCredential",
           "vocabularyLabel": {
             "de": "Credential"
+          },
+          "applicationProfileLabel": {
+            "de": "Enter your translation here"
           }
         }
       ],
@@ -4106,6 +4217,9 @@
           "id": "https://www.w3.org/2018/credentials#VerifiableCredential",
           "vocabularyLabel": {
             "de": "Credential"
+          },
+          "applicationProfileLabel": {
+            "de": "Enter your translation here"
           }
         }
       ],
@@ -4214,6 +4328,9 @@
           "id": "https://www.w3.org/2018/credentials#VerifiableCredential",
           "vocabularyLabel": {
             "de": "Credential"
+          },
+          "applicationProfileLabel": {
+            "de": "Enter your translation here"
           }
         }
       ],
@@ -4390,7 +4507,10 @@
         {
           "id": "http://vocab.belgif.be/ns/person#PersonRelation",
           "vocabularyLabel": {
-            "de": "PersonRelation"
+            "de": "InterpersonalRelationship"
+          },
+          "applicationProfileLabel": {
+            "de": "Enter your translation here"
           }
         }
       ],
@@ -4516,7 +4636,10 @@
         {
           "id": "http://vocab.belgif.be/ns/person#PersonRelation",
           "vocabularyLabel": {
-            "de": "PersonRelation"
+            "de": "InterpersonalRelationship"
+          },
+          "applicationProfileLabel": {
+            "de": "Enter your translation here"
           }
         }
       ],
@@ -4573,7 +4696,10 @@
         {
           "id": "http://vocab.belgif.be/ns/person#PersonRelation",
           "vocabularyLabel": {
-            "de": "PersonRelation"
+            "de": "InterpersonalRelationship"
+          },
+          "applicationProfileLabel": {
+            "de": "Enter your translation here"
           }
         }
       ],

@@ -1,6 +1,6 @@
 {
   "@id": "https://belgif.github.io/thematic/models/person",
-  "generatedAtTime": "2026-12-11T01:42:43.325Z",
+  "generatedAtTime": "2026-12-11T02:40:58.464Z",
   "classes": [
     {
       "@id": "urn:oslo-toolchain:d0fac78336bcdf6ae69dc7c5da50ed9cc7b1cd8e969a12b8336142000b6c0cb1",
@@ -231,16 +231,20 @@
       ]
     },
     {
-      "@id": "urn:oslo-toolchain:151597bbe6b3c20da842878e140f7c877c1e736533d8ed10fd6dcaeaf43efc97",
+      "@id": "urn:oslo-toolchain:4e8cf73f27ac0594e0e23937cef7bb37664c7e2c8c044839274c2d95ebe41294",
       "assignedURI": "http://vocab.belgif.be/ns/person#PersonRelation",
       "apLabel": [
+        {
+          "@language": "en",
+          "@value": "InterpersonalRelationship"
+        },
         {
           "@language": "nl",
           "@value": "Persoonsrelatie"
         },
         {
           "@language": "fr",
-          "@value": "Enter your translation here"
+          "@value": "RelationInterpersonnelle"
         }
       ],
       "apDefinition": [
@@ -249,8 +253,12 @@
           "@value": "Relatie tussen twee of meer personen."
         },
         {
+          "@language": "en",
+          "@value": "Relationship between two or more persons."
+        },
+        {
           "@language": "fr",
-          "@value": "Enter your translation here"
+          "@value": "Relation entre deux ou plusieurs personnes."
         }
       ]
     },
@@ -575,12 +583,12 @@
       "assignedURI": "https://vocab.belgif.be/ns/person#PlaceOfResidence",
       "vocLabel": [
         {
-          "@language": "nl",
-          "@value": "Verblijfplaats"
-        },
-        {
           "@language": "fr",
           "@value": "Résidence"
+        },
+        {
+          "@language": "nl",
+          "@value": "Verblijfplaats"
         },
         {
           "@language": "en",
@@ -803,22 +811,30 @@
       "assignedURI": "https://www.w3.org/2018/credentials#VerifiableCredential",
       "apLabel": [
         {
-          "@language": "nl",
+          "@language": "fr",
+          "@value": "Attestation"
+        },
+        {
+          "@language": "en",
           "@value": "Credential"
         },
         {
-          "@language": "fr",
-          "@value": "Enter your translation here"
+          "@language": "nl",
+          "@value": "Credential"
         }
       ],
       "apDefinition": [
         {
-          "@language": "nl",
-          "@value": "Een geheel van claims over een subject die door een uitgever worden verstrekt."
+          "@language": "en",
+          "@value": "A set of claims about a subject made by an issuer."
         },
         {
           "@language": "fr",
-          "@value": "Enter your translation here"
+          "@value": "Un ensemble d'affirmations concernant un sujet, émises par un émetteur."
+        },
+        {
+          "@language": "nl",
+          "@value": "Een geheel van claims over een subject die door een uitgever worden verstrekt."
         }
       ]
     },
@@ -1512,25 +1528,33 @@
     },
     {
       "@id": "urn:oslo-toolchain:4fdbe840425f3cad951e5054a7a02fd2476b7278b27c3197ccb4242d294a31f6",
-      "assignedURI": "https://data.vlaanderen.be/ns/persoon#Inwonerschap",
+      "assignedURI": "https://vocab.belgif.be/ns/person#Residency",
       "apLabel": [
+        {
+          "@language": "fr",
+          "@value": "Résidence"
+        },
+        {
+          "@language": "en",
+          "@value": "Residency"
+        },
         {
           "@language": "nl",
           "@value": "Inwonerschap"
-        },
-        {
-          "@language": "fr",
-          "@value": "Enter your translation here"
         }
       ],
       "apDefinition": [
+        {
+          "@language": "en",
+          "@value": "The fact that a person resides in a particular place or country."
+        },
         {
           "@language": "nl",
           "@value": "Het feit dat een Persoon verblijf houdt in een plaats of land."
         },
         {
           "@language": "fr",
-          "@value": "Enter your translation here"
+          "@value": "Le fait qu'une personne réside dans un lieu ou un pays donné."
         }
       ]
     },
@@ -3331,8 +3355,12 @@
           "@value": "datum"
         },
         {
+          "@language": "en",
+          "@value": "date"
+        },
+        {
           "@language": "fr",
-          "@value": "Enter your translation here"
+          "@value": "date"
         }
       ],
       "apDefinition": [
@@ -3341,8 +3369,12 @@
           "@value": "Datum waarop deJuridischeBeslissing is genomen."
         },
         {
+          "@language": "en",
+          "@value": "Date on which the judicial decision was rendered."
+        },
+        {
           "@language": "fr",
-          "@value": "Enter your translation here"
+          "@value": "Date à laquelle la décision judiciaire a été rendue."
         }
       ]
     },
@@ -3387,8 +3419,12 @@
           "@value": "datum"
         },
         {
+          "@language": "en",
+          "@value": "date"
+        },
+        {
           "@language": "fr",
-          "@value": "Enter your translation here"
+          "@value": "date"
         }
       ],
       "apDefinition": [
@@ -3397,8 +3433,12 @@
           "@value": "Datum waarop de Overschrijving plaatsvindt."
         },
         {
+          "@language": "en",
+          "@value": "Date on which the transcription takes place."
+        },
+        {
           "@language": "fr",
-          "@value": "Enter your translation here"
+          "@value": "Date à laquelle la transcription a lieu."
         }
       ]
     },
@@ -3412,7 +3452,11 @@
         },
         {
           "@language": "fr",
-          "@value": "Enter your translation here"
+          "@value": "description"
+        },
+        {
+          "@language": "en",
+          "@value": "description"
         }
       ],
       "apDefinition": [
@@ -3422,7 +3466,7 @@
         },
         {
           "@language": "fr",
-          "@value": "Enter your translation here"
+          "@value": "Description of the document."
         }
       ]
     },
@@ -5966,7 +6010,11 @@
         },
         {
           "@language": "fr",
-          "@value": "Enter your translation here"
+          "@value": "tribunal"
+        },
+        {
+          "@language": "en",
+          "@value": "court"
         }
       ],
       "vocDefinition": [
@@ -5975,8 +6023,12 @@
           "@value": "Rechtbank die de Beslissing heeft genomen."
         },
         {
+          "@language": "en",
+          "@value": "Court that issued the decision."
+        },
+        {
           "@language": "fr",
-          "@value": "Enter your translation here"
+          "@value": "Tribunal ayant rendu la décision."
         }
       ]
     },
@@ -6564,39 +6616,51 @@
     },
     {
       "@id": "urn:oslo-toolchain:9108b2758f4d3ac609d93e4505566eed0dd2d3a688db7770348a70e1a01d43fa",
-      "assignedURI": "https://data.vlaanderen.be/ns/persoon#Inwonerschap.persoon",
+      "assignedURI": "http://todo.com/Residency.Person",
       "apLabel": [
+        {
+          "@language": "en",
+          "@value": "person"
+        },
         {
           "@language": "nl",
           "@value": "persoon"
         },
         {
           "@language": "fr",
-          "@value": "Enter your translation here"
+          "@value": "personne"
         }
       ],
       "apDefinition": [
         {
-          "@language": "nl",
-          "@value": "De persoon waarvan het inwonerschap binnen de opgegeven Jurisdictie valt."
+          "@language": "fr",
+          "@value": "Personne dont la résidence relève de la juridiction indiquée."
         },
         {
-          "@language": "fr",
-          "@value": "Enter your translation here"
+          "@language": "en",
+          "@value": "Person whose residency falls within the specified jurisdiction."
+        },
+        {
+          "@language": "nl",
+          "@value": "De persoon waarvan het inwonerschap binnen de opgegeven Jurisdictie valt."
         }
       ]
     },
     {
       "@id": "urn:oslo-toolchain:08c6299f7539feeaa43210fae49447a1a88c4929453c9184c4f33274f50910f4",
-      "assignedURI": "https://data.vlaanderen.be/ns/persoon#Inwonerschap.binnenJurisdictie",
+      "assignedURI": "http://todo.com/Residency.Jurisdiction",
       "apLabel": [
         {
           "@language": "nl",
           "@value": "jurisdictie"
         },
         {
+          "@language": "en",
+          "@value": "jurisdiction"
+        },
+        {
           "@language": "fr",
-          "@value": "Enter your translation here"
+          "@value": "juridiction"
         }
       ],
       "apDefinition": [
@@ -6605,22 +6669,30 @@
           "@value": "Jurisdictie waarbinnen het inwonerschap (van een persoon) is gedefineerd."
         },
         {
+          "@language": "en",
+          "@value": "Jurisdiction within which a person's residency is defined."
+        },
+        {
           "@language": "fr",
-          "@value": "Enter your translation here"
+          "@value": "Juridiction dans laquelle la résidence d'une personne est définie."
         }
       ]
     },
     {
       "@id": "urn:oslo-toolchain:04fba4f4b15fa88a025adcd489d750eaa31b4fe0ea7cca9eea7adf5e01ce2fe7",
-      "assignedURI": "https://data.vlaanderen.be/ns/persoon#heeftInwonerschap",
+      "assignedURI": "https://vocab.belgif.be/ns/person#heeftInwonerschap",
       "vocLabel": [
         {
           "@language": "nl",
           "@value": "heeftInwonerschap"
         },
         {
+          "@language": "en",
+          "@value": "hasResidency"
+        },
+        {
           "@language": "fr",
-          "@value": "Enter your translation here"
+          "@value": "aResidence"
         }
       ],
       "vocDefinition": [
@@ -6629,8 +6701,12 @@
           "@value": "Inwonerschap van de persoon."
         },
         {
+          "@language": "en",
+          "@value": "Residency of the person."
+        },
+        {
           "@language": "fr",
-          "@value": "Enter your translation here"
+          "@value": "Résidence de la personne."
         }
       ]
     },
@@ -6675,22 +6751,30 @@
       "assignedURI": "http://vocab.belgif.be/ns/person#person1",
       "apLabel": [
         {
-          "@language": "nl",
-          "@value": "vanPersoon"
+          "@language": "fr",
+          "@value": "dePersonne"
         },
         {
-          "@language": "fr",
-          "@value": "Enter your translation here"
+          "@language": "en",
+          "@value": "fromPerson"
+        },
+        {
+          "@language": "nl",
+          "@value": "vanPersoon"
         }
       ],
       "apDefinition": [
         {
-          "@language": "nl",
-          "@value": "Persoon die een persoonsrelatie heeft."
+          "@language": "en",
+          "@value": "Person involved in the interpersonal relationship."
         },
         {
           "@language": "fr",
-          "@value": "Enter your translation here"
+          "@value": "Personne impliquée dans la relation interpersonnelle."
+        },
+        {
+          "@language": "nl",
+          "@value": "Persoon die betrokken is bij de persoonsrelatie."
         }
       ]
     },
@@ -6698,6 +6782,10 @@
       "@id": "urn:oslo-toolchain:eae9805c09da31251821b11d26e9b9c46b97c414476908ec030f3a8830fd7958",
       "assignedURI": "http://vocab.belgif.be/ns/person#person2",
       "apLabel": [
+        {
+          "@language": "en",
+          "@value": "withPerson"
+        },
         {
           "@language": "nl",
           "@value": "metPersoon"
@@ -6709,36 +6797,48 @@
       ],
       "apDefinition": [
         {
-          "@language": "nl",
-          "@value": "De persoon waarmee de persoon een relatie heeft."
+          "@language": "fr",
+          "@value": "Personne avec laquelle la personne est en relation."
         },
         {
-          "@language": "fr",
-          "@value": "Enter your translation here"
+          "@language": "en",
+          "@value": "Person with whom the person has a relationship."
+        },
+        {
+          "@language": "nl",
+          "@value": "De persoon waarmee de persoon een relatie heeft."
         }
       ]
     },
     {
-      "@id": "urn:oslo-toolchain:89859d8d95d9deabcc9ccc456dc653bb4f7d66b71ad96feeaec2f8c121740587",
+      "@id": "urn:oslo-toolchain:7e64b00f1534cce8ed1506f7f6dcc77d25cc2b7c09a45c74075173dc574925c0",
       "assignedURI": "http://vocab.belgif.be/ns/person#hasPersonRelation",
       "vocLabel": [
         {
-          "@language": "nl",
-          "@value": "heeftPersoonsrelatie"
+          "@language": "fr",
+          "@value": "aRelationInterpersonnelle"
         },
         {
-          "@language": "fr",
-          "@value": "Enter your translation here"
+          "@language": "en",
+          "@value": "hasInterpersonalRelationship"
+        },
+        {
+          "@language": "nl",
+          "@value": "heeftPersoonsrelatie"
         }
       ],
       "vocDefinition": [
         {
-          "@language": "nl",
-          "@value": "Persoonsrelatie van de persoon."
+          "@language": "fr",
+          "@value": "Relation interpersonnelle de la personne."
         },
         {
-          "@language": "fr",
-          "@value": "Enter your translation here"
+          "@language": "en",
+          "@value": "Interpersonal relationship of the person."
+        },
+        {
+          "@language": "nl",
+          "@value": "Persoonsrelatie van de persoon."
         }
       ]
     },
@@ -7386,7 +7486,7 @@
       "assignedURI": "http://todo.com/Version"
     },
     {
-      "@id": "urn:oslo-toolchain:151597bbe6b3c20da842878e140f7c877c1e736533d8ed10fd6dcaeaf43efc97"
+      "@id": "urn:oslo-toolchain:4e8cf73f27ac0594e0e23937cef7bb37664c7e2c8c044839274c2d95ebe41294"
     },
     {
       "@id": "urn:oslo-toolchain:00885efda7ef37aee67b6b7eb11ff04b67f5b7d876e417e66fd06d9e7cbadf91"

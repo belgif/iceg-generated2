@@ -25,6 +25,7 @@
     "ContactPoint": "https://schema.org/ContactPoint",
     "Contract": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractsContract",
     "Court": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Court",
+    "Credential": "https://www.w3.org/2018/credentials#VerifiableCredential",
     "CredentialSubject": "https://vocab.belgif.be/ns/person#CredentialSubject",
     "CredentialSubject.identifier": {
       "@container": "@set",
@@ -63,9 +64,14 @@
     },
     "IdentityProveType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#IdentityProveType",
     "Instant": "http://www.w3.org/2006/time#Instant",
+    "InterpersonalRelationship": "http://vocab.belgif.be/ns/person#PersonRelation",
     "Jurisdiction": "http://purl.org/dc/terms/Jurisdiction",
     "LangString": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
     "LegalDecisionDocument": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
+    "LegalDecisionDocument.date": {
+      "@id": "http://purl.org/dc/terms/date",
+      "@type": "http://www.w3.org/2001/XMLSchema#date"
+    },
     "LegalStayAddress": "https://vocab.belgif.be/ns/person#LegalStayAddress",
     "LifeEvent": "http://purl.org/vocab/bio/0.1/event",
     "LifeEvent.date": {
@@ -121,10 +127,6 @@
     "ProperInterval": "http://www.w3.org/2006/time#ProperInterval",
     "ReferenceAddress": "https://vocab.belgif.be/ns/person#ReferenceAddress",
     "Register": "https://data.vlaanderen.be/ns/generiek/Register",
-    "Register.date": {
-      "@id": "http://purl.org/dc/terms/date",
-      "@type": "http://www.w3.org/2001/XMLSchema#date"
-    },
     "RegisterType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#RegisterType",
     "RegisteredPerson": "https://vocab.belgif.be/ns/person#RegisteredPerson",
     "RegisteredPerson.credential": {
@@ -133,6 +135,7 @@
       "@type": "@id"
     },
     "Registration": "https://vocab.belgif.be/ns/person#Registration",
+    "Residency": "https://vocab.belgif.be/ns/person#Residency",
     "ResidencyStatus": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#ResidencyStatus",
     "Resource": "http://www.w3.org/2000/01/rdf-schema#Resource",
     "Sex": "https://vocab.belgif.be/ns/person#Sex",
@@ -208,8 +211,16 @@
       "@id": "https://vocab.belgif.be/ns/person#contract",
       "@type": "@id"
     },
+    "court": {
+      "@id": "https://data.vlaanderen.be/ns/generiek/court",
+      "@type": "@id"
+    },
+    "credentialSubject": {
+      "@id": "https://www.w3.org/2018/credentials#credentialSubject",
+      "@type": "@id"
+    },
     "date": {
-      "@id": "http://purl.org/dc/terms/issued",
+      "@id": "http://purl.org/dc/terms/date",
       "@type": "http://www.w3.org/2001/XMLSchema#date"
     },
     "dateOfDescent": {
@@ -223,6 +234,10 @@
     "descentType": {
       "@id": "https://vocab.belgif.be/ns/person#descentType",
       "@type": "@id"
+    },
+    "description": {
+      "@id": "http://purl.org/dc/elements/1.1/description",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
     },
     "email": {
       "@container": "@set",
@@ -240,6 +255,10 @@
     },
     "fromAgent": {
       "@id": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractsfromAgent",
+      "@type": "@id"
+    },
+    "fromPerson": {
+      "@id": "http://vocab.belgif.be/ns/person#person1",
       "@type": "@id"
     },
     "givenNames": {
@@ -272,6 +291,11 @@
       "@id": "http://www.w3.org/2006/time#hasEnd",
       "@type": "@id"
     },
+    "hasInterpersonalRelationship": {
+      "@container": "@set",
+      "@id": "http://vocab.belgif.be/ns/person#hasPersonRelation",
+      "@type": "@id"
+    },
     "hasMember": {
       "@container": "@set",
       "@id": "http://www.w3.org/ns/org#hasMember",
@@ -280,6 +304,16 @@
     "hasNationality": {
       "@container": "@set",
       "@id": "https://vocab.belgif.be/ns/person#hasNationality",
+      "@type": "@id"
+    },
+    "hasPlaceOfResidence": {
+      "@container": "@set",
+      "@id": "https://vocab.belgif.be/ns/person#hasPlaceOfResidence",
+      "@type": "@id"
+    },
+    "hasResidency": {
+      "@container": "@set",
+      "@id": "https://vocab.belgif.be/ns/person#heeftInwonerschap",
       "@type": "@id"
     },
     "hasSite": {
@@ -313,6 +347,18 @@
       "@id": "https://data.vlaanderen.be/ns/persoon#isHoofdVan",
       "@type": "@id"
     },
+    "issuanceDate": {
+      "@id": "https://www.w3.org/2018/credentials#issuanceDate",
+      "@type": "http://www.w3.org/2001/XMLSchema#dateTime"
+    },
+    "issuer": {
+      "@id": "https://www.w3.org/2018/credentials#issuer",
+      "@type": "@id"
+    },
+    "jurisdiction": {
+      "@id": "http://todo.com/Residency.Jurisdiction",
+      "@type": "@id"
+    },
     "memberOf": {
       "@container": "@set",
       "@id": "http://www.w3.org/ns/org#memberOf",
@@ -337,6 +383,10 @@
     },
     "passportNumber": {
       "@id": "http://www.w3.org/ns/adms#identifier",
+      "@type": "@id"
+    },
+    "person": {
+      "@id": "http://todo.com/Residency.Person",
       "@type": "@id"
     },
     "place": {
@@ -424,6 +474,14 @@
       "@id": "http://purl.org/dc/terms/type",
       "@type": "@id"
     },
+    "validFrom": {
+      "@id": "https://www.w3.org/2018/credentials#validFrom",
+      "@type": "http://www.w3.org/2001/XMLSchema#dateTime"
+    },
+    "validUntil": {
+      "@id": "https://www.w3.org/2018/credentials#validUntil",
+      "@type": "http://www.w3.org/2001/XMLSchema#dateTime"
+    },
     "value": {
       "@id": "https://schema.org/value",
       "@type": "@id"
@@ -435,6 +493,10 @@
     },
     "withAgent": {
       "@id": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractswithAgent",
+      "@type": "@id"
+    },
+    "withPerson": {
+      "@id": "http://vocab.belgif.be/ns/person#person2",
       "@type": "@id"
     },
     "year": {

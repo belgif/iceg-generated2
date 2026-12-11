@@ -14,13 +14,46 @@
       "default": "Descendance"
     },
     "enterYourTranslationHere": {
-      "$ref": "#/components/schemas/EnterYourTranslationHere"
+      "oneOf": [
+        {
+          "$ref": "#/components/schemas/Personne"
+        },
+        {
+          "$ref": "#/components/schemas/PersonneInscrite"
+        }
+      ],
+      "discriminator": {
+        "propertyName": "@type",
+        "mapping": {
+          "Personne": "#/components/schemas/Personne",
+          "PersonneInscrite": "#/components/schemas/PersonneInscrite"
+        }
+      }
     },
     "dateDeLignéE": {
       "$ref": "#/components/schemas/Instant"
+    },
+    "dePersonne": {
+      "oneOf": [
+        {
+          "$ref": "#/components/schemas/Personne"
+        },
+        {
+          "$ref": "#/components/schemas/PersonneInscrite"
+        }
+      ],
+      "discriminator": {
+        "propertyName": "@type",
+        "mapping": {
+          "Personne": "#/components/schemas/Personne",
+          "PersonneInscrite": "#/components/schemas/PersonneInscrite"
+        }
+      }
     }
   },
   "required": [
-    "@type"
+    "@type",
+    "dePersonne",
+    "enterYourTranslationHere"
   ]
 }

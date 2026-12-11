@@ -80,7 +80,7 @@
       "@type": "@id"
     },
     "IdentityProveType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#IdentityProveType",
-    "Inwonerschap": "https://data.vlaanderen.be/ns/persoon#Inwonerschap",
+    "Inwonerschap": "https://vocab.belgif.be/ns/person#Residency",
     "JuridischeUitspraakDocument": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
     "JuridischeUitspraakDocument.datum": {
       "@id": "http://purl.org/dc/terms/date",
@@ -346,7 +346,7 @@
     },
     "heeftInwonerschap": {
       "@container": "@set",
-      "@id": "https://data.vlaanderen.be/ns/persoon#heeftInwonerschap",
+      "@id": "https://vocab.belgif.be/ns/person#heeftInwonerschap",
       "@type": "@id"
     },
     "heeftNationaliteit": {
@@ -409,7 +409,7 @@
       "@type": "http://www.w3.org/2001/XMLSchema#string"
     },
     "jurisdictie": {
-      "@id": "https://data.vlaanderen.be/ns/persoon#Inwonerschap.binnenJurisdictie",
+      "@id": "http://todo.com/Residency.Jurisdiction",
       "@type": "@id"
     },
     "kaartnummer": {
@@ -471,7 +471,7 @@
       "@type": "@id"
     },
     "persoon": {
-      "@id": "https://data.vlaanderen.be/ns/persoon#Inwonerschap.persoon",
+      "@id": "http://todo.com/Residency.Person",
       "@type": "@id"
     },
     "plaats": {

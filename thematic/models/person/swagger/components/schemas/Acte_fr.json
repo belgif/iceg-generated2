@@ -15,6 +15,9 @@
     },
     "date": {
       "$ref": "#/components/schemas/Acte.date"
+    },
+    "description": {
+      "$ref": "#/components/schemas/Acte.description"
     }
   },
   "required": [

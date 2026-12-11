@@ -1,0 +1,6 @@
+{
+  "title": "LegalDecisionDocument.date",
+  "description": "Date on which the judicial decision was rendered.",
+  "type": "string",
+  "format": "date"
+}

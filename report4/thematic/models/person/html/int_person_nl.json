@@ -36,7 +36,7 @@
         {
           "id": "http://vocab.belgif.be/ns/person#PersonRelation",
           "vocabularyLabel": {
-            "nl": "PersonRelation"
+            "nl": "InterpersonalRelationship"
           },
           "applicationProfileLabel": {
             "nl": "Persoonsrelatie"
@@ -1715,7 +1715,7 @@
         {
           "id": "http://vocab.belgif.be/ns/person#PersonRelation",
           "vocabularyLabel": {
-            "nl": "PersonRelation"
+            "nl": "InterpersonalRelationship"
           },
           "applicationProfileLabel": {
             "nl": "Persoonsrelatie"
@@ -1899,7 +1899,7 @@
         {
           "id": "http://vocab.belgif.be/ns/person#PersonRelation",
           "vocabularyLabel": {
-            "nl": "PersonRelation"
+            "nl": "InterpersonalRelationship"
           },
           "applicationProfileLabel": {
             "nl": "Persoonsrelatie"
@@ -2037,7 +2037,7 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
-      "id": "https://data.vlaanderen.be/ns/persoon#Inwonerschap",
+      "id": "https://vocab.belgif.be/ns/person#Residency",
       "vocabularyLabel": {
         "nl": "Residency"
       },
@@ -2058,7 +2058,7 @@
           }
         }
       ],
-      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
         {
@@ -2077,7 +2077,7 @@
           },
           "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://data.vlaanderen.be/ns/persoon#Inwonerschap",
+          "domain": "https://vocab.belgif.be/ns/person#Residency",
           "range": {
             "id": "https://vocab.belgif.be/ns/person#PlaceOfResidence",
             "listedInDocument": true,
@@ -2092,7 +2092,7 @@
           "maxCount": "*"
         },
         {
-          "id": "https://data.vlaanderen.be/ns/persoon#Inwonerschap.binnenJurisdictie",
+          "id": "http://todo.com/Residency.Jurisdiction",
           "vocabularyLabel": {
             "nl": "Residency.Jurisdiction"
           },
@@ -2104,7 +2104,7 @@
           },
           "scope": "https://data.vlaanderen.be/id/concept/scope/External",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://data.vlaanderen.be/ns/persoon#Inwonerschap",
+          "domain": "https://vocab.belgif.be/ns/person#Residency",
           "range": {
             "id": "http://purl.org/dc/terms/Jurisdiction",
             "listedInDocument": true,
@@ -2119,7 +2119,7 @@
           "maxCount": "1"
         },
         {
-          "id": "https://data.vlaanderen.be/ns/persoon#Inwonerschap.persoon",
+          "id": "http://todo.com/Residency.Person",
           "vocabularyLabel": {
             "nl": "Residency.Person"
           },
@@ -2131,7 +2131,7 @@
           },
           "scope": "https://data.vlaanderen.be/id/concept/scope/External",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://data.vlaanderen.be/ns/persoon#Inwonerschap",
+          "domain": "https://vocab.belgif.be/ns/person#Residency",
           "range": {
             "id": "http://www.w3.org/ns/person#Person",
             "listedInDocument": true,
@@ -2158,7 +2158,7 @@
           },
           "scope": "https://data.vlaanderen.be/id/concept/scope/External",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://data.vlaanderen.be/ns/persoon#Inwonerschap",
+          "domain": "https://vocab.belgif.be/ns/person#Residency",
           "range": {
             "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#ResidencyStatus",
             "listedInDocument": true,
@@ -3509,7 +3509,7 @@
           "maxCount": "1"
         },
         {
-          "id": "https://data.vlaanderen.be/ns/persoon#heeftInwonerschap",
+          "id": "https://vocab.belgif.be/ns/person#heeftInwonerschap",
           "vocabularyLabel": {
             "nl": "heeftInwonerschap"
           },
@@ -3522,11 +3522,11 @@
           "applicationProfileDefinition": {
             "nl": "Inwonerschap van de persoon."
           },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "http://www.w3.org/ns/person#Person",
           "range": {
-            "id": "https://data.vlaanderen.be/ns/persoon#Inwonerschap",
+            "id": "https://vocab.belgif.be/ns/person#Residency",
             "listedInDocument": true,
             "vocabularyLabel": {
               "nl": "Residency"
@@ -3625,7 +3625,7 @@
             "id": "http://vocab.belgif.be/ns/person#PersonRelation",
             "listedInDocument": true,
             "vocabularyLabel": {
-              "nl": "PersonRelation"
+              "nl": "InterpersonalRelationship"
             },
             "applicationProfileLabel": {
               "nl": "Persoonsrelatie"
@@ -3989,7 +3989,7 @@
     {
       "id": "http://vocab.belgif.be/ns/person#PersonRelation",
       "vocabularyLabel": {
-        "nl": "PersonRelation"
+        "nl": "InterpersonalRelationship"
       },
       "applicationProfileLabel": {
         "nl": "Persoonsrelatie"
@@ -4047,7 +4047,7 @@
             "nl": "vanPersoon"
           },
           "applicationProfileDefinition": {
-            "nl": "Persoon die een persoonsrelatie heeft."
+            "nl": "Persoon die betrokken is bij de persoonsrelatie."
           },
           "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
@@ -4393,7 +4393,7 @@
         {
           "id": "http://vocab.belgif.be/ns/person#PersonRelation",
           "vocabularyLabel": {
-            "nl": "PersonRelation"
+            "nl": "InterpersonalRelationship"
           },
           "applicationProfileLabel": {
             "nl": "Persoonsrelatie"

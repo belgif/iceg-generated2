@@ -2,394 +2,6 @@
   "baseURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#",
   "classes": [
     {
-      "id": "http://vocab.belgif.be/ns/person#PersonRelation",
-      "vocabularyLabel": {
-        "en": "PersonRelation"
-      },
-      "parents": [
-        {
-          "id": "http://todo.com/Version",
-          "vocabularyLabel": {
-            "en": "Version"
-          },
-          "applicationProfileLabel": {
-            "en": "Version"
-          }
-        }
-      ],
-      "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
-      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-      "properties": [
-        {
-          "id": "http://vocab.belgif.be/ns/person#person1",
-          "vocabularyLabel": {
-            "en": "Person (source)"
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "http://vocab.belgif.be/ns/person#PersonRelation",
-          "range": {
-            "id": "http://www.w3.org/ns/person#Person",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "en": "Person"
-            },
-            "applicationProfileLabel": {
-              "en": "Person"
-            }
-          },
-          "minCount": "1",
-          "maxCount": "1"
-        },
-        {
-          "id": "http://vocab.belgif.be/ns/person#person2",
-          "vocabularyLabel": {
-            "en": "Person (target)"
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "http://vocab.belgif.be/ns/person#PersonRelation",
-          "range": {
-            "id": "http://www.w3.org/ns/person#Person",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "en": "Person"
-            },
-            "applicationProfileLabel": {
-              "en": "Person"
-            }
-          },
-          "minCount": "1",
-          "maxCount": "1"
-        }
-      ]
-    },
-    {
-      "id": "https://www.w3.org/2018/credentials#VerifiableCredential",
-      "vocabularyLabel": {
-        "en": "Credential"
-      },
-      "parents": [
-        {
-          "id": "https://data.vlaanderen.be/ns/generiek#VersieVolgensTransactietijd",
-          "vocabularyLabel": {
-            "en": "Version"
-          }
-        }
-      ],
-      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-      "properties": [
-        {
-          "id": "https://www.w3.org/2018/credentials#credentialSubject",
-          "vocabularyLabel": {
-            "en": "credentialSubject"
-          },
-          "applicationProfileLabel": {
-            "en": "credentialSubject"
-          },
-          "applicationProfileDefinition": {
-            "en": "Reference to the subject of the Credential and the claims made about them."
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://www.w3.org/2018/credentials#VerifiableCredential",
-          "range": {
-            "id": "https://vocab.belgif.be/ns/person#CredentialSubject",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "en": "CredentialSubject"
-            },
-            "applicationProfileLabel": {
-              "en": "CredentialSubject"
-            }
-          }
-        },
-        {
-          "id": "http://www.w3.org/ns/adms#identifier",
-          "vocabularyLabel": {
-            "en": "identifier"
-          },
-          "applicationProfileLabel": {
-            "en": "identifier"
-          },
-          "applicationProfileDefinition": {
-            "en": "Identifier of the Credential."
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://www.w3.org/2018/credentials#VerifiableCredential",
-          "range": {
-            "id": "http://www.w3.org/ns/adms#Identifier",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "en": "Identifier"
-            },
-            "applicationProfileLabel": {
-              "en": "Identifier"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "*"
-        },
-        {
-          "id": "https://www.w3.org/2018/credentials#issuanceDate",
-          "vocabularyLabel": {
-            "en": "issuanceDate"
-          },
-          "applicationProfileLabel": {
-            "en": "issuanceDate"
-          },
-          "applicationProfileDefinition": {
-            "en": "Moment at which the credential was issued."
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://www.w3.org/2018/credentials#VerifiableCredential",
-          "range": {
-            "id": "http://www.w3.org/2001/XMLSchema#dateTime",
-            "listedInDocument": false,
-            "vocabularyLabel": {
-              "en": "DateTime"
-            },
-            "applicationProfileLabel": {
-              "en": "DateTime"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "1"
-        },
-        {
-          "id": "https://www.w3.org/2018/credentials#issuer",
-          "vocabularyLabel": {
-            "en": "issuer"
-          },
-          "applicationProfileLabel": {
-            "en": "issuer"
-          },
-          "applicationProfileDefinition": {
-            "en": "The entity that issues the credential and bears responsibility for the claims made therein."
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://www.w3.org/2018/credentials#VerifiableCredential",
-          "range": {
-            "id": "http://purl.org/dc/terms/Agent",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "en": "Agent"
-            },
-            "applicationProfileLabel": {
-              "en": "Agent"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "1"
-        },
-        {
-          "id": "http://purl.org/dc/elements/1.1/type",
-          "vocabularyLabel": {
-            "en": "type"
-          },
-          "applicationProfileLabel": {
-            "en": "type"
-          },
-          "vocabularyDefinition": {
-            "en": "Kind of the Credential."
-          },
-          "applicationProfileDefinition": {
-            "en": "Kind of the Credential."
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://www.w3.org/2018/credentials#VerifiableCredential",
-          "range": {
-            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CredentialType",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "en": "CredentialType"
-            },
-            "applicationProfileLabel": {
-              "en": "CredentialType"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "1"
-        },
-        {
-          "id": "https://www.w3.org/2018/credentials#validFrom",
-          "vocabularyLabel": {
-            "en": "validFrom"
-          },
-          "applicationProfileLabel": {
-            "en": "validFrom"
-          },
-          "applicationProfileDefinition": {
-            "en": "The point in time from which the credential is valid."
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://www.w3.org/2018/credentials#VerifiableCredential",
-          "range": {
-            "id": "http://www.w3.org/2001/XMLSchema#dateTime",
-            "listedInDocument": false,
-            "vocabularyLabel": {
-              "en": "DateTime"
-            },
-            "applicationProfileLabel": {
-              "en": "DateTime"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "1"
-        },
-        {
-          "id": "https://www.w3.org/2018/credentials#validUntil",
-          "vocabularyLabel": {
-            "en": "validUntil"
-          },
-          "applicationProfileLabel": {
-            "en": "validUntil"
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://www.w3.org/2018/credentials#VerifiableCredential",
-          "range": {
-            "id": "http://www.w3.org/2001/XMLSchema#dateTime",
-            "listedInDocument": false,
-            "vocabularyLabel": {
-              "en": "DateTime"
-            },
-            "applicationProfileLabel": {
-              "en": "DateTime"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "1"
-        }
-      ]
-    },
-    {
-      "id": "https://data.vlaanderen.be/ns/persoon#Inwonerschap",
-      "vocabularyLabel": {
-        "en": "Residency"
-      },
-      "parents": [
-        {
-          "id": "http://todo.com/Version",
-          "vocabularyLabel": {
-            "en": "Version"
-          },
-          "applicationProfileLabel": {
-            "en": "Version"
-          }
-        }
-      ],
-      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-      "properties": [
-        {
-          "id": "https://data.vlaanderen.be/ns/persoon#Inwonerschap.persoon",
-          "vocabularyLabel": {
-            "en": "Residency.Person"
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://data.vlaanderen.be/ns/persoon#Inwonerschap",
-          "range": {
-            "id": "http://www.w3.org/ns/person#Person",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "en": "Person"
-            },
-            "applicationProfileLabel": {
-              "en": "Person"
-            }
-          },
-          "minCount": "1",
-          "maxCount": "1"
-        },
-        {
-          "id": "https://data.vlaanderen.be/ns/persoon#Inwonerschap.binnenJurisdictie",
-          "vocabularyLabel": {
-            "en": "Residency.Jurisdiction"
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://data.vlaanderen.be/ns/persoon#Inwonerschap",
-          "range": {
-            "id": "http://purl.org/dc/terms/Jurisdiction",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "en": "Jurisdiction"
-            },
-            "applicationProfileLabel": {
-              "en": "Jurisdiction"
-            }
-          },
-          "minCount": "1",
-          "maxCount": "1"
-        },
-        {
-          "id": "https://vocab.belgif.be/ns/person#hasPlaceOfResidence",
-          "vocabularyLabel": {
-            "en": "hasPlaceOfResidence"
-          },
-          "applicationProfileLabel": {
-            "en": "hasPlaceOfResidence"
-          },
-          "vocabularyDefinition": {
-            "en": "Place where a person stays."
-          },
-          "applicationProfileDefinition": {
-            "en": "Place where a person stays."
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://data.vlaanderen.be/ns/persoon#Inwonerschap",
-          "range": {
-            "id": "https://vocab.belgif.be/ns/person#PlaceOfResidence",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "en": "PlaceOfResidence"
-            },
-            "applicationProfileLabel": {
-              "en": "PlaceOfResidence"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "*"
-        },
-        {
-          "id": "http://www.w3.org/ns/adms#status",
-          "vocabularyLabel": {
-            "en": "status"
-          },
-          "applicationProfileLabel": {
-            "en": "status"
-          },
-          "applicationProfileDefinition": {
-            "en": "The status of the residency."
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://data.vlaanderen.be/ns/persoon#Inwonerschap",
-          "range": {
-            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#ResidencyStatus",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "en": "ResidencyStatus"
-            },
-            "applicationProfileLabel": {
-              "en": "ResidencyStatus"
-            }
-          },
-          "minCount": "1",
-          "maxCount": "1"
-        }
-      ]
-    },
-    {
       "id": "https://data.vlaanderen.be/ns/generiek/Act",
       "vocabularyLabel": {
         "en": "Act"
@@ -750,6 +362,9 @@
           "id": "https://www.w3.org/2018/credentials#VerifiableCredential",
           "vocabularyLabel": {
             "en": "Credential"
+          },
+          "applicationProfileLabel": {
+            "en": "Credential"
           }
         }
       ],
@@ -952,7 +567,10 @@
         {
           "id": "http://vocab.belgif.be/ns/person#PersonRelation",
           "vocabularyLabel": {
-            "en": "PersonRelation"
+            "en": "InterpersonalRelationship"
+          },
+          "applicationProfileLabel": {
+            "en": "InterpersonalRelationship"
           }
         }
       ],
@@ -1155,6 +773,217 @@
       },
       "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "id": "https://www.w3.org/2018/credentials#VerifiableCredential",
+      "vocabularyLabel": {
+        "en": "Credential"
+      },
+      "applicationProfileLabel": {
+        "en": "Credential"
+      },
+      "applicationProfileDefinition": {
+        "en": "A set of claims about a subject made by an issuer."
+      },
+      "parents": [
+        {
+          "id": "https://data.vlaanderen.be/ns/generiek#VersieVolgensTransactietijd",
+          "vocabularyLabel": {
+            "en": "Version"
+          }
+        }
+      ],
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+      "properties": [
+        {
+          "id": "https://www.w3.org/2018/credentials#credentialSubject",
+          "vocabularyLabel": {
+            "en": "credentialSubject"
+          },
+          "applicationProfileLabel": {
+            "en": "credentialSubject"
+          },
+          "applicationProfileDefinition": {
+            "en": "Reference to the subject of the Credential and the claims made about them."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://www.w3.org/2018/credentials#VerifiableCredential",
+          "range": {
+            "id": "https://vocab.belgif.be/ns/person#CredentialSubject",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "en": "CredentialSubject"
+            },
+            "applicationProfileLabel": {
+              "en": "CredentialSubject"
+            }
+          }
+        },
+        {
+          "id": "http://www.w3.org/ns/adms#identifier",
+          "vocabularyLabel": {
+            "en": "identifier"
+          },
+          "applicationProfileLabel": {
+            "en": "identifier"
+          },
+          "applicationProfileDefinition": {
+            "en": "Identifier of the Credential."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://www.w3.org/2018/credentials#VerifiableCredential",
+          "range": {
+            "id": "http://www.w3.org/ns/adms#Identifier",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "en": "Identifier"
+            },
+            "applicationProfileLabel": {
+              "en": "Identifier"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "*"
+        },
+        {
+          "id": "https://www.w3.org/2018/credentials#issuanceDate",
+          "vocabularyLabel": {
+            "en": "issuanceDate"
+          },
+          "applicationProfileLabel": {
+            "en": "issuanceDate"
+          },
+          "applicationProfileDefinition": {
+            "en": "Moment at which the credential was issued."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://www.w3.org/2018/credentials#VerifiableCredential",
+          "range": {
+            "id": "http://www.w3.org/2001/XMLSchema#dateTime",
+            "listedInDocument": false,
+            "vocabularyLabel": {
+              "en": "DateTime"
+            },
+            "applicationProfileLabel": {
+              "en": "DateTime"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
+          "id": "https://www.w3.org/2018/credentials#issuer",
+          "vocabularyLabel": {
+            "en": "issuer"
+          },
+          "applicationProfileLabel": {
+            "en": "issuer"
+          },
+          "applicationProfileDefinition": {
+            "en": "The entity that issues the credential and bears responsibility for the claims made therein."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://www.w3.org/2018/credentials#VerifiableCredential",
+          "range": {
+            "id": "http://purl.org/dc/terms/Agent",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "en": "Agent"
+            },
+            "applicationProfileLabel": {
+              "en": "Agent"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
+          "id": "http://purl.org/dc/elements/1.1/type",
+          "vocabularyLabel": {
+            "en": "type"
+          },
+          "applicationProfileLabel": {
+            "en": "type"
+          },
+          "vocabularyDefinition": {
+            "en": "Kind of the Credential."
+          },
+          "applicationProfileDefinition": {
+            "en": "Kind of the Credential."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://www.w3.org/2018/credentials#VerifiableCredential",
+          "range": {
+            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CredentialType",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "en": "CredentialType"
+            },
+            "applicationProfileLabel": {
+              "en": "CredentialType"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
+          "id": "https://www.w3.org/2018/credentials#validFrom",
+          "vocabularyLabel": {
+            "en": "validFrom"
+          },
+          "applicationProfileLabel": {
+            "en": "validFrom"
+          },
+          "applicationProfileDefinition": {
+            "en": "The point in time from which the credential is valid."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://www.w3.org/2018/credentials#VerifiableCredential",
+          "range": {
+            "id": "http://www.w3.org/2001/XMLSchema#dateTime",
+            "listedInDocument": false,
+            "vocabularyLabel": {
+              "en": "DateTime"
+            },
+            "applicationProfileLabel": {
+              "en": "DateTime"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
+          "id": "https://www.w3.org/2018/credentials#validUntil",
+          "vocabularyLabel": {
+            "en": "validUntil"
+          },
+          "applicationProfileLabel": {
+            "en": "validUntil"
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://www.w3.org/2018/credentials#VerifiableCredential",
+          "range": {
+            "id": "http://www.w3.org/2001/XMLSchema#dateTime",
+            "listedInDocument": false,
+            "vocabularyLabel": {
+              "en": "DateTime"
+            },
+            "applicationProfileLabel": {
+              "en": "DateTime"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        }
+      ]
     },
     {
       "id": "https://vocab.belgif.be/ns/person#CredentialSubject",
@@ -1401,7 +1230,10 @@
         {
           "id": "http://vocab.belgif.be/ns/person#PersonRelation",
           "vocabularyLabel": {
-            "en": "PersonRelation"
+            "en": "InterpersonalRelationship"
+          },
+          "applicationProfileLabel": {
+            "en": "InterpersonalRelationship"
           }
         }
       ],
@@ -1496,27 +1328,6 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
         {
-          "id": "http://purl.org/dc/elements/1.1/description",
-          "vocabularyLabel": {
-            "en": "beschrijving"
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "http://xmlns.com/foaf/0.1/Document",
-          "range": {
-            "id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
-            "listedInDocument": false,
-            "vocabularyLabel": {
-              "en": "LangString"
-            },
-            "applicationProfileLabel": {
-              "en": "LangString"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "1"
-        },
-        {
           "id": "http://purl.org/dc/terms/subject",
           "vocabularyLabel": {
             "en": "^onderwerp"
@@ -1557,6 +1368,30 @@
           },
           "minCount": "0",
           "maxCount": "*"
+        },
+        {
+          "id": "http://purl.org/dc/elements/1.1/description",
+          "vocabularyLabel": {
+            "en": "beschrijving"
+          },
+          "applicationProfileLabel": {
+            "en": "description"
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "http://xmlns.com/foaf/0.1/Document",
+          "range": {
+            "id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+            "listedInDocument": false,
+            "vocabularyLabel": {
+              "en": "LangString"
+            },
+            "applicationProfileLabel": {
+              "en": "LangString"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
         }
       ]
     },
@@ -2088,7 +1923,10 @@
         {
           "id": "http://vocab.belgif.be/ns/person#PersonRelation",
           "vocabularyLabel": {
-            "en": "PersonRelation"
+            "en": "InterpersonalRelationship"
+          },
+          "applicationProfileLabel": {
+            "en": "InterpersonalRelationship"
           }
         }
       ],
@@ -2229,6 +2067,9 @@
           "id": "https://www.w3.org/2018/credentials#VerifiableCredential",
           "vocabularyLabel": {
             "en": "Credential"
+          },
+          "applicationProfileLabel": {
+            "en": "Credential"
           }
         }
       ],
@@ -2304,6 +2145,87 @@
       },
       "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "id": "http://vocab.belgif.be/ns/person#PersonRelation",
+      "vocabularyLabel": {
+        "en": "InterpersonalRelationship"
+      },
+      "applicationProfileLabel": {
+        "en": "InterpersonalRelationship"
+      },
+      "applicationProfileDefinition": {
+        "en": "Relationship between two or more persons."
+      },
+      "parents": [
+        {
+          "id": "http://todo.com/Version",
+          "vocabularyLabel": {
+            "en": "Version"
+          },
+          "applicationProfileLabel": {
+            "en": "Version"
+          }
+        }
+      ],
+      "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+      "properties": [
+        {
+          "id": "http://vocab.belgif.be/ns/person#person1",
+          "vocabularyLabel": {
+            "en": "Person (source)"
+          },
+          "applicationProfileLabel": {
+            "en": "fromPerson"
+          },
+          "applicationProfileDefinition": {
+            "en": "Person involved in the interpersonal relationship."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "http://vocab.belgif.be/ns/person#PersonRelation",
+          "range": {
+            "id": "http://www.w3.org/ns/person#Person",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "en": "Person"
+            },
+            "applicationProfileLabel": {
+              "en": "Person"
+            }
+          },
+          "minCount": "1",
+          "maxCount": "1"
+        },
+        {
+          "id": "http://vocab.belgif.be/ns/person#person2",
+          "vocabularyLabel": {
+            "en": "Person (target)"
+          },
+          "applicationProfileLabel": {
+            "en": "withPerson"
+          },
+          "applicationProfileDefinition": {
+            "en": "Person with whom the person has a relationship."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "http://vocab.belgif.be/ns/person#PersonRelation",
+          "range": {
+            "id": "http://www.w3.org/ns/person#Person",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "en": "Person"
+            },
+            "applicationProfileLabel": {
+              "en": "Person"
+            }
+          },
+          "minCount": "1",
+          "maxCount": "1"
+        }
+      ]
     },
     {
       "id": "http://purl.org/dc/terms/Jurisdiction",
@@ -2400,27 +2322,6 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
         {
-          "id": "http://purl.org/dc/terms/date",
-          "vocabularyLabel": {
-            "en": "date"
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
-          "range": {
-            "id": "http://www.w3.org/2001/XMLSchema#date",
-            "listedInDocument": false,
-            "vocabularyLabel": {
-              "en": "Date"
-            },
-            "applicationProfileLabel": {
-              "en": "Date"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "1"
-        },
-        {
           "id": "http://purl.org/dc/terms/spatial",
           "vocabularyLabel": {
             "en": "place"
@@ -2443,6 +2344,18 @@
         },
         {
           "id": "https://data.vlaanderen.be/ns/generiek/court",
+          "vocabularyLabel": {
+            "en": "court"
+          },
+          "applicationProfileLabel": {
+            "en": "court"
+          },
+          "vocabularyDefinition": {
+            "en": "Court that issued the decision."
+          },
+          "applicationProfileDefinition": {
+            "en": "Court that issued the decision."
+          },
           "scope": "https://data.vlaanderen.be/id/concept/scope/External",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
@@ -2454,6 +2367,33 @@
             },
             "applicationProfileLabel": {
               "en": "Court"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
+          "id": "http://purl.org/dc/terms/date",
+          "vocabularyLabel": {
+            "en": "date"
+          },
+          "applicationProfileLabel": {
+            "en": "date"
+          },
+          "applicationProfileDefinition": {
+            "en": "Date on which the judicial decision was rendered."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
+          "range": {
+            "id": "http://www.w3.org/2001/XMLSchema#date",
+            "listedInDocument": false,
+            "vocabularyLabel": {
+              "en": "Date"
+            },
+            "applicationProfileLabel": {
+              "en": "Date"
             }
           },
           "minCount": "0",
@@ -2712,7 +2652,10 @@
         {
           "id": "http://vocab.belgif.be/ns/person#PersonRelation",
           "vocabularyLabel": {
-            "en": "PersonRelation"
+            "en": "InterpersonalRelationship"
+          },
+          "applicationProfileLabel": {
+            "en": "InterpersonalRelationship"
           }
         }
       ],
@@ -3184,6 +3127,9 @@
           "id": "https://www.w3.org/2018/credentials#VerifiableCredential",
           "vocabularyLabel": {
             "en": "Credential"
+          },
+          "applicationProfileLabel": {
+            "en": "Credential"
           }
         }
       ],
@@ -3343,36 +3289,6 @@
           "maxCount": "*"
         },
         {
-          "id": "https://data.vlaanderen.be/ns/persoon#heeftInwonerschap",
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "http://www.w3.org/ns/person#Person",
-          "range": {
-            "id": "https://data.vlaanderen.be/ns/persoon#Inwonerschap",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "en": "Residency"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "*"
-        },
-        {
-          "id": "http://vocab.belgif.be/ns/person#hasPersonRelation",
-          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "http://www.w3.org/ns/person#Person",
-          "range": {
-            "id": "http://vocab.belgif.be/ns/person#PersonRelation",
-            "listedInDocument": true,
-            "vocabularyLabel": {
-              "en": "PersonRelation"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "*"
-        },
-        {
           "id": "http://www.w3.org/ns/person#/AlternativeName",
           "vocabularyLabel": {
             "en": "alternativeName"
@@ -3480,6 +3396,9 @@
             "id": "https://www.w3.org/2018/credentials#VerifiableCredential",
             "listedInDocument": true,
             "vocabularyLabel": {
+              "en": "Credential"
+            },
+            "applicationProfileLabel": {
               "en": "Credential"
             }
           },
@@ -3707,6 +3626,36 @@
           "maxCount": "1"
         },
         {
+          "id": "http://vocab.belgif.be/ns/person#hasPersonRelation",
+          "vocabularyLabel": {
+            "en": "hasInterpersonalRelationship"
+          },
+          "applicationProfileLabel": {
+            "en": "hasInterpersonalRelationship"
+          },
+          "vocabularyDefinition": {
+            "en": "Interpersonal relationship of the person."
+          },
+          "applicationProfileDefinition": {
+            "en": "Interpersonal relationship of the person."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "http://www.w3.org/ns/person#Person",
+          "range": {
+            "id": "http://vocab.belgif.be/ns/person#PersonRelation",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "en": "InterpersonalRelationship"
+            },
+            "applicationProfileLabel": {
+              "en": "InterpersonalRelationship"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "*"
+        },
+        {
           "id": "https://vocab.belgif.be/ns/person#hasNationality",
           "vocabularyLabel": {
             "en": "hasNationality"
@@ -3731,6 +3680,36 @@
             },
             "applicationProfileLabel": {
               "en": "Nationality"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "*"
+        },
+        {
+          "id": "https://vocab.belgif.be/ns/person#heeftInwonerschap",
+          "vocabularyLabel": {
+            "en": "hasResidency"
+          },
+          "applicationProfileLabel": {
+            "en": "hasResidency"
+          },
+          "vocabularyDefinition": {
+            "en": "Residency of the person."
+          },
+          "applicationProfileDefinition": {
+            "en": "Residency of the person."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "http://www.w3.org/ns/person#Person",
+          "range": {
+            "id": "https://vocab.belgif.be/ns/person#Residency",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "en": "Residency"
+            },
+            "applicationProfileLabel": {
+              "en": "Residency"
             }
           },
           "minCount": "0",
@@ -4194,6 +4173,9 @@
             "listedInDocument": true,
             "vocabularyLabel": {
               "en": "Credential"
+            },
+            "applicationProfileLabel": {
+              "en": "Credential"
             }
           },
           "minCount": "1",
@@ -4320,6 +4302,144 @@
             }
           },
           "minCount": "0",
+          "maxCount": "1"
+        }
+      ]
+    },
+    {
+      "id": "https://vocab.belgif.be/ns/person#Residency",
+      "vocabularyLabel": {
+        "en": "Residency"
+      },
+      "applicationProfileLabel": {
+        "en": "Residency"
+      },
+      "applicationProfileDefinition": {
+        "en": "The fact that a person resides in a particular place or country."
+      },
+      "parents": [
+        {
+          "id": "http://todo.com/Version",
+          "vocabularyLabel": {
+            "en": "Version"
+          },
+          "applicationProfileLabel": {
+            "en": "Version"
+          }
+        }
+      ],
+      "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+      "properties": [
+        {
+          "id": "https://vocab.belgif.be/ns/person#hasPlaceOfResidence",
+          "vocabularyLabel": {
+            "en": "hasPlaceOfResidence"
+          },
+          "applicationProfileLabel": {
+            "en": "hasPlaceOfResidence"
+          },
+          "vocabularyDefinition": {
+            "en": "Place where a person stays."
+          },
+          "applicationProfileDefinition": {
+            "en": "Place where a person stays."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://vocab.belgif.be/ns/person#Residency",
+          "range": {
+            "id": "https://vocab.belgif.be/ns/person#PlaceOfResidence",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "en": "PlaceOfResidence"
+            },
+            "applicationProfileLabel": {
+              "en": "PlaceOfResidence"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "*"
+        },
+        {
+          "id": "http://todo.com/Residency.Jurisdiction",
+          "vocabularyLabel": {
+            "en": "Residency.Jurisdiction"
+          },
+          "applicationProfileLabel": {
+            "en": "jurisdiction"
+          },
+          "applicationProfileDefinition": {
+            "en": "Jurisdiction within which a person's residency is defined."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://vocab.belgif.be/ns/person#Residency",
+          "range": {
+            "id": "http://purl.org/dc/terms/Jurisdiction",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "en": "Jurisdiction"
+            },
+            "applicationProfileLabel": {
+              "en": "Jurisdiction"
+            }
+          },
+          "minCount": "1",
+          "maxCount": "1"
+        },
+        {
+          "id": "http://todo.com/Residency.Person",
+          "vocabularyLabel": {
+            "en": "Residency.Person"
+          },
+          "applicationProfileLabel": {
+            "en": "person"
+          },
+          "applicationProfileDefinition": {
+            "en": "Person whose residency falls within the specified jurisdiction."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://vocab.belgif.be/ns/person#Residency",
+          "range": {
+            "id": "http://www.w3.org/ns/person#Person",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "en": "Person"
+            },
+            "applicationProfileLabel": {
+              "en": "Person"
+            }
+          },
+          "minCount": "1",
+          "maxCount": "1"
+        },
+        {
+          "id": "http://www.w3.org/ns/adms#status",
+          "vocabularyLabel": {
+            "en": "status"
+          },
+          "applicationProfileLabel": {
+            "en": "status"
+          },
+          "applicationProfileDefinition": {
+            "en": "The status of the residency."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://vocab.belgif.be/ns/person#Residency",
+          "range": {
+            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#ResidencyStatus",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "en": "ResidencyStatus"
+            },
+            "applicationProfileLabel": {
+              "en": "ResidencyStatus"
+            }
+          },
+          "minCount": "1",
           "maxCount": "1"
         }
       ]
@@ -4794,27 +4914,6 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
         {
-          "id": "http://purl.org/dc/terms/date",
-          "vocabularyLabel": {
-            "en": "date"
-          },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
-          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://vocab.belgif.be/ns/person#Transcription",
-          "range": {
-            "id": "http://www.w3.org/2001/XMLSchema#date",
-            "listedInDocument": false,
-            "vocabularyLabel": {
-              "en": "Date"
-            },
-            "applicationProfileLabel": {
-              "en": "Date"
-            }
-          },
-          "minCount": "0",
-          "maxCount": "1"
-        },
-        {
           "id": "http://purl.org/dc/terms/references",
           "vocabularyLabel": {
             "en": "transcriptionOf"
@@ -4851,6 +4950,33 @@
             },
             "applicationProfileLabel": {
               "en": "Location"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
+          "id": "http://purl.org/dc/terms/date",
+          "vocabularyLabel": {
+            "en": "date"
+          },
+          "applicationProfileLabel": {
+            "en": "date"
+          },
+          "applicationProfileDefinition": {
+            "en": "Date on which the transcription takes place."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://vocab.belgif.be/ns/person#Transcription",
+          "range": {
+            "id": "http://www.w3.org/2001/XMLSchema#date",
+            "listedInDocument": false,
+            "vocabularyLabel": {
+              "en": "Date"
+            },
+            "applicationProfileLabel": {
+              "en": "Date"
             }
           },
           "minCount": "0",

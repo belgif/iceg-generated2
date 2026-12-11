@@ -1,0 +1,6 @@
+{
+  "title": "Transcription.date",
+  "description": "Date on which the transcription takes place.",
+  "type": "string",
+  "format": "date"
+}

@@ -12,6 +12,9 @@
       "description": "Object type (klasse Transcription)",
       "pattern": "^Transcription$",
       "default": "Transcription"
+    },
+    "date": {
+      "$ref": "#/components/schemas/Transcription.date"
     }
   },
   "required": [

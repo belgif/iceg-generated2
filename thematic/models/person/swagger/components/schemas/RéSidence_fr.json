@@ -1,0 +1,76 @@
+{
+  "title": "RéSidence",
+  "type": "object",
+  "description": "Le fait qu'une personne réside dans un lieu ou un pays donné.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse RéSidence)",
+      "pattern": "^RéSidence$",
+      "default": "RéSidence"
+    },
+    "statut": {
+      "$ref": "#/components/schemas/ResidencyStatus"
+    },
+    "personne": {
+      "oneOf": [
+        {
+          "$ref": "#/components/schemas/Personne"
+        },
+        {
+          "$ref": "#/components/schemas/PersonneInscrite"
+        }
+      ],
+      "discriminator": {
+        "propertyName": "@type",
+        "mapping": {
+          "Personne": "#/components/schemas/Personne",
+          "PersonneInscrite": "#/components/schemas/PersonneInscrite"
+        }
+      }
+    },
+    "juridiction": {
+      "$ref": "#/components/schemas/Juridiction"
+    },
+    "aPourLieuDeRéSidence": {
+      "type": "array",
+      "description": "Lieu où une personne séjourne. Lijst van RéSidence items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Domicile"
+          },
+          {
+            "$ref": "#/components/schemas/AdresseD'AbsenceTemporaire"
+          },
+          {
+            "$ref": "#/components/schemas/AdresseL’éTranger"
+          },
+          {
+            "$ref": "#/components/schemas/AdresseDeSéJourLéGale"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Domicile": "#/components/schemas/Domicile",
+            "AdresseD'AbsenceTemporaire": "#/components/schemas/AdresseD'AbsenceTemporaire",
+            "AdresseL’éTranger": "#/components/schemas/AdresseL’éTranger",
+            "AdresseDeSéJourLéGale": "#/components/schemas/AdresseDeSéJourLéGale"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type",
+    "statut",
+    "personne",
+    "juridiction"
+  ]
+}

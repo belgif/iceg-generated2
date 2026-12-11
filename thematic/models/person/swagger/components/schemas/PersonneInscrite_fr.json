@@ -21,6 +21,32 @@
       },
       "minItems": 1
     },
+    "credential": {
+      "type": "array",
+      "description": "Référence aux qualifications d'une personne. Lijst van Attestation items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/PreuveD’Identité"
+          },
+          {
+            "$ref": "#/components/schemas/Certificate"
+          },
+          {
+            "$ref": "#/components/schemas/Passporte"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "PreuveD’Identité": "#/components/schemas/PreuveD’Identité",
+            "Certificate": "#/components/schemas/Certificate",
+            "Passporte": "#/components/schemas/Passporte"
+          }
+        }
+      },
+      "minItems": 1
+    },
     "préNoms": {
       "type": "array",
       "description": "Premier prénom et autres prénom. Lijst van String items.",
@@ -106,6 +132,44 @@
       },
       "minItems": 1
     },
+    "aResidence": {
+      "type": "array",
+      "description": "Résidence de la personne. Lijst van RéSidence items.",
+      "items": {
+        "$ref": "#/components/schemas/RéSidence"
+      },
+      "minItems": 1
+    },
+    "aRelationInterpersonnelle": {
+      "type": "array",
+      "description": "Relation interpersonnelle de la personne. Lijst van RelationInterpersonnelle items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Descendance"
+          },
+          {
+            "$ref": "#/components/schemas/RelationDeMenage"
+          },
+          {
+            "$ref": "#/components/schemas/Cohabitation"
+          },
+          {
+            "$ref": "#/components/schemas/Mariage"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Descendance": "#/components/schemas/Descendance",
+            "RelationDeMenage": "#/components/schemas/RelationDeMenage",
+            "Cohabitation": "#/components/schemas/Cohabitation",
+            "Mariage": "#/components/schemas/Mariage"
+          }
+        }
+      },
+      "minItems": 1
+    },
     "membreDe": {
       "type": "array",
       "description": "Indique qu'une personne est membre de l'Organisation sans précision sur la nature de cet engagement ou du rôle joué. Lijst van MéNage items.",
@@ -125,6 +189,7 @@
   },
   "required": [
     "@type",
-    "inscription"
+    "inscription",
+    "credential"
   ]
 }

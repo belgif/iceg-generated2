@@ -15,9 +15,45 @@
     },
     "lieu": {
       "$ref": "#/components/schemas/Lieu"
+    },
+    "dePersonne": {
+      "oneOf": [
+        {
+          "$ref": "#/components/schemas/Personne"
+        },
+        {
+          "$ref": "#/components/schemas/PersonneInscrite"
+        }
+      ],
+      "discriminator": {
+        "propertyName": "@type",
+        "mapping": {
+          "Personne": "#/components/schemas/Personne",
+          "PersonneInscrite": "#/components/schemas/PersonneInscrite"
+        }
+      }
+    },
+    "enterYourTranslationHere": {
+      "oneOf": [
+        {
+          "$ref": "#/components/schemas/Personne"
+        },
+        {
+          "$ref": "#/components/schemas/PersonneInscrite"
+        }
+      ],
+      "discriminator": {
+        "propertyName": "@type",
+        "mapping": {
+          "Personne": "#/components/schemas/Personne",
+          "PersonneInscrite": "#/components/schemas/PersonneInscrite"
+        }
+      }
     }
   },
   "required": [
-    "@type"
+    "@type",
+    "dePersonne",
+    "enterYourTranslationHere"
   ]
 }

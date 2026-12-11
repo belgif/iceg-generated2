@@ -21,6 +21,32 @@
       },
       "minItems": 1
     },
+    "credential": {
+      "type": "array",
+      "description": "Reference to the credential of the Person. Lijst van Credential items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/IdentityProve"
+          },
+          {
+            "$ref": "#/components/schemas/Certificate"
+          },
+          {
+            "$ref": "#/components/schemas/Passport"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "IdentityProve": "#/components/schemas/IdentityProve",
+            "Certificate": "#/components/schemas/Certificate",
+            "Passport": "#/components/schemas/Passport"
+          }
+        }
+      },
+      "minItems": 1
+    },
     "givenNames": {
       "type": "array",
       "description": "Given names of the person (given names also known as firstnames). Lijst van String items.",
@@ -95,6 +121,44 @@
       },
       "minItems": 1
     },
+    "hasResidency": {
+      "type": "array",
+      "description": "Residency of the person. Lijst van Residency items.",
+      "items": {
+        "$ref": "#/components/schemas/Residency"
+      },
+      "minItems": 1
+    },
+    "hasInterpersonalRelationship": {
+      "type": "array",
+      "description": "Interpersonal relationship of the person. Lijst van InterpersonalRelationship items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/HouseholdRelation"
+          },
+          {
+            "$ref": "#/components/schemas/Marriage"
+          },
+          {
+            "$ref": "#/components/schemas/Cohabitation"
+          },
+          {
+            "$ref": "#/components/schemas/Descent"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "HouseholdRelation": "#/components/schemas/HouseholdRelation",
+            "Marriage": "#/components/schemas/Marriage",
+            "Cohabitation": "#/components/schemas/Cohabitation",
+            "Descent": "#/components/schemas/Descent"
+          }
+        }
+      },
+      "minItems": 1
+    },
     "memberOf": {
       "type": "array",
       "description": "Indicates that a person is a member of the Organization with no indication of the nature of that membership or the role played. Lijst van Household items.",
@@ -114,6 +178,7 @@
   },
   "required": [
     "@type",
-    "registration"
+    "registration",
+    "credential"
   ]
 }

@@ -12,6 +12,9 @@
       "description": "Object type (klasse Document)",
       "pattern": "^Document$",
       "default": "Document"
+    },
+    "description": {
+      "$ref": "#/components/schemas/Document.description"
     }
   },
   "required": [
