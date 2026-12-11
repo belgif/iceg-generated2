@@ -22,6 +22,11 @@
     "CoordonnéS": "https://schema.org/ContactPoint",
     "Court": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Court",
     "CredentialSubject": "https://vocab.belgif.be/ns/person#CredentialSubject",
+    "CredentialSubject.identificateur": {
+      "@container": "@set",
+      "@id": "https://vocab.belgif.be/ns/person#identifier",
+      "@type": "@id"
+    },
     "CredentialType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CredentialType",
     "Date": "http://www.w3.org/2001/XMLSchema#date",
     "DateEtHeureGéNéRalesDescription": "http://www.w3.org/2006/time#GeneralDateTimeDescription",
@@ -176,6 +181,10 @@
       "@type": "@id"
     },
     "Volonté": "https://vocab.belgif.be/ns/person#Willpower",
+    "aAgent": {
+      "@id": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractsfromAgent",
+      "@type": "@id"
+    },
     "aPourNationalité": {
       "@container": "@set",
       "@id": "https://vocab.belgif.be/ns/person#hasNationality",
@@ -220,8 +229,8 @@
       "@id": "http://purl.org/dc/terms/creator",
       "@type": "@id"
     },
-    "bron": {
-      "@id": "http://purl.org/vocab/bio/0.1/bron",
+    "avecAgent": {
+      "@id": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractswithAgent",
       "@type": "@id"
     },
     "contract": {
@@ -295,6 +304,7 @@
       "@type": "@id"
     },
     "identificateur": {
+      "@container": "@set",
       "@id": "http://www.w3.org/ns/adms#identifier",
       "@type": "@id"
     },
@@ -421,6 +431,10 @@
       "@id": "https://schema.org/website",
       "@type": "http://www.w3.org/2001/XMLSchema#anyURI"
     },
+    "source": {
+      "@id": "http://purl.org/vocab/bio/0.1/source",
+      "@type": "@id"
+    },
     "statut": {
       "@id": "http://www.w3.org/ns/adms#status",
       "@type": "@id"
@@ -438,6 +452,10 @@
       "@container": "@set",
       "@id": "https://schema.org/telephone",
       "@type": "http://www.w3.org/2000/01/rdf-schema#Literal"
+    },
+    "valeur": {
+      "@id": "https://schema.org/value",
+      "@type": "@id"
     },
     "ÉVéNementDeVie": "http://purl.org/vocab/bio/0.1/event",
     "ÉVéNementDeVie.date": {

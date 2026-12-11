@@ -30,10 +30,6 @@
     "TemporaryAbscenceReason": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#TemporaryAbscenceReason",
     "TitleType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#TitleType",
     "URI": "http://www.w3.org/2001/XMLSchema#anyURI",
-    "bron": {
-      "@id": "http://purl.org/vocab/bio/0.1/bron",
-      "@type": "@id"
-    },
     "enterYourTranslationHere": {
       "@id": "http://purl.org/dc/terms/type",
       "@type": "@id"
@@ -45,6 +41,10 @@
     },
     "siteAddress": {
       "@id": "http://www.w3.org/ns/org#siteAddress",
+      "@type": "@id"
+    },
+    "source": {
+      "@id": "http://purl.org/vocab/bio/0.1/source",
       "@type": "@id"
     }
   }

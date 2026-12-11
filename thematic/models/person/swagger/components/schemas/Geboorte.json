@@ -13,7 +13,10 @@
       "pattern": "^Geboorte$",
       "default": "Geboorte"
     },
-    "bron": {
+    "akte": {
+      "$ref": "#/components/schemas/Akte"
+    },
+    "source": {
       "$ref": "#/components/schemas/SourceType"
     },
     "datum": {

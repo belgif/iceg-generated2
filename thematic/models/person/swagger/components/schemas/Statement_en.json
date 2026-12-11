@@ -15,6 +15,14 @@
     },
     "date": {
       "$ref": "#/components/schemas/Statement.date"
+    },
+    "identifier": {
+      "type": "array",
+      "description": "Identifier of the Statement. Lijst van Identifier items.",
+      "items": {
+        "$ref": "#/components/schemas/Identifier"
+      },
+      "minItems": 1
     }
   },
   "required": [

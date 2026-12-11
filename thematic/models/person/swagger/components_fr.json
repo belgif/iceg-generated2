@@ -119,20 +119,6 @@
           "@id"
         ]
       },
-      "DeclarationType": {
-        "title": "DeclarationType",
-        "type": "object",
-        "description": "Enumeratie van DeclarationType",
-        "properties": {
-          "@id": {
-            "type": "string",
-            "format": "uri"
-          }
-        },
-        "required": [
-          "@id"
-        ]
-      },
       "SourceType": {
         "title": "SourceType",
         "type": "object",
@@ -179,6 +165,20 @@
         "title": "PassportStatus",
         "type": "object",
         "description": "Enumeratie van PassportStatus",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "DeclarationType": {
+        "title": "DeclarationType",
+        "type": "object",
+        "description": "Enumeratie van DeclarationType",
         "properties": {
           "@id": {
             "type": "string",
@@ -515,6 +515,14 @@
           },
           "date": {
             "$ref": "#/components/schemas/DéClaration.date"
+          },
+          "identificateur": {
+            "type": "array",
+            "description": "Identificateur de la Déclaration. Lijst van Identificateur items.",
+            "items": {
+              "$ref": "#/components/schemas/Identificateur"
+            },
+            "minItems": 1
           }
         },
         "required": [
@@ -690,6 +698,14 @@
           },
           "date": {
             "$ref": "#/components/schemas/Contrat.date"
+          },
+          "identificateur": {
+            "type": "array",
+            "description": "Identificateur de la Contract. Lijst van Identificateur items.",
+            "items": {
+              "$ref": "#/components/schemas/Identificateur"
+            },
+            "minItems": 1
           },
           "lieu": {
             "$ref": "#/components/schemas/Lieu"
@@ -1013,7 +1029,7 @@
             "pattern": "^Naissance$",
             "default": "Naissance"
           },
-          "bron": {
+          "source": {
             "$ref": "#/components/schemas/SourceType"
           },
           "date": {
@@ -1644,6 +1660,14 @@
               "$ref": "#/components/schemas/ValeurStructuréE"
             },
             "minItems": 1
+          },
+          "identificateur": {
+            "type": "array",
+            "description": "Identificateur de la CredentialSubject. Lijst van Identificateur items.",
+            "items": {
+              "$ref": "#/components/schemas/Identificateur"
+            },
+            "minItems": 1
           }
         },
         "required": [
@@ -2010,6 +2034,14 @@
           },
           "date": {
             "$ref": "#/components/schemas/ContratD’ObsèQues.date"
+          },
+          "identificateur": {
+            "type": "array",
+            "description": "Identificateur de la Contract. Lijst van Identificateur items.",
+            "items": {
+              "$ref": "#/components/schemas/Identificateur"
+            },
+            "minItems": 1
           },
           "lieu": {
             "$ref": "#/components/schemas/Lieu"
@@ -2474,6 +2506,13 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Emplacement` op te halen."
       },
+      "DéClaration.identificateur": {
+        "operationId": "DéClarationGET",
+        "parameters": {
+          "id": "$response.body#/DéClaration.identificateur/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificateur` op te halen."
+      },
       "DéClaration.sujet": {
         "operationId": "DéClarationGET",
         "parameters": {
@@ -2579,12 +2618,40 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Parents` op te halen."
       },
+      "Contrat.identificateur": {
+        "operationId": "ContratGET",
+        "parameters": {
+          "id": "$response.body#/Contrat.identificateur/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificateur` op te halen."
+      },
       "Contrat.lieu": {
         "operationId": "ContratGET",
         "parameters": {
           "id": "$response.body#/Contrat.lieu/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Lieu` op te halen."
+      },
+      "Contrat.avecAgent": {
+        "operationId": "ContratGET",
+        "parameters": {
+          "id": "$response.body#/Contrat.avecAgent/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Agent` op te halen."
+      },
+      "Contrat.aAgent": {
+        "operationId": "ContratGET",
+        "parameters": {
+          "id": "$response.body#/Contrat.aAgent/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Agent` op te halen."
+      },
+      "Lieu.identificateur": {
+        "operationId": "LieuGET",
+        "parameters": {
+          "id": "$response.body#/Lieu.identificateur/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificateur` op te halen."
       },
       "Registre.type": {
         "operationId": "RegistreGET",
@@ -2621,10 +2688,10 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Nationality` op te halen."
       },
-      "Naissance.bron": {
+      "Naissance.source": {
         "operationId": "NaissanceGET",
         "parameters": {
-          "id": "$response.body#/Naissance.bron/@id"
+          "id": "$response.body#/Naissance.source/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `SourceType` op te halen."
       },
@@ -2936,6 +3003,13 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificateur` op te halen."
       },
+      "PreuveD’Identité.déCernéPar": {
+        "operationId": "PreuveD’IdentitéGET",
+        "parameters": {
+          "id": "$response.body#/PreuveD’Identité.déCernéPar/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Agent` op te halen."
+      },
       "PreuveD’Identité.credentialSubject": {
         "operationId": "PreuveD’IdentitéGET",
         "parameters": {
@@ -2949,6 +3023,13 @@
           "id": "$response.body#/CredentialSubject.aRevendication/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `ValeurStructuréE` op te halen."
+      },
+      "CredentialSubject.identificateur": {
+        "operationId": "CredentialSubjectGET",
+        "parameters": {
+          "id": "$response.body#/CredentialSubject.identificateur/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificateur` op te halen."
       },
       "Parents.lieu": {
         "operationId": "ParentsGET",
@@ -3006,6 +3087,13 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificateur` op te halen."
       },
+      "Certificate.déCernéPar": {
+        "operationId": "CertificateGET",
+        "parameters": {
+          "id": "$response.body#/Certificate.déCernéPar/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Agent` op te halen."
+      },
       "Certificate.credentialSubject": {
         "operationId": "CertificateGET",
         "parameters": {
@@ -3040,6 +3128,13 @@
           "id": "$response.body#/Passporte.identificateur/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificateur` op te halen."
+      },
+      "Passporte.déCernéPar": {
+        "operationId": "PassporteGET",
+        "parameters": {
+          "id": "$response.body#/Passporte.déCernéPar/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Agent` op te halen."
       },
       "Passporte.credentialSubject": {
         "operationId": "PassporteGET",
@@ -3090,12 +3185,33 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Organisation` op te halen."
       },
+      "ContratD’ObsèQues.identificateur": {
+        "operationId": "ContratD’ObsèQuesGET",
+        "parameters": {
+          "id": "$response.body#/ContratD’ObsèQues.identificateur/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificateur` op te halen."
+      },
       "ContratD’ObsèQues.lieu": {
         "operationId": "ContratD’ObsèQuesGET",
         "parameters": {
           "id": "$response.body#/ContratD’ObsèQues.lieu/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Lieu` op te halen."
+      },
+      "ContratD’ObsèQues.avecAgent": {
+        "operationId": "ContratD’ObsèQuesGET",
+        "parameters": {
+          "id": "$response.body#/ContratD’ObsèQues.avecAgent/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Agent` op te halen."
+      },
+      "ContratD’ObsèQues.aAgent": {
+        "operationId": "ContratD’ObsèQuesGET",
+        "parameters": {
+          "id": "$response.body#/ContratD’ObsèQues.aAgent/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Agent` op te halen."
       }
     }
   }

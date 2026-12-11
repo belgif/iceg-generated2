@@ -111,20 +111,6 @@
           "@type"
         ]
       },
-      "DeclarationType": {
-        "title": "DeclarationType",
-        "type": "object",
-        "description": "Enumeratie van DeclarationType",
-        "properties": {
-          "@id": {
-            "type": "string",
-            "format": "uri"
-          }
-        },
-        "required": [
-          "@id"
-        ]
-      },
       "SourceType": {
         "title": "SourceType",
         "type": "object",
@@ -171,6 +157,20 @@
         "title": "PassportStatus",
         "type": "object",
         "description": "Enumeratie van PassportStatus",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "DeclarationType": {
+        "title": "DeclarationType",
+        "type": "object",
+        "description": "Enumeratie van DeclarationType",
         "properties": {
           "@id": {
             "type": "string",
@@ -316,10 +316,10 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `EnterYourTranslationHere` op te halen."
       },
-      "EnterYourTranslationHere.bron": {
+      "EnterYourTranslationHere.source": {
         "operationId": "EnterYourTranslationHereGET",
         "parameters": {
-          "id": "$response.body#/EnterYourTranslationHere.bron/@id"
+          "id": "$response.body#/EnterYourTranslationHere.source/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `SourceType` op te halen."
       },

@@ -13,7 +13,7 @@
       "pattern": "^Birth$",
       "default": "Birth"
     },
-    "bron": {
+    "source": {
       "$ref": "#/components/schemas/SourceType"
     },
     "date": {

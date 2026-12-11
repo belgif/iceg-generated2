@@ -37,6 +37,11 @@
     "Court": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Court",
     "Credential": "https://www.w3.org/2018/credentials#VerifiableCredential",
     "CredentialSubject": "https://vocab.belgif.be/ns/person#CredentialSubject",
+    "CredentialSubject.identificator": {
+      "@container": "@set",
+      "@id": "https://vocab.belgif.be/ns/person#identifier",
+      "@type": "@id"
+    },
     "CredentialType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CredentialType",
     "Date": "http://www.w3.org/2001/XMLSchema#date",
     "DateTime": "http://www.w3.org/2001/XMLSchema#dateTime",
@@ -221,6 +226,10 @@
       "@id": "https://vocab.belgif.be/ns/person#descentType",
       "@type": "@id"
     },
+    "akte": {
+      "@id": "https://vocab.belgif.be/ns/person#Overlijden.akte",
+      "@type": "@id"
+    },
     "begindatum": {
       "@id": "https://schema.org/startDate",
       "@type": "@id"
@@ -229,12 +238,8 @@
       "@id": "http://purl.org/dc/elements/1.1/description",
       "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
     },
-    "bron": {
-      "@id": "http://purl.org/vocab/bio/0.1/bron",
-      "@type": "@id"
-    },
     "brontype": {
-      "@id": "https://vocab.belgif.be/ns/person#bron",
+      "@id": "https://vocab.belgif.be/ns/person#source",
       "@type": "@id"
     },
     "busnummer": {
@@ -373,6 +378,7 @@
       "@type": "http://www.w3.org/2001/XMLSchema#string"
     },
     "identificator": {
+      "@container": "@set",
       "@id": "http://www.w3.org/ns/adms#identifier",
       "@type": "@id"
     },
@@ -422,6 +428,10 @@
       "@id": "http://www.w3.org/2006/time#month",
       "@type": "http://www.w3.org/2001/XMLSchema#string"
     },
+    "metAgent": {
+      "@id": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractswithAgent",
+      "@type": "@id"
+    },
     "metPersoon": {
       "@id": "http://vocab.belgif.be/ns/person#person2",
       "@type": "@id"
@@ -446,6 +456,14 @@
     "ouders": {
       "@container": "@set",
       "@id": "http://todo.com/parents",
+      "@type": "@id"
+    },
+    "overschrijving": {
+      "@id": "https://vocab.belgif.be/ns/person#Overlijden.overschrijving",
+      "@type": "@id"
+    },
+    "overschrijvingVan": {
+      "@id": "http://purl.org/dc/terms/references",
       "@type": "@id"
     },
     "paspoortnummer": {
@@ -497,6 +515,10 @@
       "@id": "http://www.w3.org/ns/org#siteAddress",
       "@type": "@id"
     },
+    "source": {
+      "@id": "http://purl.org/vocab/bio/0.1/source",
+      "@type": "@id"
+    },
     "status": {
       "@id": "http://www.w3.org/ns/adms#status",
       "@type": "@id"
@@ -522,20 +544,28 @@
       "@id": "http://purl.org/dc/terms/type",
       "@type": "@id"
     },
+    "uitgereiktDoor": {
+      "@id": "https://www.w3.org/2018/credentials#issuer",
+      "@type": "@id"
+    },
     "uitgereiktOp": {
       "@id": "https://www.w3.org/2018/credentials#issuanceDate",
       "@type": "http://www.w3.org/2001/XMLSchema#dateTime"
     },
     "uitspraak": {
-      "@id": "https://vocab.belgif.be/ns/person#uitspraak",
+      "@id": "https://vocab.belgif.be/ns/person#declaration",
       "@type": "@id"
     },
     "uitspraaktype": {
-      "@id": "https://vocab.belgif.be/ns/person#uitspraaktype",
+      "@id": "https://vocab.belgif.be/ns/person#declarationType",
       "@type": "@id"
     },
     "van": {
       "@id": "http://www.w3.org/2006/time#hasBeginning",
+      "@type": "@id"
+    },
+    "vanAgent": {
+      "@id": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractsfromAgent",
       "@type": "@id"
     },
     "vanPersoon": {
@@ -571,6 +601,10 @@
       "@container": "@set",
       "@id": "http://vocab.belgif.be/ns/person#givenNames",
       "@type": "http://www.w3.org/2001/XMLSchema#string"
+    },
+    "waarde": {
+      "@id": "https://schema.org/value",
+      "@type": "@id"
     },
     "website": {
       "@container": "@set",

@@ -15,6 +15,14 @@
     },
     "plaatsnaam": {
       "$ref": "#/components/schemas/Plaats.plaatsnaam"
+    },
+    "identificator": {
+      "type": "array",
+      "description": "Identificator van de Persoon. Lijst van Identificator items.",
+      "items": {
+        "$ref": "#/components/schemas/Identificator"
+      },
+      "minItems": 1
     }
   },
   "required": [

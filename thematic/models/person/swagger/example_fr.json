@@ -887,6 +887,13 @@
               }
             },
             "links": {
+              "DéClaration.identificateur": {
+                "operationId": "DéClarationGET",
+                "parameters": {
+                  "id": "$response.body#/DéClaration.identificateur/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificateur` op te halen."
+              },
               "DéClaration.sujet": {
                 "operationId": "DéClarationGET",
                 "parameters": {
@@ -1396,12 +1403,33 @@
               }
             },
             "links": {
+              "Contrat.identificateur": {
+                "operationId": "ContratGET",
+                "parameters": {
+                  "id": "$response.body#/Contrat.identificateur/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificateur` op te halen."
+              },
               "Contrat.lieu": {
                 "operationId": "ContratGET",
                 "parameters": {
                   "id": "$response.body#/Contrat.lieu/@id"
                 },
                 "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Lieu` op te halen."
+              },
+              "Contrat.avecAgent": {
+                "operationId": "ContratGET",
+                "parameters": {
+                  "id": "$response.body#/Contrat.avecAgent/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Agent` op te halen."
+              },
+              "Contrat.aAgent": {
+                "operationId": "ContratGET",
+                "parameters": {
+                  "id": "$response.body#/Contrat.aAgent/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Agent` op te halen."
               }
             }
           },
@@ -1602,6 +1630,15 @@
                 "schema": {
                   "$ref": "#/components/schemas/Lieu"
                 }
+              }
+            },
+            "links": {
+              "Lieu.identificateur": {
+                "operationId": "LieuGET",
+                "parameters": {
+                  "id": "$response.body#/Lieu.identificateur/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificateur` op te halen."
               }
             }
           },
@@ -4647,10 +4684,10 @@
               }
             },
             "links": {
-              "Naissance.bron": {
+              "Naissance.source": {
                 "operationId": "NaissanceGET",
                 "parameters": {
-                  "id": "$response.body#/Naissance.bron/@id"
+                  "id": "$response.body#/Naissance.source/@id"
                 },
                 "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `SourceType` op te halen."
               },
@@ -7727,205 +7764,6 @@
         }
       }
     },
-    "/id/DeclarationType/{id}": {
-      "get": {
-        "operationId": "DeclarationTypeGET",
-        "parameters": [
-          {
-            "name": "id",
-            "required": true,
-            "in": "path",
-            "description": "Identificator van een DeclarationType object.",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "DeclarationType object gevonden.",
-            "content": {
-              "application/ld+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/DeclarationType"
-                }
-              }
-            }
-          },
-          "400": {
-            "description": "Invalid data supplied.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "DeclarationTypeGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          },
-          "401": {
-            "description": "Invalid authorization.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "DeclarationTypeGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          },
-          "403": {
-            "description": "Authentication failed.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "DeclarationTypeGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          },
-          "404": {
-            "description": "Resource not found.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "DeclarationTypeGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          },
-          "412": {
-            "description": "Pre-condition failed.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "DeclarationTypeGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          },
-          "500": {
-            "description": "Unexpected Server Error.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "DeclarationTypeGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          },
-          "502": {
-            "description": "Bad Gateway.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "DeclarationTypeGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          },
-          "503": {
-            "description": "Service unavailable.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "DeclarationTypeGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          },
-          "504": {
-            "description": "Gateway Timeout.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "DeclarationTypeGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          }
-        }
-      }
-    },
     "/id/SourceType/{id}": {
       "get": {
         "operationId": "SourceTypeGET",
@@ -8580,6 +8418,13 @@
                 },
                 "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificateur` op te halen."
               },
+              "PreuveD’Identité.déCernéPar": {
+                "operationId": "PreuveD’IdentitéGET",
+                "parameters": {
+                  "id": "$response.body#/PreuveD’Identité.déCernéPar/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Agent` op te halen."
+              },
               "PreuveD’Identité.credentialSubject": {
                 "operationId": "PreuveD’IdentitéGET",
                 "parameters": {
@@ -8995,6 +8840,13 @@
                   "id": "$response.body#/CredentialSubject.aRevendication/@id"
                 },
                 "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `ValeurStructuréE` op te halen."
+              },
+              "CredentialSubject.identificateur": {
+                "operationId": "CredentialSubjectGET",
+                "parameters": {
+                  "id": "$response.body#/CredentialSubject.identificateur/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificateur` op te halen."
               }
             }
           },
@@ -9456,6 +9308,13 @@
                 },
                 "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificateur` op te halen."
               },
+              "Certificate.déCernéPar": {
+                "operationId": "CertificateGET",
+                "parameters": {
+                  "id": "$response.body#/Certificate.déCernéPar/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Agent` op te halen."
+              },
               "Certificate.credentialSubject": {
                 "operationId": "CertificateGET",
                 "parameters": {
@@ -9692,6 +9551,13 @@
                   "id": "$response.body#/Passporte.identificateur/@id"
                 },
                 "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificateur` op te halen."
+              },
+              "Passporte.déCernéPar": {
+                "operationId": "PassporteGET",
+                "parameters": {
+                  "id": "$response.body#/Passporte.déCernéPar/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Agent` op te halen."
               },
               "Passporte.credentialSubject": {
                 "operationId": "PassporteGET",
@@ -10065,6 +9931,205 @@
             "links": {
               "Problemdetail.type": {
                 "operationId": "PassportStatusGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          }
+        }
+      }
+    },
+    "/id/DeclarationType/{id}": {
+      "get": {
+        "operationId": "DeclarationTypeGET",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "description": "Identificator van een DeclarationType object.",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "DeclarationType object gevonden.",
+            "content": {
+              "application/ld+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DeclarationType"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid data supplied.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "DeclarationTypeGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          },
+          "401": {
+            "description": "Invalid authorization.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "DeclarationTypeGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          },
+          "403": {
+            "description": "Authentication failed.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "DeclarationTypeGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "DeclarationTypeGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          },
+          "412": {
+            "description": "Pre-condition failed.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "DeclarationTypeGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          },
+          "500": {
+            "description": "Unexpected Server Error.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "DeclarationTypeGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          },
+          "502": {
+            "description": "Bad Gateway.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "DeclarationTypeGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          },
+          "503": {
+            "description": "Service unavailable.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "DeclarationTypeGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          },
+          "504": {
+            "description": "Gateway Timeout.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "DeclarationTypeGET",
                 "parameters": {
                   "type": "$response.body#/type"
                 },
@@ -12353,12 +12418,33 @@
                 },
                 "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Organisation` op te halen."
               },
+              "ContratD’ObsèQues.identificateur": {
+                "operationId": "ContratD’ObsèQuesGET",
+                "parameters": {
+                  "id": "$response.body#/ContratD’ObsèQues.identificateur/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificateur` op te halen."
+              },
               "ContratD’ObsèQues.lieu": {
                 "operationId": "ContratD’ObsèQuesGET",
                 "parameters": {
                   "id": "$response.body#/ContratD’ObsèQues.lieu/@id"
                 },
                 "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Lieu` op te halen."
+              },
+              "ContratD’ObsèQues.avecAgent": {
+                "operationId": "ContratD’ObsèQuesGET",
+                "parameters": {
+                  "id": "$response.body#/ContratD’ObsèQues.avecAgent/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Agent` op te halen."
+              },
+              "ContratD’ObsèQues.aAgent": {
+                "operationId": "ContratD’ObsèQuesGET",
+                "parameters": {
+                  "id": "$response.body#/ContratD’ObsèQues.aAgent/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Agent` op te halen."
               }
             }
           },
@@ -13876,20 +13962,6 @@
           "@id"
         ]
       },
-      "DeclarationType": {
-        "title": "DeclarationType",
-        "type": "object",
-        "description": "Enumeratie van DeclarationType",
-        "properties": {
-          "@id": {
-            "type": "string",
-            "format": "uri"
-          }
-        },
-        "required": [
-          "@id"
-        ]
-      },
       "SourceType": {
         "title": "SourceType",
         "type": "object",
@@ -13936,6 +14008,20 @@
         "title": "PassportStatus",
         "type": "object",
         "description": "Enumeratie van PassportStatus",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "DeclarationType": {
+        "title": "DeclarationType",
+        "type": "object",
+        "description": "Enumeratie van DeclarationType",
         "properties": {
           "@id": {
             "type": "string",
@@ -14272,6 +14358,14 @@
           },
           "date": {
             "$ref": "#/components/schemas/DéClaration.date"
+          },
+          "identificateur": {
+            "type": "array",
+            "description": "Identificateur de la Déclaration. Lijst van Identificateur items.",
+            "items": {
+              "$ref": "#/components/schemas/Identificateur"
+            },
+            "minItems": 1
           }
         },
         "required": [
@@ -14447,6 +14541,14 @@
           },
           "date": {
             "$ref": "#/components/schemas/Contrat.date"
+          },
+          "identificateur": {
+            "type": "array",
+            "description": "Identificateur de la Contract. Lijst van Identificateur items.",
+            "items": {
+              "$ref": "#/components/schemas/Identificateur"
+            },
+            "minItems": 1
           },
           "lieu": {
             "$ref": "#/components/schemas/Lieu"
@@ -14770,7 +14872,7 @@
             "pattern": "^Naissance$",
             "default": "Naissance"
           },
-          "bron": {
+          "source": {
             "$ref": "#/components/schemas/SourceType"
           },
           "date": {
@@ -15401,6 +15503,14 @@
               "$ref": "#/components/schemas/ValeurStructuréE"
             },
             "minItems": 1
+          },
+          "identificateur": {
+            "type": "array",
+            "description": "Identificateur de la CredentialSubject. Lijst van Identificateur items.",
+            "items": {
+              "$ref": "#/components/schemas/Identificateur"
+            },
+            "minItems": 1
           }
         },
         "required": [
@@ -15767,6 +15877,14 @@
           },
           "date": {
             "$ref": "#/components/schemas/ContratD’ObsèQues.date"
+          },
+          "identificateur": {
+            "type": "array",
+            "description": "Identificateur de la Contract. Lijst van Identificateur items.",
+            "items": {
+              "$ref": "#/components/schemas/Identificateur"
+            },
+            "minItems": 1
           },
           "lieu": {
             "$ref": "#/components/schemas/Lieu"

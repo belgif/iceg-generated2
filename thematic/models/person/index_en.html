@@ -156,11 +156,11 @@
                               <dl>
                                  <dt>Source data</dt>
                                  <dd>
-                                    <a href="https://github.com/belgif/ICEGthema-person/tree/f325f2476b7a629f309f07ad8729362b3e7766f5">https://github.com/belgif/ICEGthema-person/tree/f325f2476b7a629f309f07ad8729362b3e7766f5</a>
+                                    <a href="https://github.com/belgif/ICEGthema-person/tree/2afd53422b0115ef8d8cbb1d5fb4030dcd9a6a74">https://github.com/belgif/ICEGthema-person/tree/2afd53422b0115ef8d8cbb1d5fb4030dcd9a6a74</a>
                                  </dd>
                                  <dt>Changelog</dt>
                                  <dd>
-                                    <a href="https://github.com/belgif/ICEGthema-person/blob/f325f2476b7a629f309f07ad8729362b3e7766f5/CHANGELOG">https://github.com/belgif/ICEGthema-person/blob/f325f2476b7a629f309f07ad8729362b3e7766f5/CHANGELOG</a>
+                                    <a href="https://github.com/belgif/ICEGthema-person/blob/2afd53422b0115ef8d8cbb1d5fb4030dcd9a6a74/CHANGELOG">https://github.com/belgif/ICEGthema-person/blob/2afd53422b0115ef8d8cbb1d5fb4030dcd9a6a74/CHANGELOG</a>
                                  </dd>
                                  <dt>Feedback</dt>
                                  <dd>
@@ -872,6 +872,12 @@
                                                    ,
                                                    
                                                    
+                                                      <a href="#ERROR%3Aissuer">
+                                                         issuer</a>
+                                                   
+                                                   ,
+                                                   
+                                                   
                                                       <a href="#ERROR%3Atype">
                                                          type</a>
                                                    
@@ -1014,6 +1020,45 @@
                                                       <td property="rdfs:comment">
                                                          
                                                             Moment at which the credential was issued.
+                                                         
+                                                      </td>
+                                                      <td property="vann:usageNote">
+                                                         
+                                                      </td>
+                                                      <td>
+                                                         
+                                                      </td>
+                                                   </tr>
+                                                
+                                                   
+                                                      
+                                                   
+                                                   <tr id="ERROR%3Aissuer" typeof="rdfs:Property" resource="">
+                                                      <td>
+                                                         <code property="rdfs:label">
+                                                            <a href="https://www.w3.org/2018/credentials#issuer" class="js-vl-tooltip" data-vl-tooltip-content="https://www.w3.org/2018/credentials#issuer" data-vl-tooltip-placement="right">
+                                                               issuer</a>
+                                                         </code>
+                                                      </td>
+                                                      <td>
+                                                         
+                                                            
+                                                               
+                                                                  <a href="#Agent" class="js-vl-tooltip" data-vl-tooltip-content="Agent" data-vl-tooltip-placement="right">
+                                                                     Agent</a>
+                                                               
+                                                            
+                                                         
+                                                      </td>
+                                                      <td>
+                                                         
+                                                            
+                                                         
+                                                         0..1
+                                                      </td>
+                                                      <td property="rdfs:comment">
+                                                         
+                                                            The entity that issues the credential and bears responsibility for the claims made therein.
                                                          
                                                       </td>
                                                       <td property="vann:usageNote">
@@ -1874,8 +1919,11 @@
                                              <dd>
                                                 For this entity the following properties are defined:
                                                    
-                                                      <a href="#Birth%3Abron">
-                                                         bron</a>
+                                                   ,
+                                                   
+                                                   
+                                                      <a href="#Birth%3Asource">
+                                                         source</a>
                                                    
                                                    .
                                              </dd>
@@ -1900,11 +1948,48 @@
                                                    
                                                       
                                                    
-                                                   <tr id="Birth%3Abron" typeof="rdfs:Property" resource="">
+                                                   <tr id="Birth%3AERROR" typeof="rdfs:Property" resource="">
                                                       <td>
                                                          <code property="rdfs:label">
-                                                            <a href="http://purl.org/vocab/bio/0.1/bron" class="js-vl-tooltip" data-vl-tooltip-content="http://purl.org/vocab/bio/0.1/bron" data-vl-tooltip-placement="right">
-                                                               bron</a>
+                                                            <a href="https://vocab.belgif.be/ns/person#Overlijden.akte" class="js-vl-tooltip" data-vl-tooltip-content="https://vocab.belgif.be/ns/person#Overlijden.akte" data-vl-tooltip-placement="right">
+                                                               ERROR</a>
+                                                         </code>
+                                                      </td>
+                                                      <td>
+                                                         
+                                                            
+                                                               
+                                                                  <a href="#Act" class="js-vl-tooltip" data-vl-tooltip-content="Act" data-vl-tooltip-placement="right">
+                                                                     Act</a>
+                                                               
+                                                            
+                                                         
+                                                      </td>
+                                                      <td>
+                                                         
+                                                            
+                                                         
+                                                         0..1
+                                                      </td>
+                                                      <td property="rdfs:comment">
+                                                         
+                                                      </td>
+                                                      <td property="vann:usageNote">
+                                                         
+                                                      </td>
+                                                      <td>
+                                                         
+                                                      </td>
+                                                   </tr>
+                                                
+                                                   
+                                                      
+                                                   
+                                                   <tr id="Birth%3Asource" typeof="rdfs:Property" resource="">
+                                                      <td>
+                                                         <code property="rdfs:label">
+                                                            <a href="http://purl.org/vocab/bio/0.1/source" class="js-vl-tooltip" data-vl-tooltip-content="http://purl.org/vocab/bio/0.1/source" data-vl-tooltip-placement="right">
+                                                               source</a>
                                                          </code>
                                                       </td>
                                                       <td>
@@ -2438,8 +2523,26 @@
                                                    ,
                                                    
                                                    
+                                                      <a href="#Contract%3AfromAgent">
+                                                         fromAgent</a>
+                                                   
+                                                   ,
+                                                   
+                                                   
+                                                      <a href="#Contract%3Aidentifier">
+                                                         identifier</a>
+                                                   
+                                                   ,
+                                                   
+                                                   
                                                       <a href="#Contract%3Aplace">
                                                          place</a>
+                                                   
+                                                   ,
+                                                   
+                                                   
+                                                      <a href="#Contract%3AwithAgent">
+                                                         withAgent</a>
                                                    
                                                    .
                                              </dd>
@@ -2503,6 +2606,84 @@
                                                    
                                                       
                                                    
+                                                   <tr id="Contract%3AfromAgent" typeof="rdfs:Property" resource="">
+                                                      <td>
+                                                         <code property="rdfs:label">
+                                                            <a href="https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractsfromAgent" class="js-vl-tooltip" data-vl-tooltip-content="https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractsfromAgent" data-vl-tooltip-placement="right">
+                                                               fromAgent</a>
+                                                         </code>
+                                                      </td>
+                                                      <td>
+                                                         
+                                                            
+                                                               
+                                                                  <a href="#Agent" class="js-vl-tooltip" data-vl-tooltip-content="Agent" data-vl-tooltip-placement="right">
+                                                                     Agent</a>
+                                                               
+                                                            
+                                                         
+                                                      </td>
+                                                      <td>
+                                                         
+                                                            
+                                                         
+                                                         0..1
+                                                      </td>
+                                                      <td property="rdfs:comment">
+                                                         
+                                                            Agent entering into the contract.
+                                                         
+                                                      </td>
+                                                      <td property="vann:usageNote">
+                                                         
+                                                      </td>
+                                                      <td>
+                                                         
+                                                      </td>
+                                                   </tr>
+                                                
+                                                   
+                                                      
+                                                   
+                                                   <tr id="Contract%3Aidentifier" typeof="rdfs:Property" resource="">
+                                                      <td>
+                                                         <code property="rdfs:label">
+                                                            <a href="http://www.w3.org/ns/adms#identifier" class="js-vl-tooltip" data-vl-tooltip-content="http://www.w3.org/ns/adms#identifier" data-vl-tooltip-placement="right">
+                                                               identifier</a>
+                                                         </code>
+                                                      </td>
+                                                      <td>
+                                                         
+                                                            
+                                                               
+                                                                  <a href="#Identifier" class="js-vl-tooltip" data-vl-tooltip-content="Identifier" data-vl-tooltip-placement="right">
+                                                                     Identifier</a>
+                                                               
+                                                            
+                                                         
+                                                      </td>
+                                                      <td>
+                                                         
+                                                            
+                                                         
+                                                         0..*
+                                                      </td>
+                                                      <td property="rdfs:comment">
+                                                         
+                                                            Identifier of the Contract.
+                                                         
+                                                      </td>
+                                                      <td property="vann:usageNote">
+                                                         
+                                                      </td>
+                                                      <td>
+                                                         
+                                                      </td>
+                                                   </tr>
+                                                
+                                                   
+                                                      
+                                                   
                                                    <tr id="Contract%3Aplace" typeof="rdfs:Property" resource="">
                                                       <td>
                                                          <code property="rdfs:label">
@@ -2534,6 +2715,45 @@
                                                       <td property="vann:usageNote">
                                                          
                                                             Typically a country.
+                                                         
+                                                      </td>
+                                                      <td>
+                                                         
+                                                      </td>
+                                                   </tr>
+                                                
+                                                   
+                                                      
+                                                   
+                                                   <tr id="Contract%3AwithAgent" typeof="rdfs:Property" resource="">
+                                                      <td>
+                                                         <code property="rdfs:label">
+                                                            <a href="https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractswithAgent" class="js-vl-tooltip" data-vl-tooltip-content="https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractswithAgent" data-vl-tooltip-placement="right">
+                                                               withAgent</a>
+                                                         </code>
+                                                      </td>
+                                                      <td>
+                                                         
+                                                            
+                                                               
+                                                                  <a href="#Agent" class="js-vl-tooltip" data-vl-tooltip-content="Agent" data-vl-tooltip-placement="right">
+                                                                     Agent</a>
+                                                               
+                                                            
+                                                         
+                                                      </td>
+                                                      <td>
+                                                         
+                                                            
+                                                         
+                                                         0..1
+                                                      </td>
+                                                      <td property="rdfs:comment">
+                                                         
+                                                            Agent with whom the contract has been concluded.
+                                                         
+                                                      </td>
+                                                      <td property="vann:usageNote">
                                                          
                                                       </td>
                                                       <td>
@@ -2603,6 +2823,12 @@
                                                       <a href="#CredentialSubject%3AhasClaim">
                                                          hasClaim</a>
                                                    
+                                                   ,
+                                                   
+                                                   
+                                                      <a href="#CredentialSubject%3Aidentifier">
+                                                         identifier</a>
+                                                   
                                                    .
                                              </dd>
                                           
@@ -2655,6 +2881,45 @@
                                                       <td property="vann:usageNote">
                                                          
                                                             By a "claim," we refer to a specific statement about a subject—for example, the assertion that the subject has obtained a particular degree in a specific discipline. These claims are described using a weakly typed structure consisting of a named value; for instance, the claim might be named "degree" with a value of "master," or "discipline" with a value of "computer scientist."
+                                                         
+                                                      </td>
+                                                      <td>
+                                                         
+                                                      </td>
+                                                   </tr>
+                                                
+                                                   
+                                                      
+                                                   
+                                                   <tr id="CredentialSubject%3Aidentifier" typeof="rdfs:Property" resource="">
+                                                      <td>
+                                                         <code property="rdfs:label">
+                                                            <a href="https://vocab.belgif.be/ns/person#identifier" class="js-vl-tooltip" data-vl-tooltip-content="https://vocab.belgif.be/ns/person#identifier" data-vl-tooltip-placement="right">
+                                                               identifier</a>
+                                                         </code>
+                                                      </td>
+                                                      <td>
+                                                         
+                                                            
+                                                               
+                                                                  <a href="#Identifier" class="js-vl-tooltip" data-vl-tooltip-content="Identifier" data-vl-tooltip-placement="right">
+                                                                     Identifier</a>
+                                                               
+                                                            
+                                                         
+                                                      </td>
+                                                      <td>
+                                                         
+                                                            
+                                                         
+                                                         0..*
+                                                      </td>
+                                                      <td property="rdfs:comment">
+                                                         
+                                                            Identifier of the CredentialSubject.
+                                                         
+                                                      </td>
+                                                      <td property="vann:usageNote">
                                                          
                                                       </td>
                                                       <td>
@@ -2730,6 +2995,12 @@
                                                    ,
                                                    
                                                    
+                                                   ,
+                                                   
+                                                   
+                                                   ,
+                                                   
+                                                   
                                                    .
                                              </dd>
                                           
@@ -2756,7 +3027,7 @@
                                                    <tr id="Death%3AERROR" typeof="rdfs:Property" resource="">
                                                       <td>
                                                          <code property="rdfs:label">
-                                                            <a href="https://vocab.belgif.be/ns/person#uitspraak" class="js-vl-tooltip" data-vl-tooltip-content="https://vocab.belgif.be/ns/person#uitspraak" data-vl-tooltip-placement="right">
+                                                            <a href="https://vocab.belgif.be/ns/person#declaration" class="js-vl-tooltip" data-vl-tooltip-content="https://vocab.belgif.be/ns/person#declaration" data-vl-tooltip-placement="right">
                                                                ERROR</a>
                                                          </code>
                                                       </td>
@@ -2764,8 +3035,8 @@
                                                          
                                                             
                                                                
-                                                                  <a href="#DeclarationType" class="js-vl-tooltip" data-vl-tooltip-content="DeclarationType" data-vl-tooltip-placement="right">
-                                                                     DeclarationType</a>
+                                                                  <a href="#LegalDecisionDocument" class="js-vl-tooltip" data-vl-tooltip-content="LegalDecisionDocument" data-vl-tooltip-placement="right">
+                                                                     LegalDecisionDocument</a>
                                                                
                                                             
                                                          
@@ -2793,7 +3064,44 @@
                                                    <tr id="Death%3AERROR" typeof="rdfs:Property" resource="">
                                                       <td>
                                                          <code property="rdfs:label">
-                                                            <a href="https://vocab.belgif.be/ns/person#bron" class="js-vl-tooltip" data-vl-tooltip-content="https://vocab.belgif.be/ns/person#bron" data-vl-tooltip-placement="right">
+                                                            <a href="https://vocab.belgif.be/ns/person#Overlijden.akte" class="js-vl-tooltip" data-vl-tooltip-content="https://vocab.belgif.be/ns/person#Overlijden.akte" data-vl-tooltip-placement="right">
+                                                               ERROR</a>
+                                                         </code>
+                                                      </td>
+                                                      <td>
+                                                         
+                                                            
+                                                               
+                                                                  <a href="#Act" class="js-vl-tooltip" data-vl-tooltip-content="Act" data-vl-tooltip-placement="right">
+                                                                     Act</a>
+                                                               
+                                                            
+                                                         
+                                                      </td>
+                                                      <td>
+                                                         
+                                                            
+                                                         
+                                                         0..1
+                                                      </td>
+                                                      <td property="rdfs:comment">
+                                                         
+                                                      </td>
+                                                      <td property="vann:usageNote">
+                                                         
+                                                      </td>
+                                                      <td>
+                                                         
+                                                      </td>
+                                                   </tr>
+                                                
+                                                   
+                                                      
+                                                   
+                                                   <tr id="Death%3AERROR" typeof="rdfs:Property" resource="">
+                                                      <td>
+                                                         <code property="rdfs:label">
+                                                            <a href="https://vocab.belgif.be/ns/person#source" class="js-vl-tooltip" data-vl-tooltip-content="https://vocab.belgif.be/ns/person#source" data-vl-tooltip-placement="right">
                                                                ERROR</a>
                                                          </code>
                                                       </td>
@@ -2830,7 +3138,44 @@
                                                    <tr id="Death%3AERROR" typeof="rdfs:Property" resource="">
                                                       <td>
                                                          <code property="rdfs:label">
-                                                            <a href="https://vocab.belgif.be/ns/person#uitspraaktype" class="js-vl-tooltip" data-vl-tooltip-content="https://vocab.belgif.be/ns/person#uitspraaktype" data-vl-tooltip-placement="right">
+                                                            <a href="https://vocab.belgif.be/ns/person#Overlijden.overschrijving" class="js-vl-tooltip" data-vl-tooltip-content="https://vocab.belgif.be/ns/person#Overlijden.overschrijving" data-vl-tooltip-placement="right">
+                                                               ERROR</a>
+                                                         </code>
+                                                      </td>
+                                                      <td>
+                                                         
+                                                            
+                                                               
+                                                                  <a href="#Transcription" class="js-vl-tooltip" data-vl-tooltip-content="Transcription" data-vl-tooltip-placement="right">
+                                                                     Transcription</a>
+                                                               
+                                                            
+                                                         
+                                                      </td>
+                                                      <td>
+                                                         
+                                                            
+                                                         
+                                                         0..1
+                                                      </td>
+                                                      <td property="rdfs:comment">
+                                                         
+                                                      </td>
+                                                      <td property="vann:usageNote">
+                                                         
+                                                      </td>
+                                                      <td>
+                                                         
+                                                      </td>
+                                                   </tr>
+                                                
+                                                   
+                                                      
+                                                   
+                                                   <tr id="Death%3AERROR" typeof="rdfs:Property" resource="">
+                                                      <td>
+                                                         <code property="rdfs:label">
+                                                            <a href="https://vocab.belgif.be/ns/person#declarationType" class="js-vl-tooltip" data-vl-tooltip-content="https://vocab.belgif.be/ns/person#declarationType" data-vl-tooltip-placement="right">
                                                                ERROR</a>
                                                          </code>
                                                       </td>
@@ -4916,6 +5261,12 @@ There must be a direct link between the persons (no link betwee
                                              <dd>
                                                 For this entity the following properties are defined:
                                                    
+                                                      <a href="#Location%3Aidentifier">
+                                                         identifier</a>
+                                                   
+                                                   ,
+                                                   
+                                                   
                                                       <a href="#Location%3AplaceName">
                                                          placeName</a>
                                                    
@@ -4938,6 +5289,45 @@ There must be a direct link between the persons (no link betwee
                                                 </tr>
                                              </thead>
                                              <tbody class="supertype">
+                                                
+                                                   
+                                                      
+                                                   
+                                                   <tr id="Location%3Aidentifier" typeof="rdfs:Property" resource="">
+                                                      <td>
+                                                         <code property="rdfs:label">
+                                                            <a href="http://www.w3.org/ns/adms#identifier" class="js-vl-tooltip" data-vl-tooltip-content="http://www.w3.org/ns/adms#identifier" data-vl-tooltip-placement="right">
+                                                               identifier</a>
+                                                         </code>
+                                                      </td>
+                                                      <td>
+                                                         
+                                                            
+                                                               
+                                                                  <a href="#Identifier" class="js-vl-tooltip" data-vl-tooltip-content="Identifier" data-vl-tooltip-placement="right">
+                                                                     Identifier</a>
+                                                               
+                                                            
+                                                         
+                                                      </td>
+                                                      <td>
+                                                         
+                                                            
+                                                         
+                                                         0..*
+                                                      </td>
+                                                      <td property="rdfs:comment">
+                                                         
+                                                            Identifier of the Person.
+                                                         
+                                                      </td>
+                                                      <td property="vann:usageNote">
+                                                         
+                                                      </td>
+                                                      <td>
+                                                         
+                                                      </td>
+                                                   </tr>
                                                 
                                                    
                                                       
@@ -8127,6 +8517,12 @@ There must be a direct link between the persons (no link betwee
                                                    ,
                                                    
                                                    
+                                                      <a href="#Statement%3Aidentifier">
+                                                         identifier</a>
+                                                   
+                                                   ,
+                                                   
+                                                   
                                                       <a href="#Statement%3Asubject">
                                                          subject</a>
                                                    
@@ -8179,6 +8575,45 @@ There must be a direct link between the persons (no link betwee
                                                       <td property="rdfs:comment">
                                                          
                                                             Date on which the Statement was registered.
+                                                         
+                                                      </td>
+                                                      <td property="vann:usageNote">
+                                                         
+                                                      </td>
+                                                      <td>
+                                                         
+                                                      </td>
+                                                   </tr>
+                                                
+                                                   
+                                                      
+                                                   
+                                                   <tr id="Statement%3Aidentifier" typeof="rdfs:Property" resource="">
+                                                      <td>
+                                                         <code property="rdfs:label">
+                                                            <a href="http://www.w3.org/ns/adms#identifier" class="js-vl-tooltip" data-vl-tooltip-content="http://www.w3.org/ns/adms#identifier" data-vl-tooltip-placement="right">
+                                                               identifier</a>
+                                                         </code>
+                                                      </td>
+                                                      <td>
+                                                         
+                                                            
+                                                               
+                                                                  <a href="#Identifier" class="js-vl-tooltip" data-vl-tooltip-content="Identifier" data-vl-tooltip-placement="right">
+                                                                     Identifier</a>
+                                                               
+                                                            
+                                                         
+                                                      </td>
+                                                      <td>
+                                                         
+                                                            
+                                                         
+                                                         0..*
+                                                      </td>
+                                                      <td property="rdfs:comment">
+                                                         
+                                                            Identifier of the Statement.
                                                          
                                                       </td>
                                                       <td property="vann:usageNote">
@@ -8515,6 +8950,9 @@ There must be a direct link between the persons (no link betwee
                                                    ,
                                                    
                                                    
+                                                   ,
+                                                   
+                                                   
                                                    .
                                              </dd>
                                           
@@ -8551,6 +8989,43 @@ There must be a direct link between the persons (no link betwee
                                                                
                                                                   <a href="http://www.w3.org/2001/XMLSchema#date" class="js-vl-tooltip" data-vl-tooltip-content="http://www.w3.org/2001/XMLSchema#date" data-vl-tooltip-placement="right">
                                                                      Date</a>
+                                                               
+                                                            
+                                                         
+                                                      </td>
+                                                      <td>
+                                                         
+                                                            
+                                                         
+                                                         0..1
+                                                      </td>
+                                                      <td property="rdfs:comment">
+                                                         
+                                                      </td>
+                                                      <td property="vann:usageNote">
+                                                         
+                                                      </td>
+                                                      <td>
+                                                         
+                                                      </td>
+                                                   </tr>
+                                                
+                                                   
+                                                      
+                                                   
+                                                   <tr id="Transcription%3AERROR" typeof="rdfs:Property" resource="">
+                                                      <td>
+                                                         <code property="rdfs:label">
+                                                            <a href="http://purl.org/dc/terms/references" class="js-vl-tooltip" data-vl-tooltip-content="http://purl.org/dc/terms/references" data-vl-tooltip-placement="right">
+                                                               ERROR</a>
+                                                         </code>
+                                                      </td>
+                                                      <td>
+                                                         
+                                                            
+                                                               
+                                                                  <a href="#Document" class="js-vl-tooltip" data-vl-tooltip-content="Document" data-vl-tooltip-placement="right">
+                                                                     Document</a>
                                                                
                                                             
                                                          
@@ -10406,6 +10881,9 @@ There must be a direct link between the persons (no link betwee
                                              
                                                 <dd>For this datatype the following properties are defined:
                                                       <a href="#StructuredValue%3Aname">name</a>
+                                                      ,
+                                                      
+                                                      <a href="#StructuredValue%3Avalue">value</a>
                                                       .
                                                 </dd>
                                              
@@ -10455,6 +10933,45 @@ There must be a direct link between the persons (no link betwee
                                                          <td property="rdfs:comment">
                                                             
                                                                Name of the value&#39;s type.
+                                                            
+                                                         </td>
+                                                         <td property="vann:usageNote">
+                                                            
+                                                         </td>
+                                                         <td>
+                                                            
+                                                         </td>
+                                                      </tr>
+                                                   
+                                                      
+                                                         
+                                                      
+                                                      <tr id="StructuredValue%3Avalue" typeof="rdfs:Property" resource="">
+                                                         <td>
+                                                            <code property="rdfs:label">
+                                                               <a href="https://schema.org/value" class="js-vl-tooltip" data-vl-tooltip-content="https://schema.org/value" data-vl-tooltip-placement="right">
+                                                                  value</a>
+                                                            </code>
+                                                         </td>
+                                                         <td>
+                                                            
+                                                               
+                                                                  
+                                                                     <a href="#Resource" class="js-vl-tooltip" data-vl-tooltip-content="Resource" data-vl-tooltip-placement="right">
+                                                                        Resource</a>
+                                                                  
+                                                               
+                                                            
+                                                         </td>
+                                                         <td>
+                                                            
+                                                               
+                                                            
+                                                            1
+                                                         </td>
+                                                         <td property="rdfs:comment">
+                                                            
+                                                               Qualitative or quantitative specification of the value.
                                                             
                                                          </td>
                                                          <td property="vann:usageNote">
@@ -10695,13 +11212,15 @@ There must be a direct link between the persons (no link betwee
                                              
                                              
                                                 
+                                             
+                                                
                                                    
                                                       <tr>
                                                          <td>
-                                                            <a href="#Birth%3Abron">Birth.bron</a>
+                                                            <a href="#Birth%3Asource">Birth.source</a>
                                                          </td>
                                                          <td>
-                                                            <code>http://purl.org/vocab/bio/0.1/bron</code>
+                                                            <code>http://purl.org/vocab/bio/0.1/source</code>
                                                          </td>
                                                       </tr>
                                                    
@@ -10824,10 +11343,49 @@ There must be a direct link between the persons (no link betwee
                                                    
                                                       <tr>
                                                          <td>
+                                                            <a href="#Contract%3AfromAgent">Contract.fromAgent</a>
+                                                         </td>
+                                                         <td>
+                                                            <code>https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractsfromAgent</code>
+                                                         </td>
+                                                      </tr>
+                                                   
+                                                
+                                             
+                                                
+                                                   
+                                                      <tr>
+                                                         <td>
+                                                            <a href="#Contract%3Aidentifier">Contract.identifier</a>
+                                                         </td>
+                                                         <td>
+                                                            <code>http://www.w3.org/ns/adms#identifier</code>
+                                                         </td>
+                                                      </tr>
+                                                   
+                                                
+                                             
+                                                
+                                                   
+                                                      <tr>
+                                                         <td>
                                                             <a href="#Contract%3Aplace">Contract.place</a>
                                                          </td>
                                                          <td>
                                                             <code>http://purl.org/dc/terms/spatial</code>
+                                                         </td>
+                                                      </tr>
+                                                   
+                                                
+                                             
+                                                
+                                                   
+                                                      <tr>
+                                                         <td>
+                                                            <a href="#Contract%3AwithAgent">Contract.withAgent</a>
+                                                         </td>
+                                                         <td>
+                                                            <code>https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractswithAgent</code>
                                                          </td>
                                                       </tr>
                                                    
@@ -10842,6 +11400,8 @@ There must be a direct link between the persons (no link betwee
                                        
                                           
                                              
+                                             
+                                                
                                              
                                                 
                                              
@@ -10865,6 +11425,10 @@ There must be a direct link between the persons (no link betwee
                                                    </td>
                                                 </tr>
                                              
+                                             
+                                                
+                                             
+                                                
                                              
                                                 
                                              
@@ -11223,6 +11787,19 @@ There must be a direct link between the persons (no link betwee
                                                    </td>
                                                 </tr>
                                              
+                                             
+                                                
+                                                   
+                                                      <tr>
+                                                         <td>
+                                                            <a href="#Location%3Aidentifier">Location.identifier</a>
+                                                         </td>
+                                                         <td>
+                                                            <code>http://www.w3.org/ns/adms#identifier</code>
+                                                         </td>
+                                                      </tr>
+                                                   
+                                                
                                              
                                                 
                                                    
@@ -11792,6 +12369,19 @@ There must be a direct link between the persons (no link betwee
                                                    
                                                       <tr>
                                                          <td>
+                                                            <a href="#Statement%3Aidentifier">Statement.identifier</a>
+                                                         </td>
+                                                         <td>
+                                                            <code>http://www.w3.org/ns/adms#identifier</code>
+                                                         </td>
+                                                      </tr>
+                                                   
+                                                
+                                             
+                                                
+                                                   
+                                                      <tr>
+                                                         <td>
                                                             <a href="#Statement%3Asubject">Statement.subject</a>
                                                          </td>
                                                          <td>
@@ -11840,6 +12430,10 @@ There must be a direct link between the persons (no link betwee
                                        
                                           
                                              
+                                             
+                                                
+                                                   
+                                                
                                              
                                                 
                                                    
@@ -12193,6 +12787,19 @@ There must be a direct link between the persons (no link betwee
                                                          </td>
                                                          <td>
                                                             <code>https://schema.org/name</code>
+                                                         </td>
+                                                      </tr>
+                                                   
+                                                
+                                             
+                                                
+                                                   
+                                                      <tr>
+                                                         <td>
+                                                            <a href="#StructuredValue%3Avalue">StructuredValue.value</a>
+                                                         </td>
+                                                         <td>
+                                                            <code>https://schema.org/value</code>
                                                          </td>
                                                       </tr>
                                                    

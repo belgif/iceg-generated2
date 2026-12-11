@@ -4498,12 +4498,12 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
-      "@id": "urn:oslo-toolchain:6f3e9bc482455ead370733855eb8e9adbea84544e9729d29a770181d3e298acc",
+      "@id": "urn:oslo-toolchain:5a0ff89ba82e53b6520b8fea1ab34867f12de4499ced7a831f94aa1a2a488dcf",
       "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
-      "assignedURI": "https://vocab.belgif.be/ns/person#uitspraak",
+      "assignedURI": "https://vocab.belgif.be/ns/person#declaration",
       "diagramLabel": [
         {
-          "@value": "uitspraak"
+          "@value": "declaration"
         }
       ],
       "domain": {
@@ -4518,7 +4518,7 @@
         "@value": "0"
       },
       "range": {
-        "@id": "urn:oslo-toolchain:1b14e3afdffc8e7395b90df7494498fd159a25f4d8d0072e954def9a2d01e0ba"
+        "@id": "urn:oslo-toolchain:7e25de6d094c006d945d7672fcb61cb9f5b312da4f2a9bdadb0540e971a60c13"
       },
       "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
@@ -4536,12 +4536,50 @@
       ]
     },
     {
-      "@id": "urn:oslo-toolchain:940e0d173cea2e2d851ecc939a1364032bc70a52ee318cfbd461060ad35943e5",
+      "@id": "urn:oslo-toolchain:aec95615e5c66175b409c6cd4d14153fb341088741752147c7f40496b8ccd540",
       "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
-      "assignedURI": "https://vocab.belgif.be/ns/person#bron",
+      "assignedURI": "https://vocab.belgif.be/ns/person#Overlijden.akte",
       "diagramLabel": [
         {
-          "@value": "bron"
+          "@value": "act"
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:60f97ab7283dfe46cf3aa47fe7bb8ed5a5e744a3ac8a82fd1f4e1a2bd80db64d"
+      },
+      "maxCount": {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1"
+      },
+      "minCount": {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "0"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:b569ba52f747c3ef029e9c517a24924600095c2ff40c5277d2d5381c2dc1d8e3"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+      "vocDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Verwijzing naar de overlijdensakte."
+        }
+      ],
+      "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "akte"
+        }
+      ]
+    },
+    {
+      "@id": "urn:oslo-toolchain:421ef52a598b2e5cca1e105877add1f87e4db0b99a46c564887d47a0fa6b69bf",
+      "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "assignedURI": "https://vocab.belgif.be/ns/person#source",
+      "diagramLabel": [
+        {
+          "@value": "source"
         }
       ],
       "domain": {
@@ -4699,6 +4737,68 @@
           "@value": "registre"
         }
       ]
+    },
+    {
+      "@id": "urn:oslo-toolchain:cde91628ae12ec97a45712599763eca412cc2eb75304c4228bbfebebbfc6f594",
+      "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "De entiteit die de Credential verstrekt en verantwoordelijkheid draagt voor de claims die daarin worden gedaan."
+        },
+        {
+          "@language": "en",
+          "@value": "The entity that issues the credential and bears responsibility for the claims made therein."
+        },
+        {
+          "@language": "fr",
+          "@value": "L’entité qui délivre le justificatif et assume la responsabilité des déclarations qui y figurent."
+        },
+        {
+          "@language": "fr",
+          "@value": "L’entité qui délivre le justificatif et assume la responsabilité des déclarations qui y figurent."
+        }
+      ],
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "uitgereiktDoor"
+        },
+        {
+          "@language": "fr",
+          "@value": "décernéPar"
+        },
+        {
+          "@language": "en",
+          "@value": "issuer"
+        },
+        {
+          "@language": "fr",
+          "@value": "décernéPar"
+        }
+      ],
+      "assignedURI": "https://www.w3.org/2018/credentials#issuer",
+      "diagramLabel": [
+        {
+          "@value": "issuer"
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:b44e56e6bf8b9dc33ce34578d9ef4e4db6a4e0bf1ca1a4783ae6bd218bcb1152"
+      },
+      "maxCount": {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1"
+      },
+      "minCount": {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "0"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:f74144d59fad04978e8d43c63a7d653e6907a954cc68fe11b6dd9615ac19dd33"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
       "@id": "urn:oslo-toolchain:0425d303b7db04ec4495a04299fca8c7189f17d1457f6063eaec642c965be97d",
@@ -5148,6 +5248,192 @@
       ]
     },
     {
+      "@id": "urn:oslo-toolchain:64f686e94192e2a95be418d1912f0faa301735d4e3d21229e9e827ab362baffd",
+      "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Identificator van de Verklaring."
+        },
+        {
+          "@language": "en",
+          "@value": "Identifier of the Statement."
+        },
+        {
+          "@language": "fr",
+          "@value": "Identificateur de la Déclaration."
+        },
+        {
+          "@language": "fr",
+          "@value": "Identificateur de la Déclaration."
+        }
+      ],
+      "apLabel": [
+        {
+          "@language": "en",
+          "@value": "identifier"
+        },
+        {
+          "@language": "nl",
+          "@value": "identificator"
+        },
+        {
+          "@language": "fr",
+          "@value": "identificateur"
+        },
+        {
+          "@language": "fr",
+          "@value": "identificateur"
+        }
+      ],
+      "assignedURI": "http://www.w3.org/ns/adms#identifier",
+      "diagramLabel": [
+        {
+          "@value": "identifier"
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:cbe5c91137d574f84720feaca758aa45df4334022cd30bd032f3cc5f0206a2ac"
+      },
+      "maxCount": {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "*"
+      },
+      "minCount": {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "0"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:6e347737fa078e4b64d2f2b4caf7b5cef4d051d413273fe9aa6fa3f91599040f"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "@id": "urn:oslo-toolchain:27bae9160aff293539f60a9eaeee4b595bdd4406a55943ff1614986deea568ef",
+      "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Identificator van de Contract."
+        },
+        {
+          "@language": "en",
+          "@value": "Identifier of the Contract."
+        },
+        {
+          "@language": "fr",
+          "@value": "Identificateur de la Contract."
+        },
+        {
+          "@language": "fr",
+          "@value": "Identificateur de la Contract."
+        }
+      ],
+      "apLabel": [
+        {
+          "@language": "en",
+          "@value": "identifier"
+        },
+        {
+          "@language": "nl",
+          "@value": "identificator"
+        },
+        {
+          "@language": "fr",
+          "@value": "identificateur"
+        },
+        {
+          "@language": "fr",
+          "@value": "identificateur"
+        }
+      ],
+      "assignedURI": "http://www.w3.org/ns/adms#identifier",
+      "diagramLabel": [
+        {
+          "@value": "identifier"
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:fb9607b8557f69814843dee499e5b2d3db4ac5d3f0ce80db8aa08ddf32c75062"
+      },
+      "maxCount": {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "*"
+      },
+      "minCount": {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "0"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:6e347737fa078e4b64d2f2b4caf7b5cef4d051d413273fe9aa6fa3f91599040f"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "@id": "urn:oslo-toolchain:279096c135a2c3bd48fd89d2fd0f06663557c43b7addd6cb143df2838c1994b6",
+      "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Identificator van de CredentialSubject."
+        },
+        {
+          "@language": "en",
+          "@value": "Identifier of the CredentialSubject."
+        },
+        {
+          "@language": "fr",
+          "@value": "Identificateur de la CredentialSubject."
+        },
+        {
+          "@language": "fr",
+          "@value": "Identificateur de la CredentialSubject."
+        }
+      ],
+      "apLabel": [
+        {
+          "@language": "en",
+          "@value": "identifier"
+        },
+        {
+          "@language": "nl",
+          "@value": "identificator"
+        },
+        {
+          "@language": "fr",
+          "@value": "identificateur"
+        },
+        {
+          "@language": "fr",
+          "@value": "identificateur"
+        }
+      ],
+      "assignedURI": "https://vocab.belgif.be/ns/person#identifier",
+      "diagramLabel": [
+        {
+          "@value": "identifier"
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:5c9d687ebb08e3af3604c0e4f688e8910bdf8e565c7b7d5ed3c8367edbf7850e"
+      },
+      "maxCount": {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "*"
+      },
+      "minCount": {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "0"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:6e347737fa078e4b64d2f2b4caf7b5cef4d051d413273fe9aa6fa3f91599040f"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
       "@id": "urn:oslo-toolchain:3e6c9c0ec3aad416c88cc659586b70de29a883b50148f826d87ceb034da077d2",
       "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
       "apDefinition": [
@@ -5450,6 +5736,68 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
+      "@id": "urn:oslo-toolchain:461395b41ff943d9837faa4c96b38543995c05751c98e0e69f7ad4739be88bc6",
+      "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Kwalitatieve of kwantitatieve invulling van de waarde."
+        },
+        {
+          "@language": "fr",
+          "@value": "Spécification qualitative ou quantitative de la valeur."
+        },
+        {
+          "@language": "en",
+          "@value": "Qualitative or quantitative specification of the value."
+        },
+        {
+          "@language": "fr",
+          "@value": "Spécification qualitative ou quantitative de la valeur."
+        }
+      ],
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "waarde"
+        },
+        {
+          "@language": "en",
+          "@value": "value"
+        },
+        {
+          "@language": "fr",
+          "@value": "valeur"
+        },
+        {
+          "@language": "fr",
+          "@value": "valeur"
+        }
+      ],
+      "assignedURI": "https://schema.org/value",
+      "diagramLabel": [
+        {
+          "@value": "value"
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:2563a636ebdc74afe265af5d67d34b26301d629af6781f35d5958a1e037efe4b"
+      },
+      "maxCount": {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1"
+      },
+      "minCount": {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:afba111454f3f017bf59444e49db26820656c211e2b276664f2e10985f4d5b9b"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
       "@id": "urn:oslo-toolchain:8f484088fcc80bc99503e1e99971a2d1419a697bdb73a8df7df410906cf8d762",
       "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
       "apDefinition": [
@@ -5595,6 +5943,44 @@
       ]
     },
     {
+      "@id": "urn:oslo-toolchain:53057f0761bdcb06e91aaa5aa9d7ec3c9c69e3d51f7a12a7a2be5a6565a571d9",
+      "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "assignedURI": "https://vocab.belgif.be/ns/person#Overlijden.overschrijving",
+      "diagramLabel": [
+        {
+          "@value": "transcription"
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:60f97ab7283dfe46cf3aa47fe7bb8ed5a5e744a3ac8a82fd1f4e1a2bd80db64d"
+      },
+      "maxCount": {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1"
+      },
+      "minCount": {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "0"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:c1ae0cebfa89f3bd7ea89cda14d010cfce7febd37d1d8b28502d161879ae1922"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+      "vocDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Verwijzing naar de Overschrijving van een JuridischeBeslissing die betrekking heeft op het Overlijden in het register van de burgerlijke stand."
+        }
+      ],
+      "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "overschrijving"
+        }
+      ]
+    },
+    {
       "@id": "urn:oslo-toolchain:f232c87ffeb159a85a0447bd693be07036badc9a07bd77f71daefc16b3238bf9",
       "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
       "apDefinition": [
@@ -5657,12 +6043,12 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
-      "@id": "urn:oslo-toolchain:7c6e1c1271fe5e0fecbcc7bd7d16488414c9b7a706dca4c1170116885f514b91",
+      "@id": "urn:oslo-toolchain:ca5be4aa35d58a8b16340066d05ef6ecf75194b0a40619bc14069e1de057e0c4",
       "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
-      "assignedURI": "https://vocab.belgif.be/ns/person#uitspraaktype",
+      "assignedURI": "https://vocab.belgif.be/ns/person#declarationType",
       "diagramLabel": [
         {
-          "@value": "uitspraaktype"
+          "@value": "declarationType"
         }
       ],
       "domain": {
@@ -6296,12 +6682,50 @@
       ]
     },
     {
-      "@id": "urn:oslo-toolchain:d08a0e2209f17c4e26291f499fed2edda803512237a7bd60f1e870906554b018",
+      "@id": "urn:oslo-toolchain:9e5451459a6b35c8f5ce14549c7b1b332cdf728fbcb6e1e211a237600fd8eda3",
       "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
-      "assignedURI": "http://purl.org/vocab/bio/0.1/bron",
+      "assignedURI": "https://vocab.belgif.be/ns/person#Overlijden.akte",
       "diagramLabel": [
         {
-          "@value": "bron"
+          "@value": "act"
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:86095e8f026134277c8d323462a33696a601b870fb3a361417517c904585ef7d"
+      },
+      "maxCount": {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1"
+      },
+      "minCount": {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "0"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:b569ba52f747c3ef029e9c517a24924600095c2ff40c5277d2d5381c2dc1d8e3"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+      "vocDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Verwijzing naar de overlijdensakte."
+        }
+      ],
+      "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "akte"
+        }
+      ]
+    },
+    {
+      "@id": "urn:oslo-toolchain:14e0ea147853bffba2f44c6a6f894b005738c46580a4f6e247d9e43a09fabedb",
+      "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "assignedURI": "http://purl.org/vocab/bio/0.1/source",
+      "diagramLabel": [
+        {
+          "@value": "source"
         }
       ],
       "domain": {
@@ -6317,6 +6741,68 @@
       },
       "range": {
         "@id": "urn:oslo-toolchain:55b596db8efc9a89238356df11449d4675853f2d1e4398192cceab1addfacb39"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "@id": "urn:oslo-toolchain:26811e6779fa97a420400fa15e16c23f552d119ac641bd9cd9ad1ef7104fc2ee",
+      "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Identificator van de Persoon."
+        },
+        {
+          "@language": "en",
+          "@value": "Identifier of the Person."
+        },
+        {
+          "@language": "fr",
+          "@value": "Identificateur de la Personne."
+        },
+        {
+          "@language": "fr",
+          "@value": "Identificateur de la Personne."
+        }
+      ],
+      "apLabel": [
+        {
+          "@language": "en",
+          "@value": "identifier"
+        },
+        {
+          "@language": "nl",
+          "@value": "identificator"
+        },
+        {
+          "@language": "fr",
+          "@value": "identificateur"
+        },
+        {
+          "@language": "fr",
+          "@value": "identificateur"
+        }
+      ],
+      "assignedURI": "http://www.w3.org/ns/adms#identifier",
+      "diagramLabel": [
+        {
+          "@value": "identifier"
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:69cafdd8e0a222e68eaed78f7f63d63aaa49506a6ce462797d7372919c1cad2b"
+      },
+      "maxCount": {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "*"
+      },
+      "minCount": {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "0"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:6e347737fa078e4b64d2f2b4caf7b5cef4d051d413273fe9aa6fa3f91599040f"
       },
       "scope": "https://data.vlaanderen.be/id/concept/scope/External",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
@@ -6490,6 +6976,130 @@
       },
       "scope": "https://data.vlaanderen.be/id/concept/scope/External",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "@id": "urn:oslo-toolchain:5c136fa30e298c813901c08075019ca07dd95c497feb610715feea0e4ec9c0cb",
+      "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "assignedURI": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractswithAgent",
+      "diagramLabel": [
+        {
+          "@value": "withAgent"
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:fb9607b8557f69814843dee499e5b2d3db4ac5d3f0ce80db8aa08ddf32c75062"
+      },
+      "maxCount": {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1"
+      },
+      "minCount": {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "0"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:f74144d59fad04978e8d43c63a7d653e6907a954cc68fe11b6dd9615ac19dd33"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+      "vocDefinition": [
+        {
+          "@language": "fr",
+          "@value": "Agent avec lequel le contrat a été conclu."
+        },
+        {
+          "@language": "nl",
+          "@value": "Agent waarmee het Contract is afgesloten."
+        },
+        {
+          "@language": "en",
+          "@value": "Agent with whom the contract has been concluded."
+        },
+        {
+          "@language": "fr",
+          "@value": "Agent avec lequel le contrat a été conclu."
+        }
+      ],
+      "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "metAgent"
+        },
+        {
+          "@language": "en",
+          "@value": "withAgent"
+        },
+        {
+          "@language": "fr",
+          "@value": "avecAgent"
+        },
+        {
+          "@language": "fr",
+          "@value": "avecAgent"
+        }
+      ]
+    },
+    {
+      "@id": "urn:oslo-toolchain:c01a88bcd6d5cdeb86e095e2709d5a44412bafbb223d8d236739fec8197358da",
+      "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "assignedURI": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractsfromAgent",
+      "diagramLabel": [
+        {
+          "@value": "fromAgent"
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:fb9607b8557f69814843dee499e5b2d3db4ac5d3f0ce80db8aa08ddf32c75062"
+      },
+      "maxCount": {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1"
+      },
+      "minCount": {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "0"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:f74144d59fad04978e8d43c63a7d653e6907a954cc68fe11b6dd9615ac19dd33"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+      "vocDefinition": [
+        {
+          "@language": "fr",
+          "@value": "Agent concluant le contrat."
+        },
+        {
+          "@language": "nl",
+          "@value": "Agent die het Contract afsluit."
+        },
+        {
+          "@language": "en",
+          "@value": "Agent entering into the contract."
+        },
+        {
+          "@language": "fr",
+          "@value": "Agent concluant le contrat."
+        }
+      ],
+      "vocLabel": [
+        {
+          "@language": "nl",
+          "@value": "vanAgent"
+        },
+        {
+          "@language": "en",
+          "@value": "fromAgent"
+        },
+        {
+          "@language": "fr",
+          "@value": "aAgent"
+        },
+        {
+          "@language": "fr",
+          "@value": "aAgent"
+        }
+      ]
     },
     {
       "@id": "urn:oslo-toolchain:dc90821ab9016d1bb847c354df2ea97a502446909007c365fdc0dbada665f3d5",
@@ -7118,6 +7728,44 @@
       },
       "range": {
         "@id": "urn:oslo-toolchain:4da6509f680b0d8a0ce4f7b141064294e002b35d0245cfcc67b3b7c3dafac4ca"
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    },
+    {
+      "@id": "urn:oslo-toolchain:60c7591cf580c1d1e437d5703dbc7c9dfb3ff82c49affef9662b115c0d4b5957",
+      "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "apDefinition": [
+        {
+          "@language": "nl",
+          "@value": "Verwijzing naar het document dat wordt overgeschreven."
+        }
+      ],
+      "apLabel": [
+        {
+          "@language": "nl",
+          "@value": "overschrijvingVan"
+        }
+      ],
+      "assignedURI": "http://purl.org/dc/terms/references",
+      "diagramLabel": [
+        {
+          "@value": "transcriptionOf"
+        }
+      ],
+      "domain": {
+        "@id": "urn:oslo-toolchain:c1ae0cebfa89f3bd7ea89cda14d010cfce7febd37d1d8b28502d161879ae1922"
+      },
+      "maxCount": {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1"
+      },
+      "minCount": {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "0"
+      },
+      "range": {
+        "@id": "urn:oslo-toolchain:a496e8b89aec6985708259e41bc32782cb6b98ec8900ca570ebcd8bbf2b7dd72"
       },
       "scope": "https://data.vlaanderen.be/id/concept/scope/External",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
@@ -12559,8 +13207,8 @@
     }
   ],
   "diagram": "ICEG-Person-IM-withEnumerations",
-  "documentcommit": "f325f2476b7a629f309f07ad8729362b3e7766f5",
-  "dummy": "009",
+  "documentcommit": "2afd53422b0115ef8d8cbb1d5fb4030dcd9a6a74",
+  "dummy": "010",
   "eap": "person-ap.eap",
   "enumerations": [
     {
@@ -12698,7 +13346,7 @@
   ],
   "feedbackurl": "https://github.com/belgif/thematic/issues",
   "filename": "config/person-ap.json",
-  "generatedAtTime": "2026-12-11T01:25:02.657Z",
+  "generatedAtTime": "2026-12-11T01:42:43.325Z",
   "hostname": "https://belgif.github.io/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "name": "person",
@@ -12879,7 +13527,7 @@
   ],
   "template": "person.j2",
   "title": "Person",
-  "toolchaincommit": "518a89d0cb68e18aa33ab33b48f8e18e8fa356ef",
+  "toolchaincommit": "3f0034b51e6e13a8feabbd7377265f82070b079b",
   "translation": [
     {
       "language": "en",

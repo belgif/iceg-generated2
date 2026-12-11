@@ -14,10 +14,16 @@
       "default": "Overlijden"
     },
     "uitspraak": {
-      "$ref": "#/components/schemas/DeclarationType"
+      "$ref": "#/components/schemas/JuridischeUitspraakDocument"
+    },
+    "akte": {
+      "$ref": "#/components/schemas/Akte"
     },
     "brontype": {
       "$ref": "#/components/schemas/SourceType"
+    },
+    "overschrijving": {
+      "$ref": "#/components/schemas/Overschrijving"
     },
     "uitspraaktype": {
       "$ref": "#/components/schemas/DeclarationType"

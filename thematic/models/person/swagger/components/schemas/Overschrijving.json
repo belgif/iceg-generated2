@@ -16,6 +16,27 @@
     "datum": {
       "$ref": "#/components/schemas/Overschrijving.datum"
     },
+    "overschrijvingVan": {
+      "oneOf": [
+        {
+          "$ref": "#/components/schemas/Document"
+        },
+        {
+          "$ref": "#/components/schemas/Akte"
+        },
+        {
+          "$ref": "#/components/schemas/JuridischeUitspraakDocument"
+        }
+      ],
+      "discriminator": {
+        "propertyName": "@type",
+        "mapping": {
+          "Document": "#/components/schemas/Document",
+          "Akte": "#/components/schemas/Akte",
+          "JuridischeUitspraakDocument": "#/components/schemas/JuridischeUitspraakDocument"
+        }
+      }
+    },
     "plaats": {
       "$ref": "#/components/schemas/Plaats"
     }

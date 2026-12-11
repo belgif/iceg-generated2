@@ -16,6 +16,14 @@
     "date": {
       "$ref": "#/components/schemas/Contrat.date"
     },
+    "identificateur": {
+      "type": "array",
+      "description": "Identificateur de la Contract. Lijst van Identificateur items.",
+      "items": {
+        "$ref": "#/components/schemas/Identificateur"
+      },
+      "minItems": 1
+    },
     "lieu": {
       "$ref": "#/components/schemas/Lieu"
     }

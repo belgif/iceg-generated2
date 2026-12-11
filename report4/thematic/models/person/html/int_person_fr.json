@@ -133,6 +133,33 @@
           "maxCount": "1"
         },
         {
+          "id": "https://www.w3.org/2018/credentials#issuer",
+          "vocabularyLabel": {
+            "fr": "issuer"
+          },
+          "applicationProfileLabel": {
+            "fr": "décernéPar"
+          },
+          "applicationProfileDefinition": {
+            "fr": "L’entité qui délivre le justificatif et assume la responsabilité des déclarations qui y figurent."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://www.w3.org/2018/credentials#VerifiableCredential",
+          "range": {
+            "id": "http://purl.org/dc/terms/Agent",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "fr": "Agent"
+            },
+            "applicationProfileLabel": {
+              "fr": "Agent"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
           "id": "http://www.w3.org/ns/adms#identifier",
           "vocabularyLabel": {
             "fr": "identifier"
@@ -880,6 +907,66 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
         {
+          "id": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractsfromAgent",
+          "vocabularyLabel": {
+            "fr": "aAgent"
+          },
+          "applicationProfileLabel": {
+            "fr": "aAgent"
+          },
+          "vocabularyDefinition": {
+            "fr": "Agent concluant le contrat."
+          },
+          "applicationProfileDefinition": {
+            "fr": "Agent concluant le contrat."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractsContract",
+          "range": {
+            "id": "http://purl.org/dc/terms/Agent",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "fr": "Agent"
+            },
+            "applicationProfileLabel": {
+              "fr": "Agent"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
+          "id": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractswithAgent",
+          "vocabularyLabel": {
+            "fr": "avecAgent"
+          },
+          "applicationProfileLabel": {
+            "fr": "avecAgent"
+          },
+          "vocabularyDefinition": {
+            "fr": "Agent avec lequel le contrat a été conclu."
+          },
+          "applicationProfileDefinition": {
+            "fr": "Agent avec lequel le contrat a été conclu."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractsContract",
+          "range": {
+            "id": "http://purl.org/dc/terms/Agent",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "fr": "Agent"
+            },
+            "applicationProfileLabel": {
+              "fr": "Agent"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
           "id": "http://purl.org/dc/terms/issued",
           "vocabularyLabel": {
             "fr": "date"
@@ -905,6 +992,33 @@
           },
           "minCount": "0",
           "maxCount": "1"
+        },
+        {
+          "id": "http://www.w3.org/ns/adms#identifier",
+          "vocabularyLabel": {
+            "fr": "identifier"
+          },
+          "applicationProfileLabel": {
+            "fr": "identificateur"
+          },
+          "applicationProfileDefinition": {
+            "fr": "Identificateur de la Contract."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractsContract",
+          "range": {
+            "id": "http://www.w3.org/ns/adms#Identifier",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "fr": "Identifier"
+            },
+            "applicationProfileLabel": {
+              "fr": "Identificateur"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "*"
         },
         {
           "id": "http://purl.org/dc/terms/spatial",
@@ -1061,6 +1175,33 @@
           },
           "minCount": "0",
           "maxCount": "*"
+        },
+        {
+          "id": "https://vocab.belgif.be/ns/person#identifier",
+          "vocabularyLabel": {
+            "fr": "identifier"
+          },
+          "applicationProfileLabel": {
+            "fr": "identificateur"
+          },
+          "applicationProfileDefinition": {
+            "fr": "Identificateur de la CredentialSubject."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://vocab.belgif.be/ns/person#CredentialSubject",
+          "range": {
+            "id": "http://www.w3.org/ns/adms#Identifier",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "fr": "Identifier"
+            },
+            "applicationProfileLabel": {
+              "fr": "Identificateur"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "*"
         }
       ]
     },
@@ -1118,6 +1259,33 @@
           },
           "minCount": "0",
           "maxCount": "1"
+        },
+        {
+          "id": "http://www.w3.org/ns/adms#identifier",
+          "vocabularyLabel": {
+            "fr": "identifier"
+          },
+          "applicationProfileLabel": {
+            "fr": "identificateur"
+          },
+          "applicationProfileDefinition": {
+            "fr": "Identificateur de la Déclaration."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://vocab.belgif.be/ns/person#Statement",
+          "range": {
+            "id": "http://www.w3.org/ns/adms#Identifier",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "fr": "Identifier"
+            },
+            "applicationProfileLabel": {
+              "fr": "Identificateur"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "*"
         },
         {
           "id": "http://purl.org/dc/terms/subject",
@@ -1913,25 +2081,43 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
         {
-          "id": "https://vocab.belgif.be/ns/person#uitspraak",
+          "id": "https://vocab.belgif.be/ns/person#declaration",
           "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "http://purl.org/vocab/bio/0.1/Death",
           "range": {
-            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#DeclarationType",
+            "id": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
             "listedInDocument": true,
             "vocabularyLabel": {
-              "fr": "DeclarationType"
+              "fr": "DocumentDecisionJuridique"
             },
             "applicationProfileLabel": {
-              "fr": "DeclarationType"
+              "fr": "DocumentDecisionJuridique"
             }
           },
           "minCount": "0",
           "maxCount": "1"
         },
         {
-          "id": "https://vocab.belgif.be/ns/person#bron",
+          "id": "https://vocab.belgif.be/ns/person#Overlijden.akte",
+          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "http://purl.org/vocab/bio/0.1/Death",
+          "range": {
+            "id": "https://data.vlaanderen.be/ns/generiek/Act",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "fr": "Acte"
+            },
+            "applicationProfileLabel": {
+              "fr": "Acte"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
+          "id": "https://vocab.belgif.be/ns/person#source",
           "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "http://purl.org/vocab/bio/0.1/Death",
@@ -1949,7 +2135,25 @@
           "maxCount": "1"
         },
         {
-          "id": "https://vocab.belgif.be/ns/person#uitspraaktype",
+          "id": "https://vocab.belgif.be/ns/person#Overlijden.overschrijving",
+          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "http://purl.org/vocab/bio/0.1/Death",
+          "range": {
+            "id": "https://vocab.belgif.be/ns/person#Transcription",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "fr": "Transcription"
+            },
+            "applicationProfileLabel": {
+              "fr": "Transcription"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
+          "id": "https://vocab.belgif.be/ns/person#declarationType",
           "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "http://purl.org/vocab/bio/0.1/Death",
@@ -1993,6 +2197,33 @@
       "scope": "https://data.vlaanderen.be/id/concept/scope/External",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
+        {
+          "id": "http://www.w3.org/ns/adms#identifier",
+          "vocabularyLabel": {
+            "fr": "identifier"
+          },
+          "applicationProfileLabel": {
+            "fr": "identificateur"
+          },
+          "applicationProfileDefinition": {
+            "fr": "Identificateur de la Personne."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "http://purl.org/dc/terms/Location",
+          "range": {
+            "id": "http://www.w3.org/ns/adms#Identifier",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "fr": "Identifier"
+            },
+            "applicationProfileLabel": {
+              "fr": "Identificateur"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "*"
+        },
         {
           "id": "http://www.w3.org/2000/01/rdf-schema#label",
           "vocabularyLabel": {
@@ -2311,12 +2542,30 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
         {
-          "id": "http://purl.org/vocab/bio/0.1/bron",
+          "id": "https://vocab.belgif.be/ns/person#Overlijden.akte",
+          "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "http://purl.org/vocab/bio/0.1/Birth",
+          "range": {
+            "id": "https://data.vlaanderen.be/ns/generiek/Act",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "fr": "Acte"
+            },
+            "applicationProfileLabel": {
+              "fr": "Acte"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
+          "id": "http://purl.org/vocab/bio/0.1/source",
           "vocabularyLabel": {
-            "fr": "bron"
+            "fr": "source"
           },
           "applicationProfileLabel": {
-            "fr": "bron"
+            "fr": "source"
           },
           "scope": "https://data.vlaanderen.be/id/concept/scope/External",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
@@ -4593,6 +4842,27 @@
           "maxCount": "1"
         },
         {
+          "id": "http://purl.org/dc/terms/references",
+          "vocabularyLabel": {
+            "fr": "transcriptionOf"
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://vocab.belgif.be/ns/person#Transcription",
+          "range": {
+            "id": "http://xmlns.com/foaf/0.1/Document",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "fr": "Document"
+            },
+            "applicationProfileLabel": {
+              "fr": "Document"
+            }
+          },
+          "minCount": "0",
+          "maxCount": "1"
+        },
+        {
           "id": "http://purl.org/dc/terms/spatial",
           "vocabularyLabel": {
             "fr": "place"
@@ -5771,6 +6041,33 @@
             },
             "applicationProfileLabel": {
               "fr": "Literal"
+            }
+          },
+          "minCount": "1",
+          "maxCount": "1"
+        },
+        {
+          "id": "https://schema.org/value",
+          "vocabularyLabel": {
+            "fr": "value"
+          },
+          "applicationProfileLabel": {
+            "fr": "valeur"
+          },
+          "applicationProfileDefinition": {
+            "fr": "Spécification qualitative ou quantitative de la valeur."
+          },
+          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+          "domain": "https://schema.org/StructuredValue",
+          "range": {
+            "id": "http://www.w3.org/2000/01/rdf-schema#Resource",
+            "listedInDocument": true,
+            "vocabularyLabel": {
+              "fr": "Resource"
+            },
+            "applicationProfileLabel": {
+              "fr": "Resource"
             }
           },
           "minCount": "1",

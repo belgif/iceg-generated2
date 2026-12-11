@@ -1,0 +1,7 @@
+{
+  "operationId": "DéClarationGET",
+  "parameters": {
+    "id": "$response.body#/DéClaration.identificateur/@id"
+  },
+  "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificateur` op te halen."
+}

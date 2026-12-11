@@ -26,6 +26,11 @@
     "Contract": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractsContract",
     "Court": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Court",
     "CredentialSubject": "https://vocab.belgif.be/ns/person#CredentialSubject",
+    "CredentialSubject.identifier": {
+      "@container": "@set",
+      "@id": "https://vocab.belgif.be/ns/person#identifier",
+      "@type": "@id"
+    },
     "CredentialType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CredentialType",
     "Date": "http://www.w3.org/2001/XMLSchema#date",
     "DateTime": "http://www.w3.org/2001/XMLSchema#dateTime",
@@ -179,10 +184,6 @@
       "@id": "http://purl.org/dc/terms/creator",
       "@type": "@id"
     },
-    "bron": {
-      "@id": "http://purl.org/vocab/bio/0.1/bron",
-      "@type": "@id"
-    },
     "burial": {
       "@id": "https://vocab.belgif.be/ns/person#burial",
       "@type": "@id"
@@ -237,6 +238,10 @@
       "@id": "https://schema.org/faxNumber",
       "@type": "http://www.w3.org/2001/XMLSchema#string"
     },
+    "fromAgent": {
+      "@id": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractsfromAgent",
+      "@type": "@id"
+    },
     "givenNames": {
       "@container": "@set",
       "@id": "http://vocab.belgif.be/ns/person#givenNames",
@@ -287,6 +292,7 @@
       "@type": "@id"
     },
     "identifier": {
+      "@container": "@set",
       "@id": "http://www.w3.org/ns/adms#identifier",
       "@type": "@id"
     },
@@ -388,6 +394,10 @@
       "@id": "http://www.w3.org/ns/org#siteOf",
       "@type": "@id"
     },
+    "source": {
+      "@id": "http://purl.org/vocab/bio/0.1/source",
+      "@type": "@id"
+    },
     "startDate": {
       "@id": "https://schema.org/startDate",
       "@type": "@id"
@@ -414,10 +424,18 @@
       "@id": "http://purl.org/dc/terms/type",
       "@type": "@id"
     },
+    "value": {
+      "@id": "https://schema.org/value",
+      "@type": "@id"
+    },
     "website": {
       "@container": "@set",
       "@id": "https://schema.org/website",
       "@type": "http://www.w3.org/2001/XMLSchema#anyURI"
+    },
+    "withAgent": {
+      "@id": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractswithAgent",
+      "@type": "@id"
     },
     "year": {
       "@id": "http://www.w3.org/2006/time#year",

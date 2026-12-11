@@ -119,20 +119,6 @@
           "@id"
         ]
       },
-      "DeclarationType": {
-        "title": "DeclarationType",
-        "type": "object",
-        "description": "Enumeratie van DeclarationType",
-        "properties": {
-          "@id": {
-            "type": "string",
-            "format": "uri"
-          }
-        },
-        "required": [
-          "@id"
-        ]
-      },
       "SourceType": {
         "title": "SourceType",
         "type": "object",
@@ -179,6 +165,20 @@
         "title": "PassportStatus",
         "type": "object",
         "description": "Enumeratie van PassportStatus",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "@id"
+        ]
+      },
+      "DeclarationType": {
+        "title": "DeclarationType",
+        "type": "object",
+        "description": "Enumeratie van DeclarationType",
         "properties": {
           "@id": {
             "type": "string",
@@ -524,6 +524,14 @@
           },
           "datum": {
             "$ref": "#/components/schemas/Verklaring.datum"
+          },
+          "identificator": {
+            "type": "array",
+            "description": "Identificator van de Verklaring. Lijst van Identificator items.",
+            "items": {
+              "$ref": "#/components/schemas/Identificator"
+            },
+            "minItems": 1
           }
         },
         "required": [
@@ -764,6 +772,14 @@
           "datum": {
             "$ref": "#/components/schemas/Contract.datum"
           },
+          "identificator": {
+            "type": "array",
+            "description": "Identificator van de Contract. Lijst van Identificator items.",
+            "items": {
+              "$ref": "#/components/schemas/Identificator"
+            },
+            "minItems": 1
+          },
           "plaats": {
             "$ref": "#/components/schemas/Plaats"
           }
@@ -807,6 +823,14 @@
           },
           "plaatsnaam": {
             "$ref": "#/components/schemas/Plaats.plaatsnaam"
+          },
+          "identificator": {
+            "type": "array",
+            "description": "Identificator van de Persoon. Lijst van Identificator items.",
+            "items": {
+              "$ref": "#/components/schemas/Identificator"
+            },
+            "minItems": 1
           }
         },
         "required": [
@@ -1039,6 +1063,27 @@
           },
           "datum": {
             "$ref": "#/components/schemas/Overschrijving.datum"
+          },
+          "overschrijvingVan": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Document"
+              },
+              {
+                "$ref": "#/components/schemas/Akte"
+              },
+              {
+                "$ref": "#/components/schemas/JuridischeUitspraakDocument"
+              }
+            ],
+            "discriminator": {
+              "propertyName": "@type",
+              "mapping": {
+                "Document": "#/components/schemas/Document",
+                "Akte": "#/components/schemas/Akte",
+                "JuridischeUitspraakDocument": "#/components/schemas/JuridischeUitspraakDocument"
+              }
+            }
           },
           "plaats": {
             "$ref": "#/components/schemas/Plaats"
@@ -1285,7 +1330,10 @@
             "pattern": "^Geboorte$",
             "default": "Geboorte"
           },
-          "bron": {
+          "akte": {
+            "$ref": "#/components/schemas/Akte"
+          },
+          "source": {
             "$ref": "#/components/schemas/SourceType"
           },
           "datum": {
@@ -1910,10 +1958,16 @@
             "default": "Overlijden"
           },
           "uitspraak": {
-            "$ref": "#/components/schemas/DeclarationType"
+            "$ref": "#/components/schemas/JuridischeUitspraakDocument"
+          },
+          "akte": {
+            "$ref": "#/components/schemas/Akte"
           },
           "brontype": {
             "$ref": "#/components/schemas/SourceType"
+          },
+          "overschrijving": {
+            "$ref": "#/components/schemas/Overschrijving"
           },
           "uitspraaktype": {
             "$ref": "#/components/schemas/DeclarationType"
@@ -2033,6 +2087,14 @@
             "description": "Verwijzing naar de claim. Onder claim verstaan we een bepaalde uitspraak over het subject, bijvoorbeeld de bewering dat deze een bepaald graad in een bepaalde discipline heeft behaald. De claims worden zwak getypeerd beschreven dooreen benoemdeWaarde, bijvoorbeeld naam van de claim is \"graad\", waarde is \"master\" of respectievelijk \"discipline\" en \"informaticus\". Lijst van BenoemdeWaarde items.",
             "items": {
               "$ref": "#/components/schemas/BenoemdeWaarde"
+            },
+            "minItems": 1
+          },
+          "identificator": {
+            "type": "array",
+            "description": "Identificator van de CredentialSubject. Lijst van Identificator items.",
+            "items": {
+              "$ref": "#/components/schemas/Identificator"
             },
             "minItems": 1
           }
@@ -2512,6 +2574,14 @@
           },
           "datum": {
             "$ref": "#/components/schemas/Uitvaartcontract.datum"
+          },
+          "identificator": {
+            "type": "array",
+            "description": "Identificator van de Contract. Lijst van Identificator items.",
+            "items": {
+              "$ref": "#/components/schemas/Identificator"
+            },
+            "minItems": 1
           },
           "plaats": {
             "$ref": "#/components/schemas/Plaats"
@@ -3250,6 +3320,13 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Vestiging` op te halen."
       },
+      "Verklaring.identificator": {
+        "operationId": "VerklaringGET",
+        "parameters": {
+          "id": "$response.body#/Verklaring.identificator/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
+      },
       "Verklaring.onderwerp": {
         "operationId": "VerklaringGET",
         "parameters": {
@@ -3376,12 +3453,40 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Ouders` op te halen."
       },
+      "Contract.identificator": {
+        "operationId": "ContractGET",
+        "parameters": {
+          "id": "$response.body#/Contract.identificator/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
+      },
       "Contract.plaats": {
         "operationId": "ContractGET",
         "parameters": {
           "id": "$response.body#/Contract.plaats/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Plaats` op te halen."
+      },
+      "Contract.metAgent": {
+        "operationId": "ContractGET",
+        "parameters": {
+          "id": "$response.body#/Contract.metAgent/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Agent` op te halen."
+      },
+      "Contract.vanAgent": {
+        "operationId": "ContractGET",
+        "parameters": {
+          "id": "$response.body#/Contract.vanAgent/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Agent` op te halen."
+      },
+      "Plaats.identificator": {
+        "operationId": "PlaatsGET",
+        "parameters": {
+          "id": "$response.body#/Plaats.identificator/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
       },
       "Akte.register": {
         "operationId": "AkteGET",
@@ -3438,6 +3543,13 @@
           "id": "$response.body#/Register.type/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `RegisterType` op te halen."
+      },
+      "Overschrijving.overschrijvingVan": {
+        "operationId": "OverschrijvingGET",
+        "parameters": {
+          "id": "$response.body#/Overschrijving.overschrijvingVan/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Document` op te halen."
       },
       "Overschrijving.plaats": {
         "operationId": "OverschrijvingGET",
@@ -3523,10 +3635,17 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Nationality` op te halen."
       },
-      "Geboorte.bron": {
+      "Geboorte.akte": {
         "operationId": "GeboorteGET",
         "parameters": {
-          "id": "$response.body#/Geboorte.bron/@id"
+          "id": "$response.body#/Geboorte.akte/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Akte` op te halen."
+      },
+      "Geboorte.source": {
+        "operationId": "GeboorteGET",
+        "parameters": {
+          "id": "$response.body#/Geboorte.source/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `SourceType` op te halen."
       },
@@ -3857,7 +3976,14 @@
         "parameters": {
           "id": "$response.body#/Overlijden.uitspraak/@id"
         },
-        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `DeclarationType` op te halen."
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `JuridischeUitspraakDocument` op te halen."
+      },
+      "Overlijden.akte": {
+        "operationId": "OverlijdenGET",
+        "parameters": {
+          "id": "$response.body#/Overlijden.akte/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Akte` op te halen."
       },
       "Overlijden.brontype": {
         "operationId": "OverlijdenGET",
@@ -3865,6 +3991,13 @@
           "id": "$response.body#/Overlijden.brontype/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `SourceType` op te halen."
+      },
+      "Overlijden.overschrijving": {
+        "operationId": "OverlijdenGET",
+        "parameters": {
+          "id": "$response.body#/Overlijden.overschrijving/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Overschrijving` op te halen."
       },
       "Overlijden.uitspraaktype": {
         "operationId": "OverlijdenGET",
@@ -3915,6 +4048,13 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
       },
+      "Identiteitsbewijs.uitgereiktDoor": {
+        "operationId": "IdentiteitsbewijsGET",
+        "parameters": {
+          "id": "$response.body#/Identiteitsbewijs.uitgereiktDoor/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Agent` op te halen."
+      },
       "Identiteitsbewijs.credentialSubject": {
         "operationId": "IdentiteitsbewijsGET",
         "parameters": {
@@ -3928,6 +4068,13 @@
           "id": "$response.body#/CredentialSubject.heeftClaim/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `BenoemdeWaarde` op te halen."
+      },
+      "CredentialSubject.identificator": {
+        "operationId": "CredentialSubjectGET",
+        "parameters": {
+          "id": "$response.body#/CredentialSubject.identificator/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
       },
       "Ouders.plaats": {
         "operationId": "OudersGET",
@@ -3985,6 +4132,13 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
       },
+      "Certificaat.uitgereiktDoor": {
+        "operationId": "CertificaatGET",
+        "parameters": {
+          "id": "$response.body#/Certificaat.uitgereiktDoor/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Agent` op te halen."
+      },
       "Certificaat.credentialSubject": {
         "operationId": "CertificaatGET",
         "parameters": {
@@ -4019,6 +4173,13 @@
           "id": "$response.body#/Paspoort.identificator/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
+      },
+      "Paspoort.uitgereiktDoor": {
+        "operationId": "PaspoortGET",
+        "parameters": {
+          "id": "$response.body#/Paspoort.uitgereiktDoor/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Agent` op te halen."
       },
       "Paspoort.credentialSubject": {
         "operationId": "PaspoortGET",
@@ -4118,12 +4279,33 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Organisatie` op te halen."
       },
+      "Uitvaartcontract.identificator": {
+        "operationId": "UitvaartcontractGET",
+        "parameters": {
+          "id": "$response.body#/Uitvaartcontract.identificator/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
+      },
       "Uitvaartcontract.plaats": {
         "operationId": "UitvaartcontractGET",
         "parameters": {
           "id": "$response.body#/Uitvaartcontract.plaats/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Plaats` op te halen."
+      },
+      "Uitvaartcontract.metAgent": {
+        "operationId": "UitvaartcontractGET",
+        "parameters": {
+          "id": "$response.body#/Uitvaartcontract.metAgent/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Agent` op te halen."
+      },
+      "Uitvaartcontract.vanAgent": {
+        "operationId": "UitvaartcontractGET",
+        "parameters": {
+          "id": "$response.body#/Uitvaartcontract.vanAgent/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Agent` op te halen."
       },
       "Hoofdverblijfplaats.verblijfsadres": {
         "operationId": "HoofdverblijfplaatsGET",
