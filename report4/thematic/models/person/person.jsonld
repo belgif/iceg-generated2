@@ -141,7 +141,7 @@
     }
   },
   "@id": "https://belgif.github.io/thematic/models/person",
-  "generatedAtTime": "2026-12-11T10:20:37.922Z",
+  "generatedAtTime": "2026-12-14T01:19:54.403Z",
   "packages": [
     {
       "@id": "urn:oslo-toolchain:e78b788da5cd5d1be4b431d37b2562371a32fc9f4b771b54e1eedf37e5f6517c",
@@ -1549,7 +1549,7 @@
         },
         {
           "@language": "fr",
-          "@value": "Certificate"
+          "@value": "Certificat"
         }
       ],
       "diagramLabel": [
@@ -1568,7 +1568,7 @@
         },
         {
           "@language": "fr",
-          "@value": "A document in which a competent authority formally confirms that certain conditions, characteristics, or requirements have been met."
+          "@value": "Document par lequel une autorité compétente atteste officiellement que certaines conditions, caractéristiques ou exigences sont remplies."
         }
       ],
       "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",

@@ -11720,11 +11720,11 @@
         },
         {
           "@language": "fr",
-          "@value": "A document in which a competent authority formally confirms that certain conditions, characteristics, or requirements have been met."
+          "@value": "Document par lequel une autorité compétente atteste officiellement que certaines conditions, caractéristiques ou exigences sont remplies."
         },
         {
           "@language": "fr",
-          "@value": "A document in which a competent authority formally confirms that certain conditions, characteristics, or requirements have been met."
+          "@value": "Document par lequel une autorité compétente atteste officiellement que certaines conditions, caractéristiques ou exigences sont remplies."
         }
       ],
       "vocLabel": [
@@ -11738,11 +11738,11 @@
         },
         {
           "@language": "fr",
-          "@value": "Certificate"
+          "@value": "Certificat"
         },
         {
           "@language": "fr",
-          "@value": "Certificate"
+          "@value": "Certificat"
         }
       ]
     },
@@ -13979,8 +13979,8 @@
     }
   ],
   "diagram": "ICEG-Person-IM-withEnumerations",
-  "documentcommit": "5f72403dfc2ef4f0998c326911358f2258bfcbf1",
-  "dummy": "012",
+  "documentcommit": "e696b4d48b5a2a34ebdcfcd844bc4f932a6b0341",
+  "dummy": "013",
   "eap": "person-ap.eap",
   "enumerations": [
     {
@@ -14118,7 +14118,7 @@
   ],
   "feedbackurl": "https://github.com/belgif/thematic/issues",
   "filename": "config/person-ap.json",
-  "generatedAtTime": "2026-12-11T10:20:37.922Z",
+  "generatedAtTime": "2026-12-14T01:19:54.403Z",
   "hostname": "https://belgif.github.io/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "name": "person",
@@ -14299,7 +14299,7 @@
   ],
   "template": "person.j2",
   "title": "Person",
-  "toolchaincommit": "610fa9ed01c4d40fe606866d7853693559ba1e8e",
+  "toolchaincommit": "e5693ec7ec9ee8a73fc2b278b003bcdd877ca60e",
   "translation": [
     {
       "language": "en",

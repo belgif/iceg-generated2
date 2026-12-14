@@ -2,25 +2,22 @@
   "contributors": [],
   "authors": [
     {
-      "firstName": "Jonas",
-      "lastName": "De Meulenaere",
+      "firstName": "ALix",
+      "lastName": "Badot",
       "affiliation": {
-        "affiliationName": "Crossroads Bank for Social Security",
-        "homepage": "https://www.ksz-bcss.fgov.be/"
+        "affiliationName": "SMALS",
+        "homepage": "https://www.smals.be/nl"
       },
-      "email": "jonas.demeulenaere@ksz-bcss.fgov.be"
+      "email": "alix.badot@smals.be"
     },
     {
-      "firstName": "Vincent",
-      "lastName": "Turine",
+      "firstName": "Filip",
+      "lastName": "Borloo",
       "affiliation": {
-        "affiliationName": "Crossroads Bank for Social Security",
-        "homepage": "https://www.ksz-bcss.fgov.be/"
+        "affiliationName": "Karret"
       },
-      "email": "vincent.turine@ksz-bcss.fgov.be"
-    }
-  ],
-  "editors": [
+      "email": "filip@karret.eu"
+    },
     {
       "firstName": "Liesbet",
       "lastName": "D’Hondt",
@@ -31,22 +28,177 @@
       "email": "liesbet.dhondt@bosa.fgov.be"
     },
     {
-      "firstName": "Geert",
-      "lastName": "Thijs",
+      "firstName": "Jonas",
+      "lastName": "De Meulenaere",
       "affiliation": {
-        "affiliationName": "Digitaal Vlaanderen",
-        "homepage": "https://data.vlaanderen.be/"
+        "affiliationName": "Crossroads Bank for Social Security",
+        "homepage": "https://www.ksz-bcss.fgov.be/"
       },
-      "email": "geert.thijs@vlaanderen.be"
+      "email": "jonas.demeulenaere@ksz-bcss.fgov.be"
     },
     {
-      "firstName": "Mathieu",
-      "lastName": "Tulpinck",
+      "firstName": "Gert",
+      "lastName": "De Tant",
+      "affiliation": {
+        "affiliationName": "Sirus",
+        "homepage": "https://sirus.be/"
+      },
+      "email": "gert.detant@sirus.be"
+    },
+    {
+      "firstName": "Julien",
+      "lastName": "Defeche",
+      "affiliation": {
+        "affiliationName": "BCED",
+        "homepage": "https://labced.be/home.html"
+      },
+      "email": "julien.defeche@labced.be"
+    },
+    {
+      "firstName": "Alexandre",
+      "lastName": "Delalieu",
+      "affiliation": {
+        "affiliationName": "CFWB",
+        "homepage": "https://www.federation-wallonie-bruxelles.be/"
+      },
+      "email": "alexandre.delalieu@cfwb.be"
+    },
+    {
+      "firstName": "Miguel",
+      "lastName": "Discart",
+      "affiliation": {
+        "affiliationName": "BCE/KBO",
+        "homepage": "https://economie.fgov.be/fr"
+      },
+      "email": "miguel.discart@economie.fgov.be"
+    },
+    {
+      "firstName": "Nicolas",
+      "lastName": "Duval",
+      "affiliation": {
+        "affiliationName": "BCED",
+        "homepage": "https://labced.be/home.html"
+      },
+      "email": "nicolas.duval@labced.be"
+    },
+    {
+      "firstName": "Benoit",
+      "lastName": "Fricheteau",
+      "affiliation": {
+        "affiliationName": "Paradigm Brussels",
+        "homepage": "https://be.brussels/"
+      },
+      "email": "bfricheteau@paradigm.brussels"
+    },
+    {
+      "firstName": "Dominique",
+      "lastName": "Le Grelle",
+      "affiliation": {
+        "affiliationName": "Paradigm Brussels",
+        "homepage": "https://be.brussels/"
+      },
+      "email": "dlegrelle@paradigm.brussels"
+    },
+    {
+      "firstName": "Corentin",
+      "lastName": "Lesjours",
+      "affiliation": {
+        "affiliationName": "Paradigm Brussels",
+        "homepage": "https://be.brussels/"
+      },
+      "email": "clesjours@paradigm.brussels"
+    },
+    {
+      "firstName": "Amandine",
+      "lastName": "Pirnay",
+      "affiliation": {
+        "affiliationName": "IBZ",
+        "homepage": "https://www.ibz.be/fr"
+      },
+      "email": "Amandine.Pirnay@ibz.be"
+    },
+    {
+      "firstName": "Isabel",
+      "lastName": "Sastre Cantano",
+      "affiliation": {
+        "affiliationName": "SMALS",
+        "homepage": "https://www.smals.be/nl"
+      },
+      "email": "isabel.sastrecantano@smals.be"
+    },
+    {
+      "firstName": "Jean-Christophe",
+      "lastName": "Trigaux",
+      "affiliation": {
+        "affiliationName": "SPW Wallonie",
+        "homepage": "https://spw.wallonie.be/"
+      },
+      "email": "jeanchristophe.trigaux@spw.wallonie.be"
+    },
+    {
+      "firstName": "Vincent",
+      "lastName": "Turine",
+      "affiliation": {
+        "affiliationName": "Crossroads Bank for Social Security",
+        "homepage": "https://www.ksz-bcss.fgov.be/"
+      },
+      "email": "vincent.turine@ksz-bcss.fgov.be"
+    },
+    {
+      "firstName": "Peter",
+      "lastName": "Van den Bosch",
+      "affiliation": {
+        "affiliationName": "SMALS",
+        "homepage": "https://www.smals.be/nl"
+      },
+      "email": "peter.vandenbosch@smals.be"
+    }
+  ],
+  "editors": [
+    {
+      "firstName": "Jitse",
+      "lastName": "De Cock",
       "affiliation": {
         "affiliationName": "Digitaal Vlaanderen",
         "homepage": "https://data.vlaanderen.be/"
       },
-      "email": "mathieu.tulpinck@vlaanderen.be"
+      "email": "jitse.decock@vlaanderen.be"
+    },
+    {
+      "firstName": "Suzanne",
+      "lastName": "Put",
+      "affiliation": {
+        "affiliationName": "Digitaal Vlaanderen",
+        "homepage": "https://data.vlaanderen.be/"
+      },
+      "email": "suzanne.put@vlaanderen.be"
+    },
+    {
+      "firstName": "Dylan",
+      "lastName": "Van Assche",
+      "affiliation": {
+        "affiliationName": "Digitaal Vlaanderen",
+        "homepage": "https://data.vlaanderen.be/"
+      },
+      "email": "dylan.vanassche@vlaanderen.be"
+    },
+    {
+      "firstName": "Valy",
+      "lastName": "Van den Broeck",
+      "affiliation": {
+        "affiliationName": "Digitaal Vlaanderen",
+        "homepage": "https://data.vlaanderen.be/"
+      },
+      "email": "valy.vandenbroeck@vlaanderen.be"
+    },
+    {
+      "firstName": "Lieven",
+      "lastName": "Verreycken",
+      "affiliation": {
+        "affiliationName": "Digitaal Vlaanderen",
+        "homepage": "https://data.vlaanderen.be/"
+      },
+      "email": "lieven.verreycken@vlaanderen.be"
     }
   ]
 }

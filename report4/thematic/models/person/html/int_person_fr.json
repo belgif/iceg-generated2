@@ -551,16 +551,16 @@
     {
       "id": "https://vocab.belgif.be/ns/person#Certificate",
       "vocabularyLabel": {
-        "fr": "Certificate"
+        "fr": "Certificat"
       },
       "applicationProfileLabel": {
-        "fr": "Certificate"
+        "fr": "Certificat"
       },
       "vocabularyDefinition": {
-        "fr": "A document in which a competent authority formally confirms that certain conditions, characteristics, or requirements have been met."
+        "fr": "Document par lequel une autorité compétente atteste officiellement que certaines conditions, caractéristiques ou exigences sont remplies."
       },
       "applicationProfileDefinition": {
-        "fr": "A document in which a competent authority formally confirms that certain conditions, characteristics, or requirements have been met."
+        "fr": "Document par lequel une autorité compétente atteste officiellement que certaines conditions, caractéristiques ou exigences sont remplies."
       },
       "parents": [
         {

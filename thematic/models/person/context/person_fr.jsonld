@@ -20,7 +20,7 @@
     "AlternativeNameType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#AlternativeNameType",
     "Attestation": "https://www.w3.org/2018/credentials#VerifiableCredential",
     "BurialType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#BurialType",
-    "Certificate": "https://vocab.belgif.be/ns/person#Certificate",
+    "Certificat": "https://vocab.belgif.be/ns/person#Certificate",
     "CertificateType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CertificateType",
     "Cohabitation": "https://vocab.belgif.be/ns/person#Cohabitation",
     "Contrat": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractsContract",

@@ -71,7 +71,7 @@
             "$ref": "#/components/schemas/PreuveD’Identité"
           },
           {
-            "$ref": "#/components/schemas/Certificate"
+            "$ref": "#/components/schemas/Certificat"
           },
           {
             "$ref": "#/components/schemas/Passporte"
@@ -81,7 +81,7 @@
           "propertyName": "@type",
           "mapping": {
             "PreuveD’Identité": "#/components/schemas/PreuveD’Identité",
-            "Certificate": "#/components/schemas/Certificate",
+            "Certificat": "#/components/schemas/Certificat",
             "Passporte": "#/components/schemas/Passporte"
           }
         }

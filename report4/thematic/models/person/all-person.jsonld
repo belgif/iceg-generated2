@@ -141,7 +141,7 @@
     }
   },
   "@id": "https://belgif.github.io/thematic/models/person",
-  "generatedAtTime": "2026-12-11T10:20:37.922Z",
+  "generatedAtTime": "2026-12-14T01:19:54.403Z",
   "packages": [
     {
       "@id": "urn:oslo-toolchain:e78b788da5cd5d1be4b431d37b2562371a32fc9f4b771b54e1eedf37e5f6517c",
@@ -1549,7 +1549,7 @@
         },
         {
           "@language": "fr",
-          "@value": "Certificate"
+          "@value": "Certificat"
         }
       ],
       "diagramLabel": [
@@ -1568,7 +1568,7 @@
         },
         {
           "@language": "fr",
-          "@value": "A document in which a competent authority formally confirms that certain conditions, characteristics, or requirements have been met."
+          "@value": "Document par lequel une autorité compétente atteste officiellement que certaines conditions, caractéristiques ou exigences sont remplies."
         }
       ],
       "scope": "https://data.vlaanderen.be/id/concept/scope/inPublicationNamespace",
@@ -12443,11 +12443,11 @@
   ],
   "config": "config/config-ap.json",
   "branchtag": "main",
-  "dummy": "012",
+  "dummy": "013",
   "filename": "config/person-ap.json",
   "repository": "https://github.com/belgif/ICEGthema-person",
   "urlref": "/thematic/models/person",
-  "documentcommit": "5f72403dfc2ef4f0998c326911358f2258bfcbf1",
-  "toolchaincommit": "610fa9ed01c4d40fe606866d7853693559ba1e8e",
+  "documentcommit": "e696b4d48b5a2a34ebdcfcd844bc4f932a6b0341",
+  "toolchaincommit": "e5693ec7ec9ee8a73fc2b278b003bcdd877ca60e",
   "hostname": "https://belgif.github.io/"
 }

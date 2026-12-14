@@ -636,7 +636,7 @@
                   "$ref": "#/components/schemas/PreuveD’Identité"
                 },
                 {
-                  "$ref": "#/components/schemas/Certificate"
+                  "$ref": "#/components/schemas/Certificat"
                 },
                 {
                   "$ref": "#/components/schemas/Passporte"
@@ -646,7 +646,7 @@
                 "propertyName": "@type",
                 "mapping": {
                   "PreuveD’Identité": "#/components/schemas/PreuveD’Identité",
-                  "Certificate": "#/components/schemas/Certificate",
+                  "Certificat": "#/components/schemas/Certificat",
                   "Passporte": "#/components/schemas/Passporte"
                 }
               }
@@ -1422,7 +1422,7 @@
                   "$ref": "#/components/schemas/PreuveD’Identité"
                 },
                 {
-                  "$ref": "#/components/schemas/Certificate"
+                  "$ref": "#/components/schemas/Certificat"
                 },
                 {
                   "$ref": "#/components/schemas/Passporte"
@@ -1432,7 +1432,7 @@
                 "propertyName": "@type",
                 "mapping": {
                   "PreuveD’Identité": "#/components/schemas/PreuveD’Identité",
-                  "Certificate": "#/components/schemas/Certificate",
+                  "Certificat": "#/components/schemas/Certificat",
                   "Passporte": "#/components/schemas/Passporte"
                 }
               }
@@ -2141,28 +2141,28 @@
           "@type"
         ]
       },
-      "Certificate.dateD’éMission": {
-        "title": "Certificate.dateD’éMission",
+      "Certificat.dateD’éMission": {
+        "title": "Certificat.dateD’éMission",
         "description": "Moment où le Credential a été délivré.",
         "type": "string",
         "format": "date-time"
       },
-      "Certificate.valableAPartirDu": {
-        "title": "Certificate.valableAPartirDu",
+      "Certificat.valableAPartirDu": {
+        "title": "Certificat.valableAPartirDu",
         "description": "Le moment à partir duquel le titre d’accréditation est valide.",
         "type": "string",
         "format": "date-time"
       },
-      "Certificate.valideJusqu’Au": {
-        "title": "Certificate.valideJusqu’Au",
+      "Certificat.valideJusqu’Au": {
+        "title": "Certificat.valideJusqu’Au",
         "description": "Le moment jusqu’auquel l’identifiant est valide.",
         "type": "string",
         "format": "date-time"
       },
-      "Certificate": {
-        "title": "Certificate",
+      "Certificat": {
+        "title": "Certificat",
         "type": "object",
-        "description": "A document in which a competent authority formally confirms that certain conditions, characteristics, or requirements have been met.",
+        "description": "Document par lequel une autorité compétente atteste officiellement que certaines conditions, caractéristiques ou exigences sont remplies.",
         "properties": {
           "@id": {
             "type": "string",
@@ -2170,9 +2170,9 @@
           },
           "@type": {
             "type": "string",
-            "description": "Object type (klasse Certificate)",
-            "pattern": "^Certificate$",
-            "default": "Certificate"
+            "description": "Object type (klasse Certificat)",
+            "pattern": "^Certificat$",
+            "default": "Certificat"
           },
           "numéRoDeCertificat": {
             "$ref": "#/components/schemas/Identificateur"
@@ -2189,13 +2189,13 @@
             "minItems": 1
           },
           "dateD’éMission": {
-            "$ref": "#/components/schemas/Certificate.dateD’éMission"
+            "$ref": "#/components/schemas/Certificat.dateD’éMission"
           },
           "valableAPartirDu": {
-            "$ref": "#/components/schemas/Certificate.valableAPartirDu"
+            "$ref": "#/components/schemas/Certificat.valableAPartirDu"
           },
           "valideJusqu’Au": {
-            "$ref": "#/components/schemas/Certificate.valideJusqu’Au"
+            "$ref": "#/components/schemas/Certificat.valideJusqu’Au"
           },
           "identificateur": {
             "type": "array",
@@ -4060,45 +4060,45 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `EnterYourTranslationHere` op te halen."
       },
-      "Certificate.numéRoDeCertificat": {
-        "operationId": "CertificateGET",
+      "Certificat.numéRoDeCertificat": {
+        "operationId": "CertificatGET",
         "parameters": {
-          "id": "$response.body#/Certificate.numéRoDeCertificat/@id"
+          "id": "$response.body#/Certificat.numéRoDeCertificat/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificateur` op te halen."
       },
-      "Certificate.type": {
-        "operationId": "CertificateGET",
+      "Certificat.type": {
+        "operationId": "CertificatGET",
         "parameters": {
-          "id": "$response.body#/Certificate.type/@id"
+          "id": "$response.body#/Certificat.type/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `CredentialType` op te halen."
       },
-      "Certificate.identity": {
-        "operationId": "CertificateGET",
+      "Certificat.identity": {
+        "operationId": "CertificatGET",
         "parameters": {
-          "id": "$response.body#/Certificate.identity/@id"
+          "id": "$response.body#/Certificat.identity/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `PreuveD’Identité` op te halen."
       },
-      "Certificate.identificateur": {
-        "operationId": "CertificateGET",
+      "Certificat.identificateur": {
+        "operationId": "CertificatGET",
         "parameters": {
-          "id": "$response.body#/Certificate.identificateur/@id"
+          "id": "$response.body#/Certificat.identificateur/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificateur` op te halen."
       },
-      "Certificate.déCernéPar": {
-        "operationId": "CertificateGET",
+      "Certificat.déCernéPar": {
+        "operationId": "CertificatGET",
         "parameters": {
-          "id": "$response.body#/Certificate.déCernéPar/@id"
+          "id": "$response.body#/Certificat.déCernéPar/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Agent` op te halen."
       },
-      "Certificate.credentialSubject": {
-        "operationId": "CertificateGET",
+      "Certificat.credentialSubject": {
+        "operationId": "CertificatGET",
         "parameters": {
-          "id": "$response.body#/Certificate.credentialSubject/@id"
+          "id": "$response.body#/Certificat.credentialSubject/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `CredentialSubject` op te halen."
       },

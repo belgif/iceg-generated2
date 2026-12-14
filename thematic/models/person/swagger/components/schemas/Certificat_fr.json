@@ -1,0 +1,51 @@
+{
+  "title": "Certificat",
+  "type": "object",
+  "description": "Document par lequel une autorité compétente atteste officiellement que certaines conditions, caractéristiques ou exigences sont remplies.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Certificat)",
+      "pattern": "^Certificat$",
+      "default": "Certificat"
+    },
+    "numéRoDeCertificat": {
+      "$ref": "#/components/schemas/Identificateur"
+    },
+    "type": {
+      "$ref": "#/components/schemas/CredentialType"
+    },
+    "identity": {
+      "type": "array",
+      "description": "undefined Lijst van PreuveD’Identité items.",
+      "items": {
+        "$ref": "#/components/schemas/PreuveD’Identité"
+      },
+      "minItems": 1
+    },
+    "dateD’éMission": {
+      "$ref": "#/components/schemas/Certificat.dateD’éMission"
+    },
+    "valableAPartirDu": {
+      "$ref": "#/components/schemas/Certificat.valableAPartirDu"
+    },
+    "valideJusqu’Au": {
+      "$ref": "#/components/schemas/Certificat.valideJusqu’Au"
+    },
+    "identificateur": {
+      "type": "array",
+      "description": "Identificateur de la Credential. Lijst van Identificateur items.",
+      "items": {
+        "$ref": "#/components/schemas/Identificateur"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}
