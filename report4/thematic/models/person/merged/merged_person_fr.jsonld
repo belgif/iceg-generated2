@@ -3665,7 +3665,7 @@
     {
       "@id": "urn:oslo-toolchain:aa7f717a0aa3841ee1f3c4f3e2331b2341e177b5c42709558e7a91671e78248e",
       "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#reason",
+      "assignedURI": "http://todo.com/reason",
       "diagramLabel": [
         {
           "@value": "reason"
@@ -7885,7 +7885,7 @@
     {
       "@id": "urn:oslo-toolchain:efed0f0927fb0db4bb453e343c63713efc897a74a599b95f9e5f76d38a0ddfac",
       "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
-      "assignedURI": "https://data.vlaanderen.be/ns/generiek/register",
+      "assignedURI": "http://todo.com/register",
       "diagramLabel": [
         {
           "@value": "register"
@@ -7905,7 +7905,7 @@
       "range": {
         "@id": "urn:oslo-toolchain:74d51a82cbe320e2818cbd59348b8531ac86b9ad9bb0bb21a422bc8305d445c9"
       },
-      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "vocDefinition": [
         {
@@ -8027,7 +8027,7 @@
     {
       "@id": "urn:oslo-toolchain:ac3d279127af37f847a36dba9d38e7d48508a1ac206a08e34e080c5e3976926d",
       "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
-      "assignedURI": "https://data.vlaanderen.be/ns/generiek/court",
+      "assignedURI": "http://todo.com/court",
       "diagramLabel": [
         {
           "@value": "court"
@@ -8047,7 +8047,7 @@
       "range": {
         "@id": "urn:oslo-toolchain:dfbe592729bf461a6948188a2e3118a6cb6b725eb0b4f46e0a9e0e9b576627a3"
       },
-      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "vocDefinition": [
         {
@@ -8785,7 +8785,7 @@
       "range": {
         "@id": "urn:oslo-toolchain:5e33a3669bf303ffb7bff00db8c0eb8cb44cb9d5220ba0636021269461f40cc2"
       },
-      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "vocDefinition": [
         {
@@ -9309,7 +9309,7 @@
       "range": {
         "@id": "urn:oslo-toolchain:d0fac78336bcdf6ae69dc7c5da50ed9cc7b1cd8e969a12b8336142000b6c0cb1"
       },
-      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
@@ -9371,7 +9371,7 @@
       "range": {
         "@id": "urn:oslo-toolchain:f2ed15fa5e95bc0da17094cf5e147f69114fe0fae70712c8e20fb2c6da2a4c5f"
       },
-      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
@@ -9907,7 +9907,7 @@
       "range": {
         "@id": "urn:oslo-toolchain:6d90011881938abbe7d38d93146b0f19be6a92046666d0ab93ac91511420aefd"
       },
-      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "vocDefinition": [
         {
@@ -10320,7 +10320,7 @@
     {
       "@id": "urn:oslo-toolchain:1b14e3afdffc8e7395b90df7494498fd159a25f4d8d0072e954def9a2d01e0ba",
       "@type": "Class",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#DeclarationType",
+      "assignedURI": "http://todo.com/DeclarationType",
       "diagramLabel": [
         {
           "@value": "DeclarationType"
@@ -10522,7 +10522,7 @@
     {
       "@id": "urn:oslo-toolchain:06a8d4c521dcd8e3b83caeb23fcd0dd07721b4d8cf3bc6454251cfcbff7513f6",
       "@type": "Class",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#TitleType",
+      "assignedURI": "http://todo.com/TitleType",
       "diagramLabel": [
         {
           "@value": "TitleType"
@@ -10587,7 +10587,7 @@
     {
       "@id": "urn:oslo-toolchain:dedc702a935d5064f019e91628341d009dfab343ff5d415926b8ef2f0ff56cfd",
       "@type": "Class",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#AlternativeNameType",
+      "assignedURI": "http://todo.com/AlternativeNameType",
       "diagramLabel": [
         {
           "@value": "AlternativeNameType"
@@ -10793,7 +10793,7 @@
     {
       "@id": "urn:oslo-toolchain:fcc8d07d39d7e4dca2906fec27e6832eb23a00dad67033065b908efd22e9ba3d",
       "@type": "Class",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#ResidencyStatus",
+      "assignedURI": "http://todo.com/ResidencyStatus",
       "diagramLabel": [
         {
           "@value": "ResidencyStatus"
@@ -10805,7 +10805,7 @@
     {
       "@id": "urn:oslo-toolchain:c8a28d7a03cfc47237687d828db43b4b66b454e1806f5aeeb9bd472efd4150a5",
       "@type": "Class",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#HistoryReason",
+      "assignedURI": "http://todo.com/HistoryReason",
       "diagramLabel": [
         {
           "@value": "HistoryReason"
@@ -10817,7 +10817,7 @@
     {
       "@id": "urn:oslo-toolchain:f069360191fad9d342d4995aa526dc358a7ea00af59974eb26275a2cd0491940",
       "@type": "Class",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Version",
+      "assignedURI": "http://todo.com/Version",
       "diagramLabel": [
         {
           "@value": "Version"
@@ -10865,7 +10865,7 @@
     {
       "@id": "urn:oslo-toolchain:55b596db8efc9a89238356df11449d4675853f2d1e4398192cceab1addfacb39",
       "@type": "Class",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#SourceType",
+      "assignedURI": "http://todo.com/SourceType",
       "diagramLabel": [
         {
           "@value": "SourceType"
@@ -10877,7 +10877,7 @@
     {
       "@id": "urn:oslo-toolchain:101eb7aab5360ba6b26e3ae1fb4350cf3d8f78f703da6ed0b9ed1cbac0a306d3",
       "@type": "Class",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#AdministrativeStatus",
+      "assignedURI": "http://todo.com/AdministrativeStatus",
       "diagramLabel": [
         {
           "@value": "AdministrativeStatus"
@@ -11238,7 +11238,7 @@
     {
       "@id": "urn:oslo-toolchain:72c92347ae6ffde695992b0a602b82f45bb240b5ba75309037bdbf3b52062fca",
       "@type": "Class",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#TemporaryAbscenceReason",
+      "assignedURI": "http://todo.com/TemporaryAbscenceReason",
       "diagramLabel": [
         {
           "@value": "TemporaryAbscenceReason"
@@ -11250,7 +11250,7 @@
     {
       "@id": "urn:oslo-toolchain:4da6509f680b0d8a0ce4f7b141064294e002b35d0245cfcc67b3b7c3dafac4ca",
       "@type": "Class",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#RegisterType",
+      "assignedURI": "http://todo.com/RegisterType",
       "diagramLabel": [
         {
           "@value": "RegisterType"
@@ -11548,7 +11548,7 @@
     {
       "@id": "urn:oslo-toolchain:36ba4ea0ecfadadc3191fa5c049f993d4f4ef37a41edf96b217db787ab545ad5",
       "@type": "Class",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#IdentityProveType",
+      "assignedURI": "http://todo.com/IdentityProveType",
       "diagramLabel": [
         {
           "@value": "IdentityProveType"
@@ -11560,7 +11560,7 @@
     {
       "@id": "urn:oslo-toolchain:fe4e28ca7f44ed2aac6df8ed8b2a2a54614fd8749934360a48fd41dd27c4933f",
       "@type": "Class",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#FuneralRitualType",
+      "assignedURI": "http://todo.com/FuneralRitualType",
       "diagramLabel": [
         {
           "@value": "FuneralRitualType"
@@ -11802,7 +11802,7 @@
     {
       "@id": "urn:oslo-toolchain:c8358cf7e88f31b579c0e2903f784f6ae3015b97df98d68a09150d4349d877ba",
       "@type": "Class",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CertificateType",
+      "assignedURI": "http://todo.com/CertificateType",
       "diagramLabel": [
         {
           "@value": "CertificateType"
@@ -11814,7 +11814,7 @@
     {
       "@id": "urn:oslo-toolchain:5ef01099c762d8fb7c2ed1b4d6af043932e56193dcb074eddad8f44469b7d224",
       "@type": "Class",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#PassportStatus",
+      "assignedURI": "http://todo.com/PassportStatus",
       "diagramLabel": [
         {
           "@value": "PassportStatus"
@@ -11826,7 +11826,7 @@
     {
       "@id": "urn:oslo-toolchain:2f3e523636cf4c4bbae2cda3c6117af574fb1c8ddfe418a1bdada8b92290eca9",
       "@type": "Class",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#PassportType",
+      "assignedURI": "http://todo.com/PassportType",
       "diagramLabel": [
         {
           "@value": "PassportType"
@@ -12015,7 +12015,7 @@
     {
       "@id": "urn:oslo-toolchain:b98636e84f26c85c1c3bbfeb9d8fbae0c6ec4027e5876749dc28bbf018a40cd2",
       "@type": "Class",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#BurialType",
+      "assignedURI": "http://todo.com/BurialType",
       "diagramLabel": [
         {
           "@value": "BurialType"
@@ -12246,7 +12246,7 @@
     {
       "@id": "urn:oslo-toolchain:4c0f84b5382825354e30d3b97bde392807e733b580f2b2493178b9d563a1d36f",
       "@type": "Class",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CredentialType",
+      "assignedURI": "http://todo.com/CredentialType",
       "diagramLabel": [
         {
           "@value": "CredentialType"
@@ -12311,7 +12311,7 @@
     {
       "@id": "urn:oslo-toolchain:b569ba52f747c3ef029e9c517a24924600095c2ff40c5277d2d5381c2dc1d8e3",
       "@type": "Class",
-      "assignedURI": "https://data.vlaanderen.be/ns/generiek/Act",
+      "assignedURI": "http://todo.com/Act",
       "diagramLabel": [
         {
           "@value": "Act"
@@ -12322,7 +12322,7 @@
           "@id": "urn:oslo-toolchain:a496e8b89aec6985708259e41bc32782cb6b98ec8900ca570ebcd8bbf2b7dd72"
         }
       ],
-      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "vocDefinition": [
         {
@@ -12412,7 +12412,7 @@
     {
       "@id": "urn:oslo-toolchain:7e25de6d094c006d945d7672fcb61cb9f5b312da4f2a9bdadb0540e971a60c13",
       "@type": "Class",
-      "assignedURI": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
+      "assignedURI": "http://todo.com/LegalDecisionDocument",
       "diagramLabel": [
         {
           "@value": "LegalDecisionDocument"
@@ -12423,7 +12423,7 @@
           "@id": "urn:oslo-toolchain:a496e8b89aec6985708259e41bc32782cb6b98ec8900ca570ebcd8bbf2b7dd72"
         }
       ],
-      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "vocDefinition": [
         {
@@ -12483,13 +12483,13 @@
     {
       "@id": "urn:oslo-toolchain:74d51a82cbe320e2818cbd59348b8531ac86b9ad9bb0bb21a422bc8305d445c9",
       "@type": "Class",
-      "assignedURI": "https://data.vlaanderen.be/ns/generiek/Register",
+      "assignedURI": "http://todo.com/Register",
       "diagramLabel": [
         {
           "@value": "Register"
         }
       ],
-      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "vocDefinition": [
         {
@@ -12673,7 +12673,7 @@
     {
       "@id": "urn:oslo-toolchain:dfbe592729bf461a6948188a2e3118a6cb6b725eb0b4f46e0a9e0e9b576627a3",
       "@type": "Class",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Court",
+      "assignedURI": "http://todo.com/Court",
       "diagramLabel": [
         {
           "@value": "Court"
@@ -13979,8 +13979,8 @@
     }
   ],
   "diagram": "ICEG-Person-IM-withEnumerations",
-  "documentcommit": "e696b4d48b5a2a34ebdcfcd844bc4f932a6b0341",
-  "dummy": "013",
+  "documentcommit": "a99ce26c36f713c4435d3540ddf9ac83e08956fd",
+  "dummy": "014",
   "eap": "person-ap.eap",
   "enumerations": [
     {
@@ -13992,7 +13992,7 @@
     {
       "@id": "urn:oslo-toolchain:1b14e3afdffc8e7395b90df7494498fd159a25f4d8d0072e954def9a2d01e0ba",
       "@type": "Enumeration",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#DeclarationType",
+      "assignedURI": "http://todo.com/DeclarationType",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
@@ -14004,85 +14004,85 @@
     {
       "@id": "urn:oslo-toolchain:06a8d4c521dcd8e3b83caeb23fcd0dd07721b4d8cf3bc6454251cfcbff7513f6",
       "@type": "Enumeration",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#TitleType",
+      "assignedURI": "http://todo.com/TitleType",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
       "@id": "urn:oslo-toolchain:dedc702a935d5064f019e91628341d009dfab343ff5d415926b8ef2f0ff56cfd",
       "@type": "Enumeration",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#AlternativeNameType",
+      "assignedURI": "http://todo.com/AlternativeNameType",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
       "@id": "urn:oslo-toolchain:fcc8d07d39d7e4dca2906fec27e6832eb23a00dad67033065b908efd22e9ba3d",
       "@type": "Enumeration",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#ResidencyStatus",
+      "assignedURI": "http://todo.com/ResidencyStatus",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
       "@id": "urn:oslo-toolchain:c8a28d7a03cfc47237687d828db43b4b66b454e1806f5aeeb9bd472efd4150a5",
       "@type": "Enumeration",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#HistoryReason",
+      "assignedURI": "http://todo.com/HistoryReason",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
       "@id": "urn:oslo-toolchain:55b596db8efc9a89238356df11449d4675853f2d1e4398192cceab1addfacb39",
       "@type": "Enumeration",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#SourceType",
+      "assignedURI": "http://todo.com/SourceType",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
       "@id": "urn:oslo-toolchain:101eb7aab5360ba6b26e3ae1fb4350cf3d8f78f703da6ed0b9ed1cbac0a306d3",
       "@type": "Enumeration",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#AdministrativeStatus",
+      "assignedURI": "http://todo.com/AdministrativeStatus",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
       "@id": "urn:oslo-toolchain:72c92347ae6ffde695992b0a602b82f45bb240b5ba75309037bdbf3b52062fca",
       "@type": "Enumeration",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#TemporaryAbscenceReason",
+      "assignedURI": "http://todo.com/TemporaryAbscenceReason",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
       "@id": "urn:oslo-toolchain:4da6509f680b0d8a0ce4f7b141064294e002b35d0245cfcc67b3b7c3dafac4ca",
       "@type": "Enumeration",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#RegisterType",
+      "assignedURI": "http://todo.com/RegisterType",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
       "@id": "urn:oslo-toolchain:36ba4ea0ecfadadc3191fa5c049f993d4f4ef37a41edf96b217db787ab545ad5",
       "@type": "Enumeration",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#IdentityProveType",
+      "assignedURI": "http://todo.com/IdentityProveType",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
       "@id": "urn:oslo-toolchain:fe4e28ca7f44ed2aac6df8ed8b2a2a54614fd8749934360a48fd41dd27c4933f",
       "@type": "Enumeration",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#FuneralRitualType",
+      "assignedURI": "http://todo.com/FuneralRitualType",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
       "@id": "urn:oslo-toolchain:c8358cf7e88f31b579c0e2903f784f6ae3015b97df98d68a09150d4349d877ba",
       "@type": "Enumeration",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CertificateType",
+      "assignedURI": "http://todo.com/CertificateType",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
       "@id": "urn:oslo-toolchain:5ef01099c762d8fb7c2ed1b4d6af043932e56193dcb074eddad8f44469b7d224",
       "@type": "Enumeration",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#PassportStatus",
+      "assignedURI": "http://todo.com/PassportStatus",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
       "@id": "urn:oslo-toolchain:2f3e523636cf4c4bbae2cda3c6117af574fb1c8ddfe418a1bdada8b92290eca9",
       "@type": "Enumeration",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#PassportType",
+      "assignedURI": "http://todo.com/PassportType",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
       "@id": "urn:oslo-toolchain:b98636e84f26c85c1c3bbfeb9d8fbae0c6ec4027e5876749dc28bbf018a40cd2",
       "@type": "Enumeration",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#BurialType",
+      "assignedURI": "http://todo.com/BurialType",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
@@ -14094,7 +14094,7 @@
     {
       "@id": "urn:oslo-toolchain:4c0f84b5382825354e30d3b97bde392807e733b580f2b2493178b9d563a1d36f",
       "@type": "Enumeration",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CredentialType",
+      "assignedURI": "http://todo.com/CredentialType",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
@@ -14106,7 +14106,7 @@
     {
       "@id": "urn:oslo-toolchain:dfbe592729bf461a6948188a2e3118a6cb6b725eb0b4f46e0a9e0e9b576627a3",
       "@type": "Enumeration",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Court",
+      "assignedURI": "http://todo.com/Court",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
@@ -14118,7 +14118,7 @@
   ],
   "feedbackurl": "https://github.com/belgif/thematic/issues",
   "filename": "config/person-ap.json",
-  "generatedAtTime": "2026-12-14T01:19:54.403Z",
+  "generatedAtTime": "2026-12-14T01:41:47.807Z",
   "hostname": "https://belgif.github.io/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "name": "person",
@@ -14126,8 +14126,8 @@
     {
       "@id": "urn:oslo-toolchain:e78b788da5cd5d1be4b431d37b2562371a32fc9f4b771b54e1eedf37e5f6517c",
       "@type": "Package",
-      "assignedURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon",
-      "baseURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#",
+      "assignedURI": "http://todo.com/",
+      "baseURI": "http://todo.com/",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     }
   ],
@@ -14198,7 +14198,7 @@
           "@value": "Version"
         }
       ],
-      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
@@ -14235,21 +14235,45 @@
         {
           "@language": "nl",
           "@value": "Entiteit gedurende een bepaalde periode in de databank."
+        },
+        {
+          "@language": "fr",
+          "@value": "Entité qui existe dans la base de données pendant une période déterminée."
+        },
+        {
+          "@language": "en",
+          "@value": "Entity that exists in the database during a specific period."
+        },
+        {
+          "@language": "fr",
+          "@value": "Entité qui existe dans la base de données pendant une période déterminée."
         }
       ],
       "apLabel": [
         {
           "@language": "nl",
           "@value": "Versie"
+        },
+        {
+          "@language": "fr",
+          "@value": "Version"
+        },
+        {
+          "@language": "en",
+          "@value": "Version"
+        },
+        {
+          "@language": "fr",
+          "@value": "Version"
         }
       ],
-      "assignedURI": "https://data.vlaanderen.be/ns/generiek#VersieVolgensTransactietijd",
+      "assignedURI": "http://todo.com/Version",
       "diagramLabel": [
         {
           "@value": "Version"
         }
       ],
-      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
@@ -14299,7 +14323,7 @@
   ],
   "template": "person.j2",
   "title": "Person",
-  "toolchaincommit": "e5693ec7ec9ee8a73fc2b278b003bcdd877ca60e",
+  "toolchaincommit": "7ef706d2effe90566065173858439f53718606d9",
   "translation": [
     {
       "language": "en",

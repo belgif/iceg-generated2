@@ -1,0 +1,7 @@
+{
+  "operationId": "AlternativeNameGET",
+  "parameters": {
+    "id": "$response.body#/AlternativeName.reason/@id"
+  },
+  "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+}

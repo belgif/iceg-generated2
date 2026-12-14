@@ -15,6 +15,15 @@
     },
     "nationality": {
       "$ref": "#/components/schemas/Nationality"
+    },
+    "reason": {
+      "$ref": "#/components/schemas/HistoryReason"
+    },
+    "endDate": {
+      "$ref": "#/components/schemas/Instant"
+    },
+    "startDate": {
+      "$ref": "#/components/schemas/Instant"
     }
   },
   "required": [

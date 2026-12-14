@@ -33,6 +33,15 @@
     },
     "lieu": {
       "$ref": "#/components/schemas/Lieu"
+    },
+    "raison": {
+      "$ref": "#/components/schemas/HistoryReason"
+    },
+    "dateDeFin": {
+      "$ref": "#/components/schemas/Instant"
+    },
+    "dateDeDéBut": {
+      "$ref": "#/components/schemas/Instant"
     }
   },
   "required": [

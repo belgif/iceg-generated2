@@ -1,0 +1,7 @@
+{
+  "operationId": "ResidencyGET",
+  "parameters": {
+    "id": "$response.body#/Residency.reason/@id"
+  },
+  "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+}

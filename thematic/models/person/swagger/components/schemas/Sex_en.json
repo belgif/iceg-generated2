@@ -14,6 +14,15 @@
     },
     "type": {
       "$ref": "#/components/schemas/HumanSex"
+    },
+    "reason": {
+      "$ref": "#/components/schemas/HistoryReason"
+    },
+    "endDate": {
+      "$ref": "#/components/schemas/Instant"
+    },
+    "startDate": {
+      "$ref": "#/components/schemas/Instant"
     }
   },
   "required": [

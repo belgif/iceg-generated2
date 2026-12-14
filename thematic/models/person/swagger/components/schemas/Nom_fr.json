@@ -28,6 +28,15 @@
         "$ref": "#/components/schemas/Nom.nomDeFamille"
       },
       "minItems": 1
+    },
+    "raison": {
+      "$ref": "#/components/schemas/HistoryReason"
+    },
+    "dateDeFin": {
+      "$ref": "#/components/schemas/Instant"
+    },
+    "dateDeDéBut": {
+      "$ref": "#/components/schemas/Instant"
     }
   },
   "required": [

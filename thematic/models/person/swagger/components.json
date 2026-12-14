@@ -323,6 +323,15 @@
           },
           "nationaliteit": {
             "$ref": "#/components/schemas/Nationality"
+          },
+          "reden": {
+            "$ref": "#/components/schemas/HistoryReason"
+          },
+          "einddatum": {
+            "$ref": "#/components/schemas/Moment"
+          },
+          "begindatum": {
+            "$ref": "#/components/schemas/Moment"
           }
         },
         "required": [
@@ -877,6 +886,15 @@
               "$ref": "#/components/schemas/Naam.familienaam"
             },
             "minItems": 1
+          },
+          "reden": {
+            "$ref": "#/components/schemas/HistoryReason"
+          },
+          "einddatum": {
+            "$ref": "#/components/schemas/Moment"
+          },
+          "begindatum": {
+            "$ref": "#/components/schemas/Moment"
           }
         },
         "required": [
@@ -1162,6 +1180,15 @@
           },
           "plaats": {
             "$ref": "#/components/schemas/Plaats"
+          },
+          "reden": {
+            "$ref": "#/components/schemas/HistoryReason"
+          },
+          "einddatum": {
+            "$ref": "#/components/schemas/Moment"
+          },
+          "begindatum": {
+            "$ref": "#/components/schemas/Moment"
           }
         },
         "required": [
@@ -1235,6 +1262,15 @@
               }
             },
             "minItems": 1
+          },
+          "reden": {
+            "$ref": "#/components/schemas/HistoryReason"
+          },
+          "einddatum": {
+            "$ref": "#/components/schemas/Moment"
+          },
+          "begindatum": {
+            "$ref": "#/components/schemas/Moment"
           }
         },
         "required": [
@@ -1284,6 +1320,15 @@
           },
           "type": {
             "$ref": "#/components/schemas/TitleType"
+          },
+          "reden": {
+            "$ref": "#/components/schemas/HistoryReason"
+          },
+          "einddatum": {
+            "$ref": "#/components/schemas/Moment"
+          },
+          "begindatum": {
+            "$ref": "#/components/schemas/Moment"
           }
         },
         "required": [
@@ -1308,6 +1353,15 @@
           },
           "nationaliteit": {
             "$ref": "#/components/schemas/Nationality"
+          },
+          "reden": {
+            "$ref": "#/components/schemas/HistoryReason"
+          },
+          "einddatum": {
+            "$ref": "#/components/schemas/Moment"
+          },
+          "begindatum": {
+            "$ref": "#/components/schemas/Moment"
           }
         },
         "required": [
@@ -1341,6 +1395,15 @@
           },
           "plaats": {
             "$ref": "#/components/schemas/Plaats"
+          },
+          "reden": {
+            "$ref": "#/components/schemas/HistoryReason"
+          },
+          "einddatum": {
+            "$ref": "#/components/schemas/Moment"
+          },
+          "begindatum": {
+            "$ref": "#/components/schemas/Moment"
           }
         },
         "required": [
@@ -1588,6 +1651,15 @@
               "$ref": "#/components/schemas/Ouders"
             },
             "minItems": 1
+          },
+          "reden": {
+            "$ref": "#/components/schemas/HistoryReason"
+          },
+          "einddatum": {
+            "$ref": "#/components/schemas/Moment"
+          },
+          "begindatum": {
+            "$ref": "#/components/schemas/Moment"
           }
         },
         "required": [
@@ -1669,6 +1741,15 @@
           },
           "verklaring": {
             "$ref": "#/components/schemas/Verklaring"
+          },
+          "reden": {
+            "$ref": "#/components/schemas/HistoryReason"
+          },
+          "einddatum": {
+            "$ref": "#/components/schemas/Moment"
+          },
+          "begindatum": {
+            "$ref": "#/components/schemas/Moment"
           }
         },
         "required": [
@@ -1729,6 +1810,15 @@
                 "GeregistreerdPersoon": "#/components/schemas/GeregistreerdPersoon"
               }
             }
+          },
+          "reden": {
+            "$ref": "#/components/schemas/HistoryReason"
+          },
+          "einddatum": {
+            "$ref": "#/components/schemas/Moment"
+          },
+          "begindatum": {
+            "$ref": "#/components/schemas/Moment"
           }
         },
         "required": [
@@ -1753,6 +1843,15 @@
           },
           "type": {
             "$ref": "#/components/schemas/Geslacht"
+          },
+          "reden": {
+            "$ref": "#/components/schemas/HistoryReason"
+          },
+          "einddatum": {
+            "$ref": "#/components/schemas/Moment"
+          },
+          "begindatum": {
+            "$ref": "#/components/schemas/Moment"
           }
         },
         "required": [
@@ -1935,6 +2034,15 @@
               }
             },
             "minItems": 1
+          },
+          "reden": {
+            "$ref": "#/components/schemas/HistoryReason"
+          },
+          "einddatum": {
+            "$ref": "#/components/schemas/Moment"
+          },
+          "begindatum": {
+            "$ref": "#/components/schemas/Moment"
           }
         },
         "required": [
@@ -1977,6 +2085,15 @@
           },
           "plaats": {
             "$ref": "#/components/schemas/Plaats"
+          },
+          "reden": {
+            "$ref": "#/components/schemas/HistoryReason"
+          },
+          "einddatum": {
+            "$ref": "#/components/schemas/Moment"
+          },
+          "begindatum": {
+            "$ref": "#/components/schemas/Moment"
           }
         },
         "required": [
@@ -2061,6 +2178,15 @@
               "$ref": "#/components/schemas/Identificator"
             },
             "minItems": 1
+          },
+          "reden": {
+            "$ref": "#/components/schemas/HistoryReason"
+          },
+          "einddatum": {
+            "$ref": "#/components/schemas/Moment"
+          },
+          "begindatum": {
+            "$ref": "#/components/schemas/Moment"
           }
         },
         "required": [
@@ -2149,6 +2275,15 @@
           },
           "afstammingstype": {
             "$ref": "#/components/schemas/EnterYourTranslationHere"
+          },
+          "reden": {
+            "$ref": "#/components/schemas/HistoryReason"
+          },
+          "einddatum": {
+            "$ref": "#/components/schemas/Moment"
+          },
+          "begindatum": {
+            "$ref": "#/components/schemas/Moment"
           }
         },
         "required": [
@@ -2218,6 +2353,15 @@
               "$ref": "#/components/schemas/Identificator"
             },
             "minItems": 1
+          },
+          "reden": {
+            "$ref": "#/components/schemas/HistoryReason"
+          },
+          "einddatum": {
+            "$ref": "#/components/schemas/Moment"
+          },
+          "begindatum": {
+            "$ref": "#/components/schemas/Moment"
           }
         },
         "required": [
@@ -2282,6 +2426,15 @@
               "$ref": "#/components/schemas/Identificator"
             },
             "minItems": 1
+          },
+          "reden": {
+            "$ref": "#/components/schemas/HistoryReason"
+          },
+          "einddatum": {
+            "$ref": "#/components/schemas/Moment"
+          },
+          "begindatum": {
+            "$ref": "#/components/schemas/Moment"
           }
         },
         "required": [
@@ -2305,6 +2458,15 @@
           },
           "verklaring": {
             "$ref": "#/components/schemas/Verklaring"
+          },
+          "reden": {
+            "$ref": "#/components/schemas/HistoryReason"
+          },
+          "einddatum": {
+            "$ref": "#/components/schemas/Moment"
+          },
+          "begindatum": {
+            "$ref": "#/components/schemas/Moment"
           }
         },
         "required": [
@@ -2362,6 +2524,15 @@
                 "GeregistreerdPersoon": "#/components/schemas/GeregistreerdPersoon"
               }
             }
+          },
+          "reden": {
+            "$ref": "#/components/schemas/HistoryReason"
+          },
+          "einddatum": {
+            "$ref": "#/components/schemas/Moment"
+          },
+          "begindatum": {
+            "$ref": "#/components/schemas/Moment"
           }
         },
         "required": [
@@ -2387,6 +2558,15 @@
           },
           "plaats": {
             "$ref": "#/components/schemas/Plaats"
+          },
+          "reden": {
+            "$ref": "#/components/schemas/HistoryReason"
+          },
+          "einddatum": {
+            "$ref": "#/components/schemas/Moment"
+          },
+          "begindatum": {
+            "$ref": "#/components/schemas/Moment"
           }
         },
         "required": [
@@ -2444,6 +2624,15 @@
                 "GeregistreerdPersoon": "#/components/schemas/GeregistreerdPersoon"
               }
             }
+          },
+          "reden": {
+            "$ref": "#/components/schemas/HistoryReason"
+          },
+          "einddatum": {
+            "$ref": "#/components/schemas/Moment"
+          },
+          "begindatum": {
+            "$ref": "#/components/schemas/Moment"
           }
         },
         "required": [
@@ -2503,6 +2692,15 @@
                 "GeregistreerdPersoon": "#/components/schemas/GeregistreerdPersoon"
               }
             }
+          },
+          "reden": {
+            "$ref": "#/components/schemas/HistoryReason"
+          },
+          "einddatum": {
+            "$ref": "#/components/schemas/Moment"
+          },
+          "begindatum": {
+            "$ref": "#/components/schemas/Moment"
           }
         },
         "required": [
@@ -2528,6 +2726,15 @@
           },
           "type": {
             "$ref": "#/components/schemas/EnterYourTranslationHere"
+          },
+          "reden": {
+            "$ref": "#/components/schemas/HistoryReason"
+          },
+          "einddatum": {
+            "$ref": "#/components/schemas/Moment"
+          },
+          "begindatum": {
+            "$ref": "#/components/schemas/Moment"
           }
         },
         "required": [
@@ -3278,6 +3485,27 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Nationality` op te halen."
       },
+      "AlternatieveNaam.reden": {
+        "operationId": "AlternatieveNaamGET",
+        "parameters": {
+          "id": "$response.body#/AlternatieveNaam.reden/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+      },
+      "AlternatieveNaam.einddatum": {
+        "operationId": "AlternatieveNaamGET",
+        "parameters": {
+          "id": "$response.body#/AlternatieveNaam.einddatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
+      "AlternatieveNaam.begindatum": {
+        "operationId": "AlternatieveNaamGET",
+        "parameters": {
+          "id": "$response.body#/AlternatieveNaam.begindatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
       "Vestiging.identificator": {
         "operationId": "VestigingGET",
         "parameters": {
@@ -3488,6 +3716,27 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
       },
+      "Naam.reden": {
+        "operationId": "NaamGET",
+        "parameters": {
+          "id": "$response.body#/Naam.reden/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+      },
+      "Naam.einddatum": {
+        "operationId": "NaamGET",
+        "parameters": {
+          "id": "$response.body#/Naam.einddatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
+      "Naam.begindatum": {
+        "operationId": "NaamGET",
+        "parameters": {
+          "id": "$response.body#/Naam.begindatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
       "Akte.register": {
         "operationId": "AkteGET",
         "parameters": {
@@ -3586,6 +3835,27 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Plaats` op te halen."
       },
+      "Persoonsgebeurtenis.reden": {
+        "operationId": "PersoonsgebeurtenisGET",
+        "parameters": {
+          "id": "$response.body#/Persoonsgebeurtenis.reden/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+      },
+      "Persoonsgebeurtenis.einddatum": {
+        "operationId": "PersoonsgebeurtenisGET",
+        "parameters": {
+          "id": "$response.body#/Persoonsgebeurtenis.einddatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
+      "Persoonsgebeurtenis.begindatum": {
+        "operationId": "PersoonsgebeurtenisGET",
+        "parameters": {
+          "id": "$response.body#/Persoonsgebeurtenis.begindatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
       "Inwonerschap.status": {
         "operationId": "InwonerschapGET",
         "parameters": {
@@ -3614,6 +3884,27 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Verblijfplaats` op te halen."
       },
+      "Inwonerschap.reden": {
+        "operationId": "InwonerschapGET",
+        "parameters": {
+          "id": "$response.body#/Inwonerschap.reden/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+      },
+      "Inwonerschap.einddatum": {
+        "operationId": "InwonerschapGET",
+        "parameters": {
+          "id": "$response.body#/Inwonerschap.einddatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
+      "Inwonerschap.begindatum": {
+        "operationId": "InwonerschapGET",
+        "parameters": {
+          "id": "$response.body#/Inwonerschap.begindatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
       "Domicilie.verblijfsadres": {
         "operationId": "DomicilieGET",
         "parameters": {
@@ -3628,12 +3919,54 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `TitleType` op te halen."
       },
+      "Titel.reden": {
+        "operationId": "TitelGET",
+        "parameters": {
+          "id": "$response.body#/Titel.reden/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+      },
+      "Titel.einddatum": {
+        "operationId": "TitelGET",
+        "parameters": {
+          "id": "$response.body#/Titel.einddatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
+      "Titel.begindatum": {
+        "operationId": "TitelGET",
+        "parameters": {
+          "id": "$response.body#/Titel.begindatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
       "Nationaliteit.nationaliteit": {
         "operationId": "NationaliteitGET",
         "parameters": {
           "id": "$response.body#/Nationaliteit.nationaliteit/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Nationality` op te halen."
+      },
+      "Nationaliteit.reden": {
+        "operationId": "NationaliteitGET",
+        "parameters": {
+          "id": "$response.body#/Nationaliteit.reden/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+      },
+      "Nationaliteit.einddatum": {
+        "operationId": "NationaliteitGET",
+        "parameters": {
+          "id": "$response.body#/Nationaliteit.einddatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
+      "Nationaliteit.begindatum": {
+        "operationId": "NationaliteitGET",
+        "parameters": {
+          "id": "$response.body#/Nationaliteit.begindatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
       },
       "Geboorte.akte": {
         "operationId": "GeboorteGET",
@@ -3662,6 +3995,27 @@
           "id": "$response.body#/Geboorte.plaats/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Plaats` op te halen."
+      },
+      "Geboorte.reden": {
+        "operationId": "GeboorteGET",
+        "parameters": {
+          "id": "$response.body#/Geboorte.reden/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+      },
+      "Geboorte.einddatum": {
+        "operationId": "GeboorteGET",
+        "parameters": {
+          "id": "$response.body#/Geboorte.einddatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
+      "Geboorte.begindatum": {
+        "operationId": "GeboorteGET",
+        "parameters": {
+          "id": "$response.body#/Geboorte.begindatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
       },
       "Versie.reden": {
         "operationId": "VersieGET",
@@ -3817,6 +4171,27 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Ouders` op te halen."
       },
+      "GeregistreerdPersoon.reden": {
+        "operationId": "GeregistreerdPersoonGET",
+        "parameters": {
+          "id": "$response.body#/GeregistreerdPersoon.reden/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+      },
+      "GeregistreerdPersoon.einddatum": {
+        "operationId": "GeregistreerdPersoonGET",
+        "parameters": {
+          "id": "$response.body#/GeregistreerdPersoon.einddatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
+      "GeregistreerdPersoon.begindatum": {
+        "operationId": "GeregistreerdPersoonGET",
+        "parameters": {
+          "id": "$response.body#/GeregistreerdPersoon.begindatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
       "TijdelijkeAfwezigheidAdres.reden": {
         "operationId": "TijdelijkeAfwezigheidAdresGET",
         "parameters": {
@@ -3873,6 +4248,27 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Verklaring` op te halen."
       },
+      "Uitvaartwijze.reden": {
+        "operationId": "UitvaartwijzeGET",
+        "parameters": {
+          "id": "$response.body#/Uitvaartwijze.reden/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+      },
+      "Uitvaartwijze.einddatum": {
+        "operationId": "UitvaartwijzeGET",
+        "parameters": {
+          "id": "$response.body#/Uitvaartwijze.einddatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
+      "Uitvaartwijze.begindatum": {
+        "operationId": "UitvaartwijzeGET",
+        "parameters": {
+          "id": "$response.body#/Uitvaartwijze.begindatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
       "Afstamming.afstammingstype": {
         "operationId": "AfstammingGET",
         "parameters": {
@@ -3901,12 +4297,54 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Persoon` op te halen."
       },
+      "Afstamming.reden": {
+        "operationId": "AfstammingGET",
+        "parameters": {
+          "id": "$response.body#/Afstamming.reden/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+      },
+      "Afstamming.einddatum": {
+        "operationId": "AfstammingGET",
+        "parameters": {
+          "id": "$response.body#/Afstamming.einddatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
+      "Afstamming.begindatum": {
+        "operationId": "AfstammingGET",
+        "parameters": {
+          "id": "$response.body#/Afstamming.begindatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
       "Sex.type": {
         "operationId": "SexGET",
         "parameters": {
           "id": "$response.body#/Sex.type/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Geslacht` op te halen."
+      },
+      "Sex.reden": {
+        "operationId": "SexGET",
+        "parameters": {
+          "id": "$response.body#/Sex.reden/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+      },
+      "Sex.einddatum": {
+        "operationId": "SexGET",
+        "parameters": {
+          "id": "$response.body#/Sex.einddatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
+      "Sex.begindatum": {
+        "operationId": "SexGET",
+        "parameters": {
+          "id": "$response.body#/Sex.begindatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
       },
       "GezinVestiging.gezinsadres": {
         "operationId": "GezinVestigingGET",
@@ -3971,6 +4409,27 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Vestiging` op te halen."
       },
+      "Gezin.reden": {
+        "operationId": "GezinGET",
+        "parameters": {
+          "id": "$response.body#/Gezin.reden/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+      },
+      "Gezin.einddatum": {
+        "operationId": "GezinGET",
+        "parameters": {
+          "id": "$response.body#/Gezin.einddatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
+      "Gezin.begindatum": {
+        "operationId": "GezinGET",
+        "parameters": {
+          "id": "$response.body#/Gezin.begindatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
       "Overlijden.uitspraak": {
         "operationId": "OverlijdenGET",
         "parameters": {
@@ -4020,6 +4479,27 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Plaats` op te halen."
       },
+      "Overlijden.reden": {
+        "operationId": "OverlijdenGET",
+        "parameters": {
+          "id": "$response.body#/Overlijden.reden/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+      },
+      "Overlijden.einddatum": {
+        "operationId": "OverlijdenGET",
+        "parameters": {
+          "id": "$response.body#/Overlijden.einddatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
+      "Overlijden.begindatum": {
+        "operationId": "OverlijdenGET",
+        "parameters": {
+          "id": "$response.body#/Overlijden.begindatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
       "Registratietoestand.register": {
         "operationId": "RegistratietoestandGET",
         "parameters": {
@@ -4061,6 +4541,27 @@
           "id": "$response.body#/Identiteitsbewijs.credentialSubject/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `CredentialSubject` op te halen."
+      },
+      "Identiteitsbewijs.reden": {
+        "operationId": "IdentiteitsbewijsGET",
+        "parameters": {
+          "id": "$response.body#/Identiteitsbewijs.reden/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+      },
+      "Identiteitsbewijs.einddatum": {
+        "operationId": "IdentiteitsbewijsGET",
+        "parameters": {
+          "id": "$response.body#/Identiteitsbewijs.einddatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
+      "Identiteitsbewijs.begindatum": {
+        "operationId": "IdentiteitsbewijsGET",
+        "parameters": {
+          "id": "$response.body#/Identiteitsbewijs.begindatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
       },
       "CredentialSubject.heeftClaim": {
         "operationId": "CredentialSubjectGET",
@@ -4104,6 +4605,27 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `EnterYourTranslationHere` op te halen."
       },
+      "Ouders.reden": {
+        "operationId": "OudersGET",
+        "parameters": {
+          "id": "$response.body#/Ouders.reden/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+      },
+      "Ouders.einddatum": {
+        "operationId": "OudersGET",
+        "parameters": {
+          "id": "$response.body#/Ouders.einddatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
+      "Ouders.begindatum": {
+        "operationId": "OudersGET",
+        "parameters": {
+          "id": "$response.body#/Ouders.begindatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
       "Certificaat.certificaatnummer": {
         "operationId": "CertificaatGET",
         "parameters": {
@@ -4145,6 +4667,27 @@
           "id": "$response.body#/Certificaat.credentialSubject/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `CredentialSubject` op te halen."
+      },
+      "Certificaat.reden": {
+        "operationId": "CertificaatGET",
+        "parameters": {
+          "id": "$response.body#/Certificaat.reden/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+      },
+      "Certificaat.einddatum": {
+        "operationId": "CertificaatGET",
+        "parameters": {
+          "id": "$response.body#/Certificaat.einddatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
+      "Certificaat.begindatum": {
+        "operationId": "CertificaatGET",
+        "parameters": {
+          "id": "$response.body#/Certificaat.begindatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
       },
       "Paspoort.paspoortnummer": {
         "operationId": "PaspoortGET",
@@ -4188,12 +4731,54 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `CredentialSubject` op te halen."
       },
+      "Paspoort.reden": {
+        "operationId": "PaspoortGET",
+        "parameters": {
+          "id": "$response.body#/Paspoort.reden/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+      },
+      "Paspoort.einddatum": {
+        "operationId": "PaspoortGET",
+        "parameters": {
+          "id": "$response.body#/Paspoort.einddatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
+      "Paspoort.begindatum": {
+        "operationId": "PaspoortGET",
+        "parameters": {
+          "id": "$response.body#/Paspoort.begindatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
       "Wilsuiting.verklaring": {
         "operationId": "WilsuitingGET",
         "parameters": {
           "id": "$response.body#/Wilsuiting.verklaring/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Verklaring` op te halen."
+      },
+      "Wilsuiting.reden": {
+        "operationId": "WilsuitingGET",
+        "parameters": {
+          "id": "$response.body#/Wilsuiting.reden/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+      },
+      "Wilsuiting.einddatum": {
+        "operationId": "WilsuitingGET",
+        "parameters": {
+          "id": "$response.body#/Wilsuiting.einddatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
+      "Wilsuiting.begindatum": {
+        "operationId": "WilsuitingGET",
+        "parameters": {
+          "id": "$response.body#/Wilsuiting.begindatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
       },
       "Gezinsrelatie.gezinsrelatietype": {
         "operationId": "GezinsrelatieGET",
@@ -4216,12 +4801,54 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Persoon` op te halen."
       },
+      "Gezinsrelatie.reden": {
+        "operationId": "GezinsrelatieGET",
+        "parameters": {
+          "id": "$response.body#/Gezinsrelatie.reden/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+      },
+      "Gezinsrelatie.einddatum": {
+        "operationId": "GezinsrelatieGET",
+        "parameters": {
+          "id": "$response.body#/Gezinsrelatie.einddatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
+      "Gezinsrelatie.begindatum": {
+        "operationId": "GezinsrelatieGET",
+        "parameters": {
+          "id": "$response.body#/Gezinsrelatie.begindatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
       "Jurisdictie.plaats": {
         "operationId": "JurisdictieGET",
         "parameters": {
           "id": "$response.body#/Jurisdictie.plaats/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Plaats` op te halen."
+      },
+      "Jurisdictie.reden": {
+        "operationId": "JurisdictieGET",
+        "parameters": {
+          "id": "$response.body#/Jurisdictie.reden/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+      },
+      "Jurisdictie.einddatum": {
+        "operationId": "JurisdictieGET",
+        "parameters": {
+          "id": "$response.body#/Jurisdictie.einddatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
+      "Jurisdictie.begindatum": {
+        "operationId": "JurisdictieGET",
+        "parameters": {
+          "id": "$response.body#/Jurisdictie.begindatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
       },
       "Samenwonen.plaats": {
         "operationId": "SamenwonenGET",
@@ -4244,6 +4871,27 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Persoon` op te halen."
       },
+      "Samenwonen.reden": {
+        "operationId": "SamenwonenGET",
+        "parameters": {
+          "id": "$response.body#/Samenwonen.reden/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+      },
+      "Samenwonen.einddatum": {
+        "operationId": "SamenwonenGET",
+        "parameters": {
+          "id": "$response.body#/Samenwonen.einddatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
+      "Samenwonen.begindatum": {
+        "operationId": "SamenwonenGET",
+        "parameters": {
+          "id": "$response.body#/Samenwonen.begindatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
       "Huwelijk.plaats": {
         "operationId": "HuwelijkGET",
         "parameters": {
@@ -4265,12 +4913,54 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Persoon` op te halen."
       },
+      "Huwelijk.reden": {
+        "operationId": "HuwelijkGET",
+        "parameters": {
+          "id": "$response.body#/Huwelijk.reden/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+      },
+      "Huwelijk.einddatum": {
+        "operationId": "HuwelijkGET",
+        "parameters": {
+          "id": "$response.body#/Huwelijk.einddatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
+      "Huwelijk.begindatum": {
+        "operationId": "HuwelijkGET",
+        "parameters": {
+          "id": "$response.body#/Huwelijk.begindatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
       "BurgerlijkeStaat.type": {
         "operationId": "BurgerlijkeStaatGET",
         "parameters": {
           "id": "$response.body#/BurgerlijkeStaat.type/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `EnterYourTranslationHere` op te halen."
+      },
+      "BurgerlijkeStaat.reden": {
+        "operationId": "BurgerlijkeStaatGET",
+        "parameters": {
+          "id": "$response.body#/BurgerlijkeStaat.reden/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `HistoryReason` op te halen."
+      },
+      "BurgerlijkeStaat.einddatum": {
+        "operationId": "BurgerlijkeStaatGET",
+        "parameters": {
+          "id": "$response.body#/BurgerlijkeStaat.einddatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
+      },
+      "BurgerlijkeStaat.begindatum": {
+        "operationId": "BurgerlijkeStaatGET",
+        "parameters": {
+          "id": "$response.body#/BurgerlijkeStaat.begindatum/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Moment` op te halen."
       },
       "Uitvaartcontract.onderneming": {
         "operationId": "UitvaartcontractGET",

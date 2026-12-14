@@ -29,6 +29,15 @@
     },
     "nationaliteit": {
       "$ref": "#/components/schemas/Nationality"
+    },
+    "reden": {
+      "$ref": "#/components/schemas/HistoryReason"
+    },
+    "einddatum": {
+      "$ref": "#/components/schemas/Moment"
+    },
+    "begindatum": {
+      "$ref": "#/components/schemas/Moment"
     }
   },
   "required": [

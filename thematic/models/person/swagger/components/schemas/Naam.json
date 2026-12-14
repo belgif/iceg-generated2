@@ -28,6 +28,15 @@
         "$ref": "#/components/schemas/Naam.familienaam"
       },
       "minItems": 1
+    },
+    "reden": {
+      "$ref": "#/components/schemas/HistoryReason"
+    },
+    "einddatum": {
+      "$ref": "#/components/schemas/Moment"
+    },
+    "begindatum": {
+      "$ref": "#/components/schemas/Moment"
     }
   },
   "required": [

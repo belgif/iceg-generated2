@@ -1,8 +1,8 @@
 {
-  "baseURI": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#",
+  "baseURI": "http://todo.com/",
   "classes": [
     {
-      "id": "https://data.vlaanderen.be/ns/generiek/Act",
+      "id": "http://todo.com/Act",
       "vocabularyLabel": {
         "en": "Act"
       },
@@ -26,7 +26,7 @@
           }
         }
       ],
-      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
         {
@@ -42,7 +42,7 @@
           },
           "scope": "https://data.vlaanderen.be/id/concept/scope/External",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://data.vlaanderen.be/ns/generiek/Act",
+          "domain": "http://todo.com/Act",
           "range": {
             "id": "http://www.w3.org/2001/XMLSchema#date",
             "listedInDocument": false,
@@ -57,7 +57,7 @@
           "maxCount": "1"
         },
         {
-          "id": "https://data.vlaanderen.be/ns/generiek/register",
+          "id": "http://todo.com/register",
           "vocabularyLabel": {
             "en": "register"
           },
@@ -70,11 +70,11 @@
           "applicationProfileDefinition": {
             "en": "Register in which the act is recorded."
           },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://data.vlaanderen.be/ns/generiek/Act",
+          "domain": "http://todo.com/Act",
           "range": {
-            "id": "https://data.vlaanderen.be/ns/generiek/Register",
+            "id": "http://todo.com/Register",
             "listedInDocument": true,
             "vocabularyLabel": {
               "en": "Register"
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#AdministrativeStatus",
+      "id": "http://todo.com/AdministrativeStatus",
       "vocabularyLabel": {
         "en": "AdministrativeStatus"
       },
@@ -253,7 +253,7 @@
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "https://vocab.belgif.be/ns/person#AlternativeName",
           "range": {
-            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#AlternativeNameType",
+            "id": "http://todo.com/AlternativeNameType",
             "listedInDocument": true,
             "vocabularyLabel": {
               "en": "AlternativeNameType"
@@ -269,7 +269,7 @@
       ]
     },
     {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#AlternativeNameType",
+      "id": "http://todo.com/AlternativeNameType",
       "vocabularyLabel": {
         "en": "AlternativeNameType"
       },
@@ -336,7 +336,7 @@
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "http://purl.org/vocab/bio/0.1/Birth",
           "range": {
-            "id": "https://data.vlaanderen.be/ns/generiek/Act",
+            "id": "http://todo.com/Act",
             "listedInDocument": true,
             "vocabularyLabel": {
               "en": "Act"
@@ -360,7 +360,7 @@
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "http://purl.org/vocab/bio/0.1/Birth",
           "range": {
-            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#SourceType",
+            "id": "http://todo.com/SourceType",
             "listedInDocument": true,
             "vocabularyLabel": {
               "en": "SourceType"
@@ -375,7 +375,7 @@
       ]
     },
     {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#BurialType",
+      "id": "http://todo.com/BurialType",
       "vocabularyLabel": {
         "en": "BurialType"
       },
@@ -482,7 +482,7 @@
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "https://vocab.belgif.be/ns/person#Certificate",
           "range": {
-            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CertificateType",
+            "id": "http://todo.com/CertificateType",
             "listedInDocument": true,
             "vocabularyLabel": {
               "en": "CertificateType"
@@ -497,7 +497,7 @@
       ]
     },
     {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CertificateType",
+      "id": "http://todo.com/CertificateType",
       "vocabularyLabel": {
         "en": "CertificateType"
       },
@@ -809,7 +809,7 @@
       ]
     },
     {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Court",
+      "id": "http://todo.com/Court",
       "vocabularyLabel": {
         "en": "Court"
       },
@@ -832,8 +832,11 @@
       },
       "parents": [
         {
-          "id": "https://data.vlaanderen.be/ns/generiek#VersieVolgensTransactietijd",
+          "id": "http://todo.com/Version",
           "vocabularyLabel": {
+            "en": "Version"
+          },
+          "applicationProfileLabel": {
             "en": "Version"
           }
         }
@@ -965,7 +968,7 @@
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "https://www.w3.org/2018/credentials#VerifiableCredential",
           "range": {
-            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CredentialType",
+            "id": "http://todo.com/CredentialType",
             "listedInDocument": true,
             "vocabularyLabel": {
               "en": "CredentialType"
@@ -1113,7 +1116,7 @@
       ]
     },
     {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CredentialType",
+      "id": "http://todo.com/CredentialType",
       "vocabularyLabel": {
         "en": "CredentialType"
       },
@@ -1166,7 +1169,7 @@
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "http://purl.org/vocab/bio/0.1/Death",
           "range": {
-            "id": "https://data.vlaanderen.be/ns/generiek/Act",
+            "id": "http://todo.com/Act",
             "listedInDocument": true,
             "vocabularyLabel": {
               "en": "Act"
@@ -1196,7 +1199,7 @@
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "http://purl.org/vocab/bio/0.1/Death",
           "range": {
-            "id": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
+            "id": "http://todo.com/LegalDecisionDocument",
             "listedInDocument": true,
             "vocabularyLabel": {
               "en": "LegalDecisionDocument"
@@ -1232,7 +1235,7 @@
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "http://purl.org/vocab/bio/0.1/Death",
           "range": {
-            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#DeclarationType",
+            "id": "http://todo.com/DeclarationType",
             "listedInDocument": true,
             "vocabularyLabel": {
               "en": "DeclarationType"
@@ -1262,7 +1265,7 @@
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "http://purl.org/vocab/bio/0.1/Death",
           "range": {
-            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#SourceType",
+            "id": "http://todo.com/SourceType",
             "listedInDocument": true,
             "vocabularyLabel": {
               "en": "SourceType"
@@ -1301,7 +1304,7 @@
       ]
     },
     {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#DeclarationType",
+      "id": "http://todo.com/DeclarationType",
       "vocabularyLabel": {
         "en": "DeclarationType"
       },
@@ -1723,7 +1726,7 @@
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "https://vocab.belgif.be/ns/person#FuneralPreferences",
           "range": {
-            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#BurialType",
+            "id": "http://todo.com/BurialType",
             "listedInDocument": true,
             "vocabularyLabel": {
               "en": "BurialType"
@@ -1849,7 +1852,7 @@
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "https://vocab.belgif.be/ns/person#FuneralPreferences",
           "range": {
-            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#FuneralRitualType",
+            "id": "http://todo.com/FuneralRitualType",
             "listedInDocument": true,
             "vocabularyLabel": {
               "en": "FuneralRitualType"
@@ -1864,7 +1867,7 @@
       ]
     },
     {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#FuneralRitualType",
+      "id": "http://todo.com/FuneralRitualType",
       "vocabularyLabel": {
         "en": "FuneralRitualType"
       },
@@ -1875,7 +1878,7 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#HistoryReason",
+      "id": "http://todo.com/HistoryReason",
       "vocabularyLabel": {
         "en": "HistoryReason"
       },
@@ -2253,7 +2256,7 @@
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "https://vocab.belgif.be/ns/person#IdentityProve",
           "range": {
-            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#IdentityProveType",
+            "id": "http://todo.com/IdentityProveType",
             "listedInDocument": true,
             "vocabularyLabel": {
               "en": "IdentityProveType"
@@ -2268,7 +2271,7 @@
       ]
     },
     {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#IdentityProveType",
+      "id": "http://todo.com/IdentityProveType",
       "vocabularyLabel": {
         "en": "IdentityProveType"
       },
@@ -2420,7 +2423,7 @@
       ]
     },
     {
-      "id": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
+      "id": "http://todo.com/LegalDecisionDocument",
       "vocabularyLabel": {
         "en": "LegalDecisionDocument"
       },
@@ -2450,11 +2453,11 @@
           }
         }
       ],
-      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
         {
-          "id": "https://data.vlaanderen.be/ns/generiek/court",
+          "id": "http://todo.com/court",
           "vocabularyLabel": {
             "en": "court"
           },
@@ -2467,11 +2470,11 @@
           "applicationProfileDefinition": {
             "en": "Court that issued the decision."
           },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
+          "domain": "http://todo.com/LegalDecisionDocument",
           "range": {
-            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Court",
+            "id": "http://todo.com/Court",
             "listedInDocument": true,
             "vocabularyLabel": {
               "en": "Court"
@@ -2496,7 +2499,7 @@
           },
           "scope": "https://data.vlaanderen.be/id/concept/scope/External",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
+          "domain": "http://todo.com/LegalDecisionDocument",
           "range": {
             "id": "http://www.w3.org/2001/XMLSchema#date",
             "listedInDocument": false,
@@ -2526,7 +2529,7 @@
           },
           "scope": "https://data.vlaanderen.be/id/concept/scope/External",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
+          "domain": "http://todo.com/LegalDecisionDocument",
           "range": {
             "id": "http://purl.org/dc/terms/Location",
             "listedInDocument": true,
@@ -3331,7 +3334,7 @@
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "https://vocab.belgif.be/ns/person#Passport",
           "range": {
-            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#PassportStatus",
+            "id": "http://todo.com/PassportStatus",
             "listedInDocument": true,
             "vocabularyLabel": {
               "en": "PassportStatus"
@@ -3361,7 +3364,7 @@
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "https://vocab.belgif.be/ns/person#Passport",
           "range": {
-            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#PassportType",
+            "id": "http://todo.com/PassportType",
             "listedInDocument": true,
             "vocabularyLabel": {
               "en": "PassportType"
@@ -3376,7 +3379,7 @@
       ]
     },
     {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#PassportStatus",
+      "id": "http://todo.com/PassportStatus",
       "vocabularyLabel": {
         "en": "PassportStatus"
       },
@@ -3387,7 +3390,7 @@
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
     },
     {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#PassportType",
+      "id": "http://todo.com/PassportType",
       "vocabularyLabel": {
         "en": "PassportType"
       },
@@ -3732,7 +3735,7 @@
           "applicationProfileDefinition": {
             "en": "Civil status of a Person."
           },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "http://www.w3.org/ns/person#Person",
           "range": {
@@ -4007,7 +4010,7 @@
           "applicationProfileDefinition": {
             "en": "Reference to the person who is their parent."
           },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "http://www.w3.org/ns/person#Person",
           "range": {
@@ -4198,7 +4201,7 @@
       ]
     },
     {
-      "id": "https://data.vlaanderen.be/ns/generiek/Register",
+      "id": "http://todo.com/Register",
       "vocabularyLabel": {
         "en": "Register"
       },
@@ -4211,7 +4214,7 @@
       "applicationProfileDefinition": {
         "en": "Continuously maintained list of data, persons or things."
       },
-      "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
       "properties": [
         {
@@ -4227,7 +4230,7 @@
           },
           "scope": "https://data.vlaanderen.be/id/concept/scope/External",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://data.vlaanderen.be/ns/generiek/Register",
+          "domain": "http://todo.com/Register",
           "range": {
             "id": "http://www.w3.org/2001/XMLSchema#date",
             "listedInDocument": false,
@@ -4254,9 +4257,9 @@
           },
           "scope": "https://data.vlaanderen.be/id/concept/scope/External",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://data.vlaanderen.be/ns/generiek/Register",
+          "domain": "http://todo.com/Register",
           "range": {
-            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#RegisterType",
+            "id": "http://todo.com/RegisterType",
             "listedInDocument": true,
             "vocabularyLabel": {
               "en": "RegisterType"
@@ -4409,7 +4412,7 @@
       ]
     },
     {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#RegisterType",
+      "id": "http://todo.com/RegisterType",
       "vocabularyLabel": {
         "en": "RegisterType"
       },
@@ -4454,7 +4457,7 @@
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "https://vocab.belgif.be/ns/person#Registration",
           "range": {
-            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#RegisterType",
+            "id": "http://todo.com/RegisterType",
             "listedInDocument": true,
             "vocabularyLabel": {
               "en": "RegisterType"
@@ -4534,7 +4537,7 @@
           "applicationProfileDefinition": {
             "en": "Jurisdiction within which a person's residency is defined."
           },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "https://vocab.belgif.be/ns/person#Residency",
           "range": {
@@ -4561,7 +4564,7 @@
           "applicationProfileDefinition": {
             "en": "Person whose residency falls within the specified jurisdiction."
           },
-          "scope": "https://data.vlaanderen.be/id/concept/scope/External",
+          "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "https://vocab.belgif.be/ns/person#Residency",
           "range": {
@@ -4592,7 +4595,7 @@
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "https://vocab.belgif.be/ns/person#Residency",
           "range": {
-            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#ResidencyStatus",
+            "id": "http://todo.com/ResidencyStatus",
             "listedInDocument": true,
             "vocabularyLabel": {
               "en": "ResidencyStatus"
@@ -4607,7 +4610,7 @@
       ]
     },
     {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#ResidencyStatus",
+      "id": "http://todo.com/ResidencyStatus",
       "vocabularyLabel": {
         "en": "ResidencyStatus"
       },
@@ -4805,7 +4808,7 @@
       ]
     },
     {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#SourceType",
+      "id": "http://todo.com/SourceType",
       "vocabularyLabel": {
         "en": "SourceType"
       },
@@ -4961,7 +4964,7 @@
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "https://vocab.belgif.be/ns/person#TemporaryAbscenceAddress",
           "range": {
-            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#TemporaryAbscenceReason",
+            "id": "http://todo.com/TemporaryAbscenceReason",
             "listedInDocument": true,
             "vocabularyLabel": {
               "en": "TemporaryAbscenceReason"
@@ -4976,7 +4979,7 @@
       ]
     },
     {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#TemporaryAbscenceReason",
+      "id": "http://todo.com/TemporaryAbscenceReason",
       "vocabularyLabel": {
         "en": "TemporaryAbscenceReason"
       },
@@ -5029,7 +5032,7 @@
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
           "domain": "https://vocab.belgif.be/ns/person#Title",
           "range": {
-            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#TitleType",
+            "id": "http://todo.com/TitleType",
             "listedInDocument": true,
             "vocabularyLabel": {
               "en": "TitleType"
@@ -5045,7 +5048,7 @@
       ]
     },
     {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#TitleType",
+      "id": "http://todo.com/TitleType",
       "vocabularyLabel": {
         "en": "TitleType"
       },
@@ -5165,7 +5168,7 @@
       ]
     },
     {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Version",
+      "id": "http://todo.com/Version",
       "vocabularyLabel": {
         "en": "Version"
       },
@@ -5194,7 +5197,7 @@
           },
           "scope": "https://data.vlaanderen.be/id/concept/scope/External",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Version",
+          "domain": "http://todo.com/Version",
           "range": {
             "id": "http://www.w3.org/2006/time#Instant",
             "listedInDocument": true,
@@ -5209,7 +5212,7 @@
           "maxCount": "1"
         },
         {
-          "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#reason",
+          "id": "http://todo.com/reason",
           "vocabularyLabel": {
             "en": "reason"
           },
@@ -5230,9 +5233,9 @@
           },
           "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Version",
+          "domain": "http://todo.com/Version",
           "range": {
-            "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#HistoryReason",
+            "id": "http://todo.com/HistoryReason",
             "listedInDocument": true,
             "vocabularyLabel": {
               "en": "HistoryReason"
@@ -5257,7 +5260,7 @@
           },
           "scope": "https://data.vlaanderen.be/id/concept/scope/External",
           "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-          "domain": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Version",
+          "domain": "http://todo.com/Version",
           "range": {
             "id": "http://www.w3.org/2006/time#Instant",
             "listedInDocument": true,
@@ -6369,7 +6372,151 @@
   ],
   "properties": [
     {
-      "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#reason",
+      "id": "http://todo.com/court",
+      "vocabularyLabel": {
+        "en": "court"
+      },
+      "applicationProfileLabel": {
+        "en": "court"
+      },
+      "vocabularyDefinition": {
+        "en": "Court that issued the decision."
+      },
+      "applicationProfileDefinition": {
+        "en": "Court that issued the decision."
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+      "domain": "http://todo.com/LegalDecisionDocument",
+      "range": {
+        "id": "http://todo.com/Court",
+        "listedInDocument": true,
+        "vocabularyLabel": {
+          "en": "Court"
+        },
+        "applicationProfileLabel": {
+          "en": "Court"
+        }
+      },
+      "minCount": "0",
+      "maxCount": "1"
+    },
+    {
+      "id": "http://todo.com/civilStatus",
+      "vocabularyLabel": {
+        "en": "hasCivilStatus"
+      },
+      "applicationProfileLabel": {
+        "en": "hasCivilStatus"
+      },
+      "vocabularyDefinition": {
+        "en": "Civil status of a Person."
+      },
+      "applicationProfileDefinition": {
+        "en": "Civil status of a Person."
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+      "domain": "http://www.w3.org/ns/person#Person",
+      "range": {
+        "id": "https://vocab.belgif.be/ns/person#CivilStatus",
+        "listedInDocument": true,
+        "vocabularyLabel": {
+          "en": "CivilStatus"
+        },
+        "applicationProfileLabel": {
+          "en": "CivilStatus"
+        }
+      },
+      "minCount": "0",
+      "maxCount": "1"
+    },
+    {
+      "id": "http://todo.com/Residency.Jurisdiction",
+      "vocabularyLabel": {
+        "en": "Residency.Jurisdiction"
+      },
+      "applicationProfileLabel": {
+        "en": "jurisdiction"
+      },
+      "applicationProfileDefinition": {
+        "en": "Jurisdiction within which a person's residency is defined."
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+      "domain": "https://vocab.belgif.be/ns/person#Residency",
+      "range": {
+        "id": "http://purl.org/dc/terms/Jurisdiction",
+        "listedInDocument": true,
+        "vocabularyLabel": {
+          "en": "Jurisdiction"
+        },
+        "applicationProfileLabel": {
+          "en": "Jurisdiction"
+        }
+      },
+      "minCount": "1",
+      "maxCount": "1"
+    },
+    {
+      "id": "http://todo.com/parents",
+      "vocabularyLabel": {
+        "en": "parents"
+      },
+      "applicationProfileLabel": {
+        "en": "parents"
+      },
+      "vocabularyDefinition": {
+        "en": "Reference to the person who is their parent."
+      },
+      "applicationProfileDefinition": {
+        "en": "Reference to the person who is their parent."
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+      "domain": "http://www.w3.org/ns/person#Person",
+      "range": {
+        "id": "https://vocab.belgif.be/ns/person#Parents",
+        "listedInDocument": true,
+        "vocabularyLabel": {
+          "en": "Parents"
+        },
+        "applicationProfileLabel": {
+          "en": "Parents"
+        }
+      },
+      "minCount": "0",
+      "maxCount": "*"
+    },
+    {
+      "id": "http://todo.com/Residency.Person",
+      "vocabularyLabel": {
+        "en": "Residency.Person"
+      },
+      "applicationProfileLabel": {
+        "en": "person"
+      },
+      "applicationProfileDefinition": {
+        "en": "Person whose residency falls within the specified jurisdiction."
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+      "domain": "https://vocab.belgif.be/ns/person#Residency",
+      "range": {
+        "id": "http://www.w3.org/ns/person#Person",
+        "listedInDocument": true,
+        "vocabularyLabel": {
+          "en": "Person"
+        },
+        "applicationProfileLabel": {
+          "en": "Person"
+        }
+      },
+      "minCount": "1",
+      "maxCount": "1"
+    },
+    {
+      "id": "http://todo.com/reason",
       "vocabularyLabel": {
         "en": "reason"
       },
@@ -6390,15 +6537,45 @@
       },
       "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-      "domain": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Version",
+      "domain": "http://todo.com/Version",
       "range": {
-        "id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#HistoryReason",
+        "id": "http://todo.com/HistoryReason",
         "listedInDocument": true,
         "vocabularyLabel": {
           "en": "HistoryReason"
         },
         "applicationProfileLabel": {
           "en": "HistoryReason"
+        }
+      },
+      "minCount": "0",
+      "maxCount": "1"
+    },
+    {
+      "id": "http://todo.com/register",
+      "vocabularyLabel": {
+        "en": "register"
+      },
+      "applicationProfileLabel": {
+        "en": "register"
+      },
+      "vocabularyDefinition": {
+        "en": "Register in which the act is recorded."
+      },
+      "applicationProfileDefinition": {
+        "en": "Register in which the act is recorded."
+      },
+      "scope": "https://data.vlaanderen.be/id/concept/scope/InPackage",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+      "domain": "http://todo.com/Act",
+      "range": {
+        "id": "http://todo.com/Register",
+        "listedInDocument": true,
+        "vocabularyLabel": {
+          "en": "Register"
+        },
+        "applicationProfileLabel": {
+          "en": "Register"
         }
       },
       "minCount": "0",

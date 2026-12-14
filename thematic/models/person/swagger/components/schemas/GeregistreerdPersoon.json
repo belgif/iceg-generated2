@@ -185,6 +185,15 @@
         "$ref": "#/components/schemas/Ouders"
       },
       "minItems": 1
+    },
+    "reden": {
+      "$ref": "#/components/schemas/HistoryReason"
+    },
+    "einddatum": {
+      "$ref": "#/components/schemas/Moment"
+    },
+    "begindatum": {
+      "$ref": "#/components/schemas/Moment"
     }
   },
   "required": [

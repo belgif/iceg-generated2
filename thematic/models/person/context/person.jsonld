@@ -1,12 +1,12 @@
 {
   "@context": {
-    "Act": "https://data.vlaanderen.be/ns/generiek/Act",
+    "Act": "http://todo.com/Act",
     "Act.register": {
-      "@id": "https://data.vlaanderen.be/ns/generiek/register",
+      "@id": "http://todo.com/register",
       "@type": "@id"
     },
     "Address": "http://www.w3.org/ns/locn#Address",
-    "AdministrativeStatus": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#AdministrativeStatus",
+    "AdministrativeStatus": "http://todo.com/AdministrativeStatus",
     "Agent": "http://purl.org/dc/terms/Agent",
     "AlternativeName": "https://vocab.belgif.be/ns/person#AlternativeName",
     "AlternativeName.fullName": {
@@ -18,16 +18,16 @@
       "@id": "https://vocab.belgif.be/ns/person#type",
       "@type": "@id"
     },
-    "AlternativeNameType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#AlternativeNameType",
+    "AlternativeNameType": "http://todo.com/AlternativeNameType",
     "BelgianAddress": "http://vocab.belgif.be/ns/location#Address",
     "Birth": "http://purl.org/vocab/bio/0.1/Birth",
     "Birth.act": {
       "@id": "https://vocab.belgif.be/ns/person#Birth.act",
       "@type": "@id"
     },
-    "BurialType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#BurialType",
+    "BurialType": "http://todo.com/BurialType",
     "Certificate": "https://vocab.belgif.be/ns/person#Certificate",
-    "CertificateType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CertificateType",
+    "CertificateType": "http://todo.com/CertificateType",
     "CivilStateType": "http://www.w3.org/2004/02/skos/core#Concept",
     "CivilStatus": "https://vocab.belgif.be/ns/person#CivilStatus",
     "Cohabitation": "https://vocab.belgif.be/ns/person#Cohabitation",
@@ -37,7 +37,7 @@
     },
     "ContactPoint": "https://schema.org/ContactPoint",
     "Contract": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/ContractsContract",
-    "Court": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Court",
+    "Court": "http://todo.com/Court",
     "Credential": "https://www.w3.org/2018/credentials#VerifiableCredential",
     "CredentialSubject": "https://vocab.belgif.be/ns/person#CredentialSubject",
     "CredentialSubject.identifier": {
@@ -45,7 +45,7 @@
       "@id": "https://vocab.belgif.be/ns/person#identifier",
       "@type": "@id"
     },
-    "CredentialType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#CredentialType",
+    "CredentialType": "http://todo.com/CredentialType",
     "Date": "http://www.w3.org/2001/XMLSchema#date",
     "DateTime": "http://www.w3.org/2001/XMLSchema#dateTime",
     "Death": "http://purl.org/vocab/bio/0.1/Death",
@@ -53,7 +53,7 @@
       "@id": "https://vocab.belgif.be/ns/person#Death.act",
       "@type": "@id"
     },
-    "DeclarationType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#DeclarationType",
+    "DeclarationType": "http://todo.com/DeclarationType",
     "Descent": "https://vocab.belgif.be/ns/person#Descent",
     "Document": "http://xmlns.com/foaf/0.1/Document",
     "Document.identifier": {
@@ -70,9 +70,9 @@
       "@id": "http://purl.org/dc/terms/spatial",
       "@type": "@id"
     },
-    "FuneralRitualType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#FuneralRitualType",
+    "FuneralRitualType": "http://todo.com/FuneralRitualType",
     "GeneralDateTimeDescription": "http://www.w3.org/2006/time#GeneralDateTimeDescription",
-    "HistoryReason": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#HistoryReason",
+    "HistoryReason": "http://todo.com/HistoryReason",
     "Household": "https://vocab.belgif.be/ns/person#Household",
     "HouseholdRelation": "https://vocab.belgif.be/ns/person#HouseholdRelation",
     "HouseholdRelationType": "http://www.w3.org/2004/02/skos/core#Concept",
@@ -88,12 +88,12 @@
       "@id": "http://purl.org/dc/elements/1.1/type",
       "@type": "@id"
     },
-    "IdentityProveType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#IdentityProveType",
+    "IdentityProveType": "http://todo.com/IdentityProveType",
     "Instant": "http://www.w3.org/2006/time#Instant",
     "InterpersonalRelationship": "http://vocab.belgif.be/ns/person#PersonRelation",
     "Jurisdiction": "http://purl.org/dc/terms/Jurisdiction",
     "LangString": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
-    "LegalDecisionDocument": "https://data.vlaanderen.be/ns/generiek/LegalDecisionDocument",
+    "LegalDecisionDocument": "http://todo.com/LegalDecisionDocument",
     "LegalDecisionDocument.date": {
       "@id": "http://purl.org/dc/terms/date",
       "@type": "http://www.w3.org/2001/XMLSchema#date"
@@ -116,8 +116,8 @@
     "Organization": "http://www.w3.org/ns/org#Organization",
     "Parents": "https://vocab.belgif.be/ns/person#Parents",
     "Passport": "https://vocab.belgif.be/ns/person#Passport",
-    "PassportStatus": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#PassportStatus",
-    "PassportType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#PassportType",
+    "PassportStatus": "http://todo.com/PassportStatus",
+    "PassportType": "http://todo.com/PassportType",
     "Person": "http://www.w3.org/ns/person#Person",
     "Person.alternativeName": {
       "@container": "@set",
@@ -156,8 +156,8 @@
     "PlaceOfResidence": "https://vocab.belgif.be/ns/person#PlaceOfResidence",
     "ProperInterval": "http://www.w3.org/2006/time#ProperInterval",
     "ReferenceAddress": "https://vocab.belgif.be/ns/person#ReferenceAddress",
-    "Register": "https://data.vlaanderen.be/ns/generiek/Register",
-    "RegisterType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#RegisterType",
+    "Register": "http://todo.com/Register",
+    "RegisterType": "http://todo.com/RegisterType",
     "RegisteredPerson": "https://vocab.belgif.be/ns/person#RegisteredPerson",
     "RegisteredPerson.credential": {
       "@container": "@set",
@@ -170,7 +170,7 @@
       "@type": "@id"
     },
     "Residency": "https://vocab.belgif.be/ns/person#Residency",
-    "ResidencyStatus": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#ResidencyStatus",
+    "ResidencyStatus": "http://todo.com/ResidencyStatus",
     "Resource": "http://www.w3.org/2000/01/rdf-schema#Resource",
     "Sex": "https://vocab.belgif.be/ns/person#Sex",
     "Site": "http://www.w3.org/ns/org#Site",
@@ -178,7 +178,7 @@
       "@id": "http://www.w3.org/ns/adms#identifier",
       "@type": "@id"
     },
-    "SourceType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#SourceType",
+    "SourceType": "http://todo.com/SourceType",
     "Statement": "https://vocab.belgif.be/ns/person#Statement",
     "Statement.date": {
       "@id": "http://purl.org/dc/terms/issued",
@@ -197,18 +197,18 @@
       "@id": "https://vocab.belgif.be/ns/person#reason",
       "@type": "@id"
     },
-    "TemporaryAbscenceReason": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#TemporaryAbscenceReason",
+    "TemporaryAbscenceReason": "http://todo.com/TemporaryAbscenceReason",
     "Title": "https://vocab.belgif.be/ns/person#Title",
     "Title.type": {
       "@id": "http://purl.org/dc/terms/type",
       "@type": "@id"
     },
-    "TitleType": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#TitleType",
+    "TitleType": "http://todo.com/TitleType",
     "Transcription": "https://vocab.belgif.be/ns/person#Transcription",
     "URI": "http://www.w3.org/2001/XMLSchema#anyURI",
-    "Version": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#Version",
+    "Version": "http://todo.com/Version",
     "Version.reason": {
-      "@id": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#reason",
+      "@id": "http://todo.com/reason",
       "@type": "@id"
     },
     "Willpower": "https://vocab.belgif.be/ns/person#Willpower",
@@ -266,7 +266,7 @@
       "@type": "@id"
     },
     "court": {
-      "@id": "https://data.vlaanderen.be/ns/generiek/court",
+      "@id": "http://todo.com/court",
       "@type": "@id"
     },
     "credentialSubject": {
